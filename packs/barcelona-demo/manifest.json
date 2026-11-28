@@ -2,7 +2,7 @@
  "formatVersion": 1,
  "id": "barcelona-demo",
  "title": "Barcelona: Passeig de Gràcia to the sea",
- "version": 1,
+ "version": 2,
  "language": "en",
  "area": {
   "route": {
@@ -1142,6 +1142,28 @@
    ]
   }
  },
+ "walkRoute": {
+  "route": {
+   "_0": [
+    {
+     "lat": 41.397362,
+     "lon": 2.1588
+    },
+    {
+     "lat": 41.388466,
+     "lon": 2.169814
+    },
+    {
+     "lat": 41.387031,
+     "lon": 2.170079
+    },
+    {
+     "lat": 41.38585,
+     "lon": 2.16975
+    }
+   ]
+  }
+ },
  "topics": [
   "history",
   "architecture",
@@ -1153,10 +1175,11 @@
  ],
  "placeCount": 22,
  "totalAudioDuration": 3882.9,
- "created": "2026-11-28T08:29:58Z",
+ "created": "2026-11-28T15:40:04Z",
  "files": {
   "ambient.json": "bfbbbe1afa2d70addce9916a79a3cb36a90f9f2a24473e43cad1b436ebb64725",
   "audio/cues/ahead.m4a": "0f5139d72d0c2f9c57ae7023c05fac124514a24c8766505d793ceff041aed89c",
+  "audio/cues/behind.m4a": "54b098586c97377b7ae141799f27a3931b7bfd73d47077ee7f3c352529deed49",
   "audio/cues/left.m4a": "abcb6da2a29a7d639b0b811b51a2f4c3de4db4a8814cb7488657a377dee65d39",
   "audio/cues/right.m4a": "a64f746d59a55ce09526cf61ce1759020c29e09d93810d92f434189cd0d56451",
   "audio/es-bcn-ambient-eixample-en_l.m4a": "96302f3c4079f4c4b35e3999224ae3905286cb7c2875b4b4addea84ff57ea142",
@@ -1227,7 +1250,7 @@
   "audio/es-bcn-porxos-den-xifre-en_l.m4a": "87bcdfdfdfa676e003106b95f8c7fa2a26740e580c4a50c21847f6270888d8d3",
   "audio/es-bcn-porxos-den-xifre-en_m.m4a": "96010c89bff13d3c4e9a44236eac621f1a41ef58a3ff68125bf2754582e33c1c",
   "audio/es-bcn-porxos-den-xifre-en_s.m4a": "0b21560fa07903df571ee1775eed0c391134ecb50436ef879defbcef534d91a9",
-  "cues.json": "9fbe44d64db71d2bdc4d262801d31adc7217f3fa539f6c8b146eef0131de6a20",
+  "cues.json": "b7e5d9f3150a1bfe82b924cc0502296f319c236f892b4a5712c19066cfdaf428",
   "photos/es-bcn-arc-de-triomf-now.jpg": "8d90abf240d527fca09a0938a655258d7c75cc0fd7fa071fc9027ff5b07d0b60",
   "photos/es-bcn-arc-de-triomf-then.jpg": "ba4bca77de6cf8289ca1abd4fb072383f57d92fb04628065e4cbca7cbe91ffa8",
   "photos/es-bcn-barcelona-head-now.jpg": "e54d3f549bf29fe3650b1637aedcaf49a4618b72908f3c493ed63cd1accc49eb",
