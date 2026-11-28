@@ -71,12 +71,12 @@
   "variants": [
    {
     "length": "s",
-    "text": "Casa Milà is the rippling stone apartment house Gaudí built between 1906 and 1912. People mocked it as La Pedrera, the stone quarry, and the nickname stuck.",
+    "text": "Casa Milà is the rippling stone house Gaudí designed, built between 1906 and 1912. People mocked it as La Pedrera, the stone quarry, and the nickname stuck.",
     "audioPath": "audio/es-bcn-casa-mila-en_s.m4a",
-    "duration": 11.2,
+    "duration": 11.1,
     "breakPoints": [
      0.0,
-     6.907
+     6.857
     ]
    },
    {
@@ -95,26 +95,26 @@
    },
    {
     "length": "l",
-    "text": "Casa Milà began in 1905, when Roser Segimon bought a house with a garden on this corner. She and her husband Pere Milà asked Gaudí for a new building, and he pulled the old house down. What rose between 1906 and 1912 followed no rule of style. Its stone facade waves like a mountain cliff, and the city mocked it as La Pedrera, the stone quarry. One cartoonist drew it as an Easter cake. Other owners on the boulevard stopped greeting the Milàs, sure that the building would lower the price of land. The council objected too. One pillar took up part of the pavement, and the building was bigger than the rules allowed. In 1909 a commission ruled that it was a monumental building, which did not have to follow the bylaws strictly. Gaudí wanted a bronze Virgin of the Rosary on top, in honour of Roser. It was never made, but a Latin greeting to Mary still runs along the top of the facade. Relations with Roser turned sour. She complained there was no straight wall for her Steinway piano. Gaudí replied, then play the violin. He later took the Milàs to court over his fees, won in 1916, and gave the one hundred and five thousand pesetas to charity. Roser lived on the main floor until her death in 1964.",
+    "text": "Casa Milà began in 1905, when Roser Segimon bought a house with a garden on this corner. She and her husband Pere Milà asked Gaudí for a new building, and he pulled the old house down. What rose between 1906 and 1912 followed no rule of style. Its stone facade waves like a mountain cliff, and people mocked it as La Pedrera, the stone quarry. One cartoonist drew it as an Easter cake. Other owners on the boulevard stopped greeting the Milàs, sure that the building would lower the price of land. The council objected too. One pillar took up part of the pavement, and the building was bigger than the rules allowed. In 1909 a commission ruled that it was a monumental building, which did not have to follow the bylaws strictly. Gaudí wanted a bronze Virgin of the Rosary on top, in honour of Roser. It was never made, but a Latin greeting to Mary still runs along the top of the facade. Relations with Roser turned sour. She complained there was no straight wall for her Steinway piano. Gaudí replied, then play the violin. He later took the Milàs to court over his fees, won in 1916, and gave the one hundred and five thousand pesetas to charity. Roser lived on the main floor until her death in 1964.",
     "audioPath": "audio/es-bcn-casa-mila-en_l.m4a",
-    "duration": 78.2,
+    "duration": 78.1,
     "breakPoints": [
      0.0,
      6.423,
      12.029,
      16.914,
-     23.286,
-     25.899,
-     32.294,
-     33.994,
-     39.044,
-     46.456,
-     51.336,
-     56.779,
-     58.939,
-     62.647,
-     65.138,
-     73.881
+     23.193,
+     25.806,
+     32.202,
+     33.903,
+     38.953,
+     46.365,
+     51.251,
+     56.694,
+     58.853,
+     62.561,
+     65.053,
+     73.795
     ]
    }
   ],
@@ -234,25 +234,25 @@
    },
    {
     "length": "l",
-    "text": "Casa Batlló was a plain building when the textile industrialist Josep Batlló and his wife Amàlia Godó bought it in 1903. They meant to tear it down, but Gaudí persuaded them to transform it instead. He worked out the waving facade on a plaster model he shaped with his own hands. The lower floors were rebuilt in sandstone from Montjuïc, new floors were added, and the house grew from twenty-one to thirty-two metres tall. Gaudí even stepped the top floor to answer the stepped gable of Casa Amatller next door. We will not do what I planned, he said, so as not to spoil the house beside us, which we will enjoy too. The council was less charmed. In April 1906 it ordered the work stopped for lack of a permit, though the house was nearly done. The permit only came in 1913. While the house was being finished, Pere Milà visited, met Gaudí, and promised him his next building. When the cross and its bulb arrived from Mallorca, some pieces were broken. Gaudí liked the look and had them fixed in place as they were. In 1954 the family sold the house to an insurance company. Later the Bernat family, owners of Chupa Chups, bought it. It opened to visitors in 2002, and since 2005 it has been a World Heritage Site.",
+    "text": "Casa Batlló was a plain building when the textile industrialist Josep Batlló and his wife Amàlia Godó bought it in 1903. They meant to tear it down, but Gaudí persuaded them to transform it instead. He worked out the waving facade on a plaster model he shaped with his own hands. The lower floors were rebuilt in sandstone from Montjuïc, new floors were added, and the house grew from twenty-one to thirty-two metres tall. Gaudí even stepped the top floor to answer the stepped gable of Casa Amatller next door. We will not do what I planned, he said, so as not to spoil the house beside us, which we will enjoy too. The council was less charmed. In April 1906 it ordered the work stopped for lack of a permit, though the house was nearly done. The permit only came in 1913. While the house was being finished, Pere Milà visited, met Gaudí, and promised him his next building. When the cross and its bulb arrived from Mallorca, some pieces were broken. Gaudí liked the look and had them fixed in place as they were. In 1954 the family sold the house to an insurance company. Later the Bernat family, owners of Chupa Chups, bought it. It opened to visitors in 2002, and since 2005 it has been part of a World Heritage Site.",
     "audioPath": "audio/es-bcn-casa-batllo-en_l.m4a",
-    "duration": 79.4,
+    "duration": 79.8,
     "breakPoints": [
      0.0,
      9.346,
      13.886,
-     18.854,
-     27.955,
-     33.534,
-     39.871,
-     41.631,
-     47.971,
-     50.412,
-     56.846,
-     61.248,
-     64.802,
-     69.425,
-     73.035
+     18.852,
+     27.953,
+     33.532,
+     39.869,
+     41.627,
+     47.968,
+     50.409,
+     56.839,
+     61.24,
+     64.801,
+     69.423,
+     73.033
     ]
    }
   ],
@@ -1458,25 +1458,25 @@
    },
    {
     "length": "l",
-    "text": "The Columbus Monument took more than thirty years to go from an idea to a statue. In 1856 Antoni Fages i Ferrer proposed it, and for sixteen years he got nowhere. In 1872 the mayor, Francesc Rius i Taulet, took up the plan. The city voted to build it in 1881, and a contest was won by the Catalan Gaietà Buïgas i Monravà. Work began in 1882, on the open space freed when the old sea wall came down. It was unveiled on the first of June, 1888, for the Universal Exhibition. Paying for it caused a great row, because the cost ran far over the first budget. Eight bronze reliefs around the base tell the story of the first voyage, from Columbus asking for bread at a monastery door to his return here to meet the king and queen. Above them sit four figures for Catalonia, Aragon, Castile and León, and eight lions guard the steps. At the top, Columbus points out to sea. People argue about where. America lies the other way. Some say he points at the old harbour mouth, some say India, some say Genoa. In fact he points roughly south. In 1992 an art project held a symbolic wedding in Las Vegas between this monument and the Statue of Liberty.",
+    "text": "The Columbus Monument began in 1856 as the idea of Antoni Fages i Ferrer. He wanted it built entirely by Catalans, but for sixteen years he got nowhere. In 1872 the mayor, Francesc Rius i Taulet, took up the plan. The city voted to build it in 1881, and a contest was won by the Catalan Gaietà Buïgas i Monravà. Work began in 1882, on the open space freed when the old sea wall came down. It was unveiled on the first of June, 1888, for the Universal Exhibition. Paying for it caused a great row, because the cost ran far over the first budget. Eight bronze reliefs around the base tell the story of the first voyage, from Columbus asking for bread at a monastery door to his return here to meet the king and queen. Above them sit four figures for Catalonia, Aragon, Castile and León, and eight lions guard the steps. At the top, Columbus points out to sea. People argue about where. America lies the other way. Some say he points at the old harbour mouth, some say India, some say Genoa. In fact he points roughly south. In 1992 an art project held a symbolic wedding in Las Vegas between this monument and the Statue of Liberty.",
     "audioPath": "audio/es-bcn-columbus-monument-en_l.m4a",
-    "duration": 80.3,
+    "duration": 80.1,
     "breakPoints": [
      0.0,
-     5.173,
-     11.945,
-     16.989,
-     24.695,
-     30.372,
-     35.94,
-     40.874,
-     51.798,
-     59.146,
-     61.554,
-     63.235,
-     65.23,
-     70.108,
-     72.112
+     6.532,
+     11.739,
+     16.783,
+     24.489,
+     30.166,
+     35.731,
+     40.665,
+     51.59,
+     58.936,
+     61.342,
+     63.023,
+     65.018,
+     69.896,
+     71.898
     ]
    }
   ],

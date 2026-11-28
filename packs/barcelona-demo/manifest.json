@@ -2,7 +2,7 @@
  "formatVersion": 1,
  "id": "barcelona-demo",
  "title": "Barcelona: Passeig de Gràcia to the sea",
- "version": 2,
+ "version": 3,
  "language": "en",
  "area": {
   "route": {
@@ -1175,7 +1175,7 @@
  ],
  "placeCount": 22,
  "totalAudioDuration": 3882.9,
- "created": "2026-11-28T15:40:04Z",
+ "created": "2026-11-28T20:06:26Z",
  "files": {
   "ambient.json": "bfbbbe1afa2d70addce9916a79a3cb36a90f9f2a24473e43cad1b436ebb64725",
   "audio/cues/ahead.m4a": "0f5139d72d0c2f9c57ae7023c05fac124514a24c8766505d793ceff041aed89c",
@@ -1196,16 +1196,16 @@
   "audio/es-bcn-block-of-discord-en_l.m4a": "1c0d68987bc7a3680c3fb78625ba8c991ed96e3573cf6ada338f7e9ca32d48d1",
   "audio/es-bcn-block-of-discord-en_m.m4a": "748b953b415a3a4196fc299c91475b7eca164847b5df17d8760dc9b1dcfcbcb1",
   "audio/es-bcn-block-of-discord-en_s.m4a": "a74e82463a5f0646c35fc8266937962579345ac7c06de529ddc1023a999dafcc",
-  "audio/es-bcn-casa-batllo-en_l.m4a": "8149e8c2578323c3fd6507f44873ac8e1ffd13340ee8ba72740f919dd82a7691",
+  "audio/es-bcn-casa-batllo-en_l.m4a": "696b8f809232a5fc90cc77b03a4743667c58b802e34aa1c6dd35944989dd5d54",
   "audio/es-bcn-casa-batllo-en_m.m4a": "c2bcf48527187dd94e31c1ecf7e33b1e0d189d4c82bab9ad9ffd6a8af8b3014c",
   "audio/es-bcn-casa-batllo-en_s.m4a": "8a5b21b32b208e59e4247a17c3a64b016aefd1ae30d574ece54acc3b8972c792",
-  "audio/es-bcn-casa-mila-en_l.m4a": "d864c14fcc038ec6b6eef1d16dcf47b2cd080f8ec810d24d7f4d22293cddcb08",
+  "audio/es-bcn-casa-mila-en_l.m4a": "beb671bec3f6fd3ac4b380d0f0de150bf3a24b080d3a4f25594f6617635e65db",
   "audio/es-bcn-casa-mila-en_m.m4a": "212f625eef37c3fc275d0fd0a09cb4dbcbb5925ab96ed7b58fd4e0f1bb5c7ec9",
-  "audio/es-bcn-casa-mila-en_s.m4a": "ea669be554634a4814833fc206b12e0eed426bba47fb2044b49614f48d9c3886",
+  "audio/es-bcn-casa-mila-en_s.m4a": "3df7db94ce6831687d39cd93647208b342b75440765e87ee6cdae1094f058fff",
   "audio/es-bcn-castell-dels-tres-dragons-en_l.m4a": "74d5507be3397517fdd4db01bdfcdfbc90db2717f0cb53b6ef261010d30d0640",
   "audio/es-bcn-castell-dels-tres-dragons-en_m.m4a": "afe4f3e206fb2f776f1bf093979ff41d3f3b7ee6948d9cc67ff3630d185d54af",
   "audio/es-bcn-castell-dels-tres-dragons-en_s.m4a": "0cb8f1cb8143816241b035b1cbd6d838a5d605af69947c73413bfde8e8c3d64b",
-  "audio/es-bcn-columbus-monument-en_l.m4a": "47acebdd24a9248407e077a2e28a4b5ad52477fd845ed8929664b36e07f488a1",
+  "audio/es-bcn-columbus-monument-en_l.m4a": "1ab4e61ad59c00358cac64ebe2de07f68dfff8512ed2cb6a241d0c3fe1e70af2",
   "audio/es-bcn-columbus-monument-en_m.m4a": "eacbd74aeeb860206d597ec84308fb533a7dda3b6b9d5a7707b283ed38b3f6f7",
   "audio/es-bcn-columbus-monument-en_s.m4a": "4973f2f0928938afbc7dfd223f025872c97824ea62bdbc08688081c484c1df07",
   "audio/es-bcn-correus-en_l.m4a": "712918ff10882746af2e88214b97041a2ec216102014960ac62ac5d7fc476508",
@@ -1294,6 +1294,6 @@
   "photos/es-bcn-porxos-den-xifre-then.jpg": "b74cf6744c133152341737e6269c713f8401ece750afa7c7209c4ba3ec425eda",
   "places.json": "732fb5b0b71e05315d3f3ff090b2793462bec645943237c1b528788427d54436",
   "sources.json": "d64eb0acb163840e70954ca94b1d16b6cb452c1c8ac973a0fda8b155d2701537",
-  "stories.json": "29a0220cd17699e3ad15f44f2a66f7bb0a9fb7c2e113de746a5cd853cc7a40bc"
+  "stories.json": "e438648de3e977d615f12787dd76ffa2613479aadd36d917bedc94661b10ddd5"
  }
 }
