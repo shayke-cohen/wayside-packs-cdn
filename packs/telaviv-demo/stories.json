@@ -1,0 +1,1895 @@
+[
+ {
+  "id": "il-tlv-independence-hall-en",
+  "placeId": "il-tlv-independence-hall",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Independence Hall. At four in the afternoon on the fourteenth of May, 1948, David Ben-Gurion stood in this house and declared the State of Israel.",
+    "audioPath": "audio/il-tlv-independence-hall-en_s.m4a",
+    "duration": 10.1,
+    "breakPoints": [
+     0.0,
+     1.376
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Independence Hall began as the home of Meir and Zina Dizengoff, built on plot number forty-three in the lottery that founded Tel Aviv. Later it became the Tel Aviv Museum of Art. In May 1948 it hosted a ceremony planned in secret, decorated on a budget of two hundred dollars. Chairs were borrowed from nearby cafés and nude paintings were covered up. At four o'clock, Ben-Gurion read out the declaration of a new state.",
+    "audioPath": "audio/il-tlv-independence-hall-en_m.m4a",
+    "duration": 28.0,
+    "breakPoints": [
+     0.0,
+     9.249,
+     12.158,
+     19.424,
+     23.989
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Independence Hall is where a city's story and a country's story meet. In 1909, sixty-six families drew lots for building plots on the sand dunes just outside this door. Meir and Zina Dizengoff drew plot number forty-three and built a simple house of local sandstone. Meir became the first mayor of Tel Aviv, and Zina held salons here in the European style. After Zina died, Meir gave the house to the city, and in 1932 it opened as the Tel Aviv Museum of Art. Then came the fourteenth of May, 1948. The hall was made ready in about a day, and the guests were sworn to secrecy. The decorations budget was two hundred dollars. Flags were borrowed from the Jewish National Fund, and the seats came from nearby cafés. The little stage was built from timber bought at a second-hand shop. Paintings of nudes were covered, and the windows were blacked out in case of an air raid. So much for secrecy. By noon a crowd had gathered outside. At four o'clock, eight hours before the British Mandate was due to end, David Ben-Gurion read the Declaration of Independence under a portrait of Theodor Herzl. A rabbi said a blessing, the leaders signed, and the room sang Hatikvah, which is now the national anthem.",
+    "audioPath": "audio/il-tlv-independence-hall-en_l.m4a",
+    "duration": 77.8,
+    "breakPoints": [
+     0.0,
+     4.154,
+     10.957,
+     17.376,
+     23.103,
+     31.345,
+     34.579,
+     39.261,
+     42.085,
+     47.712,
+     51.569,
+     56.774,
+     58.304,
+     60.462,
+     71.192
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Independence Hall (Israel) – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Independence_Hall_(Israel)"
+   },
+   {
+    "title": "Ahuzat Bayit – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ahuzat_Bayit"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-shalom-meir-tower-en",
+  "placeId": "il-tlv-shalom-meir-tower",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Shalom Meir Tower. In 1965 it was the tallest building in Israel. It stands where the first Hebrew high school was torn down to make room.",
+    "audioPath": "audio/il-tlv-shalom-meir-tower-en_s.m4a",
+    "duration": 9.2,
+    "breakPoints": [
+     0.0,
+     1.467,
+     5.363
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Shalom Meir Tower closes the view up Herzl Street, the main street of the very first Tel Aviv. For fifty years that view ended instead at the Herzliya Gymnasium, the first Hebrew high school, whose design was inspired by descriptions of Solomon's Temple. It was demolished for this thirty-four storey tower. The city came to regret it, and the old school's outline became the emblem of Israel's council for preserving heritage sites.",
+    "audioPath": "audio/il-tlv-shalom-meir-tower-en_m.m4a",
+    "duration": 27.1,
+    "breakPoints": [
+     0.0,
+     6.09,
+     16.442,
+     19.318
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Shalom Meir Tower is the tall block that closes the view up Herzl Street, and that view used to be the pride of the city. When Tel Aviv was laid out on the dunes in 1909, Herzl Street was its main street, and the large plot at the top went to a school. The Herzliya Gymnasium was the first Hebrew high school, and its building was inspired by descriptions of Solomon's Temple. One early leader, Menachem Sheinkin, said that every passenger on the passing train would lift their eyes to it. The Gymnasium hosted meetings, concerts and plays, and it became the heart of the young town. Half a century later the school moved north, and the old building was demolished to make way for this tower. It was finished in 1965, with thirty-four floors, and it was the tallest building in Israel. By some accounts it was the tallest in the whole Middle East. It was named after Shalom Meir, father of the brothers who built it, and an early member of the town council. Underneath, there is a subway station that was built but never used, because the rails were never laid. The loss of the school made people angry, and its outline became the emblem of the council that now protects Israel's heritage sites.",
+    "audioPath": "audio/il-tlv-shalom-meir-tower-en_l.m4a",
+    "duration": 75.2,
+    "breakPoints": [
+     0.0,
+     7.717,
+     16.287,
+     24.32,
+     31.469,
+     37.357,
+     43.708,
+     50.339,
+     53.856,
+     60.755,
+     67.078
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Shalom Meir Tower – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shalom_Meir_Tower"
+   },
+   {
+    "title": "Herzliya Hebrew Gymnasium – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Herzliya_Hebrew_Gymnasium"
+   },
+   {
+    "title": "History of Tel Aviv – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-founders-monument-en",
+  "placeId": "il-tlv-founders-monument",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Founders' Monument. It marks the spot where, in 1909, a child drew seashells from two boxes to share out the first building plots of Tel Aviv.",
+    "audioPath": "audio/il-tlv-founders-monument-en_s.m4a",
+    "duration": 10.2,
+    "breakPoints": [
+     0.0,
+     1.524
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Founders' Monument stands where Tel Aviv's founding lottery was held, and where the town's first little water tower once rose. The pool in front is meant to recall that tower. On the back, a relief tells the city's story in three layers. People level the dunes by hand, the first low houses line Herzl Street, and white modern blocks fill the skyline. The founders' names are carved into the stone.",
+    "audioPath": "audio/il-tlv-founders-monument-en_m.m4a",
+    "duration": 24.9,
+    "breakPoints": [
+     0.0,
+     8.38,
+     11.462,
+     15.056,
+     22.48
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Founders' Monument stands where Tel Aviv began. On the eleventh of April, 1909, the families of the Ahuzat Bayit society gathered on the empty dunes to share out their land. They did it with seashells. Dark shells carried the plot numbers, white shells carried the family names, and a child picked one shell from each box in turn. A famous photograph shows the families clustered on the sand, with nothing around them at all. Soon a small water tower went up on this spot, and beneath it a little committee house served as the town's first city hall. The monument was put up for the city's fortieth anniversary and unveiled in 1951, on what would have been Meir Dizengoff's ninetieth birthday. The pool in front recalls the old water tower, and the founders' names are carved into the stone. On the back, the sculptor Aharon Priver told the story in three layers. At the bottom, people level the dunes by hand, among wild animals. In the middle are the first low houses of Herzl Street, with the Gymnasium at the end. At the top is the Tel Aviv of the forties, white and modern, with a hint of the towers to come. Underneath is a verse from Jeremiah. Again I will build you, and you shall be built.",
+    "audioPath": "audio/il-tlv-founders-monument-en_l.m4a",
+    "duration": 76.3,
+    "breakPoints": [
+     0.0,
+     3.274,
+     12.456,
+     13.947,
+     22.158,
+     27.685,
+     35.749,
+     45.246,
+     51.514,
+     55.856,
+     60.305,
+     65.466,
+     71.575,
+     73.838
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "האנדרטה למייסדי העיר תל אביב (Founders' Monument) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/האנדרטה_למייסדי_העיר_תל_אביב"
+   },
+   {
+    "title": "Ahuzat Bayit – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ahuzat_Bayit"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-haganah-museum-en",
+  "placeId": "il-tlv-haganah-museum",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Haganah Museum. Underground leaders met on this house's open front balcony, betting that the British would never look for a secret headquarters in plain sight.",
+    "audioPath": "audio/il-tlv-haganah-museum-en_s.m4a",
+    "duration": 10.1,
+    "breakPoints": [
+     0.0,
+     1.4
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Haganah Museum was the home of Eliyahu Golomb, often called the unofficial founder of the Haganah, the Jewish defence force under British rule. Its leaders met here late into the night, and they chose the open front balcony on purpose, reasoning that no one would search for a secret headquarters facing the street. They guessed correctly. In 1954 an owner planned to knock the house down, and Golda Meir helped to save it.",
+    "audioPath": "audio/il-tlv-haganah-museum-en_m.m4a",
+    "duration": 27.6,
+    "breakPoints": [
+     0.0,
+     9.93,
+     20.201,
+     21.606
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Haganah Museum began as an ordinary family house on Rothschild Boulevard, built in the early nineteen twenties in the ornate eclectic style, with painted floor tiles and decorated walls. At the end of that decade Eliyahu Golomb and his wife Ada moved in. Golomb is often called the unofficial founder of the Haganah, the Jewish community's underground defence force under the British Mandate. The house became its headquarters in all but name. Leaders met here until the small hours. Some of the biggest decisions of the period were taken here, on the Tower and Stockade settlements, on clandestine immigration, and on founding the Palmach strike force. They met on the front balcony, open to the street and hiding almost nothing. The thinking was that the British would never look for a secret command post in such an obvious place, and they were proved correct. In 1954 a new owner wanted to replace the house with an eight-storey building. Golda Meir joined the campaign to stop him, and a public council raised the money to buy it. The museum opened in 1961. Two rooms of the family home were restored as they had been. The decorator who had painted the walls in Golomb's day was even asked back, to paint them again in the same colours.",
+    "audioPath": "audio/il-tlv-haganah-museum-en_l.m4a",
+    "duration": 79.7,
+    "breakPoints": [
+     0.0,
+     12.955,
+     17.709,
+     26.327,
+     29.198,
+     31.744,
+     42.215,
+     46.882,
+     54.671,
+     60.393,
+     66.319,
+     68.989,
+     72.688
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "מוזיאון ההגנה (Haganah Museum) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/מוזיאון_ההגנה"
+   },
+   {
+    "title": "Eliyahu Golomb – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eliyahu_Golomb"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-engel-house-en",
+  "placeId": "il-tlv-engel-house",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Engel House. Built in 1933, it was the first building in Tel Aviv raised on pillars. Some call it the building that put Tel Aviv on its feet.",
+    "audioPath": "audio/il-tlv-engel-house-en_s.m4a",
+    "duration": 9.8,
+    "breakPoints": [
+     0.0,
+     1.075,
+     6.707
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Engel House was designed by Ze'ev Rechter, fresh from Paris and under the spell of Le Corbusier. He lifted the whole building on slim pillars, so the garden and the breeze could flow underneath. The city at first refused to give him credit for the open ground floor, then changed its mind and allowed the same idea in thousands of buildings. Since then, a great deal of Israel has stood on stilts.",
+    "audioPath": "audio/il-tlv-engel-house-en_m.m4a",
+    "duration": 24.8,
+    "breakPoints": [
+     0.0,
+     6.41,
+     12.004,
+     21.609
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Engel House looks calm enough, but in 1933 it was a small revolution. Its owner, Sarah Engel, had come from England and wanted good flats to rent, and she lived in one of them herself. Her architect, Ze'ev Rechter, had just come back from studying in Paris. While most of his colleagues looked to the Bauhaus school in Germany, Rechter was inspired by Le Corbusier, and especially by the Villa Savoye, finished only a few years earlier. So he lifted the building on pillars. The open ground floor let the garden carry on under the house, gave walkers a sense of space, and let the sea breeze through. On the roof he put a shared garden and a gym, under a concrete pergola that announced the roof from the street. Getting a permit was a long fight. The city refused at first to leave the open floor out of the building rights, but it was persuaded, and it went on to allow such floors in thousands more buildings. Some people call this the building that put Tel Aviv on its feet. In the Second World War the open floor was bricked up as a shelter and even served as a temporary British command post. A careful four-year restoration, finished in 2019, opened the pillars to the street once again.",
+    "audioPath": "audio/il-tlv-engel-house-en_l.m4a",
+    "duration": 74.5,
+    "breakPoints": [
+     0.0,
+     5.325,
+     12.546,
+     17.085,
+     28.001,
+     30.163,
+     37.854,
+     44.423,
+     46.547,
+     56.619,
+     60.183,
+     68.07
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "בית אנגל (Engel House) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/בית_אנגל"
+   },
+   {
+    "title": "White City, Tel Aviv – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-rothschild-boulevard-en",
+  "placeId": "il-tlv-rothschild-boulevard",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Rothschild Boulevard follows a shallow valley between the old sand dunes. Today its central strip, shaded by ficus trees, is one long walk of cyclists, strollers and kiosks.",
+    "audioPath": "audio/il-tlv-rothschild-boulevard-en_s.m4a",
+    "duration": 11.4,
+    "breakPoints": [
+     0.0,
+     4.495
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Rothschild Boulevard is one of the oldest streets in Tel Aviv, and its residents soon asked to name it after Baron Edmond de Rothschild, a great patron of Jewish settlement. Its shady central strip carries walkers, cyclists and a string of restored kiosks. From the nineteen sixties it slid into decay, then came back as the heart of the financial district. In 2011 it was the centre of the social justice protests over housing.",
+    "audioPath": "audio/il-tlv-rothschild-boulevard-en_m.m4a",
+    "duration": 28.5,
+    "breakPoints": [
+     0.0,
+     11.577,
+     17.056,
+     23.444
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Rothschild Boulevard owes its shape to the sand. When the dunes were levelled for the first houses of Tel Aviv, this line followed a shallow valley between them, and it became the town's grand boulevard. Residents soon asked to name it after Baron Edmond de Rothschild, a great patron of Jewish settlement in the land. Some of the city's oldest buildings stand along it. Down at the Herzl Street end, one house from 1909 now belongs to the French Institute. At the corner of Allenby Street, the Lederberg House of 1925 is covered with big ceramic murals by Ze'ev Raban, showing a pioneer sowing and harvesting, a shepherd, and Jerusalem. Further up, many of the white nineteen thirties buildings belong to the White City, the cluster of modernist architecture that UNESCO made a World Heritage Site. From the nineteen sixties to the eighties the boulevard fell into decay. Then the old buildings were restored, residents moved back, and banks and offices followed, until it became the heart of the financial district. After a design competition in 1995, the central strip got paths for walkers and cyclists, and the old kiosks were brought back to life. And in the summer of 2011, the protests over housing began with a single tent at the boulevard's northern end, and hundreds more followed.",
+    "audioPath": "audio/il-tlv-rothschild-boulevard-en_l.m4a",
+    "duration": 83.8,
+    "breakPoints": [
+     0.0,
+     2.866,
+     11.841,
+     19.227,
+     22.35,
+     28.659,
+     41.502,
+     52.12,
+     56.413,
+     65.429,
+     75.085
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Rothschild Boulevard – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rothschild_Boulevard"
+   },
+   {
+    "title": "History of Tel Aviv – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
+   },
+   {
+    "title": "White City of Tel-Aviv – the Modern Movement – UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/1096"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-habima-theatre-en",
+  "placeId": "il-tlv-habima-theatre",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Habima Theatre. Israel's national theatre grew up in revolutionary Moscow, where in 1922 it premiered The Dybbuk, the play that became its signature.",
+    "audioPath": "audio/il-tlv-habima-theatre-en_s.m4a",
+    "duration": 10.6,
+    "breakPoints": [
+     0.0,
+     1.249
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Habima Theatre takes its name from the bimah, the raised platform in a synagogue. The company began in 1912 as amateurs acting in Hebrew, moved to Moscow, and was trained there with help from Stanislavski himself. After years of touring it settled in this country for good in 1931. The actors moved into this building in 1945, before it was even finished. In 1958 Habima became the first organisation ever to receive the Israel Prize.",
+    "audioPath": "audio/il-tlv-habima-theatre-en_m.m4a",
+    "duration": 30.7,
+    "breakPoints": [
+     0.0,
+     4.859,
+     14.111,
+     19.174,
+     24.545
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Habima Theatre has travelled further than most theatres ever do. It was founded in 1912 in Bialystok, then part of the Russian Empire, as an amateur company acting in Hebrew. Because it performed in Hebrew and dealt with Jewish life, the Russian authorities banned it, so it took to the road. From 1918 it worked under the wing of the Moscow Art Theatre, and Konstantin Stanislavski arranged for the actors to be trained by the director Yevgeny Vakhtangov. In 1922 they premiered The Dybbuk, which became the company's signature production. In 1926 Habima set out from the Soviet Union on a world tour, and the next year the troupe split, with some actors staying in America. The rest came to this land, and in 1931 they settled here for good. The cornerstone of this building was laid in 1935, and the actors moved in during 1945, before the work was even finished. In 1958 Habima was declared the national theatre, and it received the Israel Prize, the first time the prize went to an organisation rather than a person. A long renovation by the architect Ram Karmi reopened the building in 2012, with four halls of different sizes, each in its own colour. The largest, the blue Rovina hall, seats more than nine hundred people.",
+    "audioPath": "audio/il-tlv-habima-theatre-en_l.m4a",
+    "duration": 85.5,
+    "breakPoints": [
+     0.0,
+     4.083,
+     12.166,
+     18.948,
+     30.967,
+     36.891,
+     46.682,
+     51.428,
+     60.883,
+     72.014,
+     81.481
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Habima Theatre – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Habima_Theatre"
+   },
+   {
+    "title": "Habima Square – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Habima_Square"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-charles-bronfman-auditorium-en",
+  "placeId": "il-tlv-charles-bronfman-auditorium",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Charles Bronfman Auditorium. Home of the Israel Philharmonic, it opened in 1957 with Leonard Bernstein conducting and Arthur Rubinstein at the piano.",
+    "audioPath": "audio/il-tlv-charles-bronfman-auditorium-en_s.m4a",
+    "duration": 10.9,
+    "breakPoints": [
+     0.0,
+     2.031
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Charles Bronfman Auditorium is better known in Hebrew as Heichal HaTarbut, the hall of culture. It is the largest concert hall in Tel Aviv and the home of the Israel Philharmonic Orchestra. It opened in 1957 with Leonard Bernstein on the podium and Arthur Rubinstein at the piano. After a rebuild with new acoustics by the Japanese designer Yasuhisa Toyota, it reopened in 2013 with Mahler's Fifth Symphony, under Zubin Mehta.",
+    "audioPath": "audio/il-tlv-charles-bronfman-auditorium-en_m.m4a",
+    "duration": 29.7,
+    "breakPoints": [
+     0.0,
+     6.46,
+     12.278,
+     19.203
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Charles Bronfman Auditorium is the big concert hall on Habima Square, and this whole square was planned for culture from the start. Patrick Geddes, who drew up Tel Aviv's master plan in the nineteen twenties, imagined a kind of modern acropolis here. The hall opened in October 1957 as the Fredric Mann Auditorium, named after its donor. It was designed by Dov Karmi, Ze'ev Rechter and Yaakov Rechter, and it became the home of the Israel Philharmonic Orchestra. Leonard Bernstein conducted the opening concert, with Arthur Rubinstein as the soloist. In Hebrew everyone calls it Heichal HaTarbut, the hall of culture, and it is the largest concert hall in the city. Between 2011 and 2013 it was rebuilt, with new acoustics by the Japanese designer Yasuhisa Toyota. It reopened in May 2013 with Mahler's Fifth Symphony, conducted by Zubin Mehta, and with a new name, after the Canadian American donor Charles Bronfman. The square outside has its own history. In June 1948, while Jerusalem was under siege, a ceremony here declared the Israel Defence Forces the national army. For years most of the square was a car park. Then the artist Dani Karavan redesigned it, and in 2010 the cars went underground, into a car park with a thousand spaces, leaving the open plaza on top.",
+    "audioPath": "audio/il-tlv-charles-bronfman-auditorium-en_l.m4a",
+    "duration": 88.5,
+    "breakPoints": [
+     0.0,
+     8.176,
+     15.869,
+     23.088,
+     31.604,
+     37.623,
+     44.866,
+     52.892,
+     63.657,
+     66.161,
+     74.924,
+     77.598
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Heichal HaTarbut (Charles Bronfman Auditorium) – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Heichal_HaTarbut"
+   },
+   {
+    "title": "Habima Square – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Habima_Square"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-eyal-ofer-pavilion-en",
+  "placeId": "il-tlv-eyal-ofer-pavilion",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Eyal Ofer Pavilion. For more than sixty years this gallery carried the name of the cosmetics queen Helena Rubinstein, until a new donor's name replaced it.",
+    "audioPath": "audio/il-tlv-eyal-ofer-pavilion-en_s.m4a",
+    "duration": 10.1,
+    "breakPoints": [
+     0.0,
+     1.736
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Eyal Ofer Pavilion is the contemporary art wing of the Tel Aviv Museum of Art. It opened in 1959 with money from Helena Rubinstein, the cosmetics magnate, who came to the opening herself. It was meant to be the first piece of a grand new museum on this square, but the museum went elsewhere. When the pavilion was renamed for a new donor, residents fought to keep her name, and won a plaza instead.",
+    "audioPath": "audio/il-tlv-eyal-ofer-pavilion-en_m.m4a",
+    "duration": 26.5,
+    "breakPoints": [
+     0.0,
+     6.114,
+     14.314,
+     20.07
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Eyal Ofer Pavilion is the low gallery on the corner of the square, and its name tells a little story about money and memory. In the nineteen fifties the Tel Aviv Museum of Art was still in the old Dizengoff house. A whole new museum was planned here, beside the theatre and the concert hall. The museum's director and the mayor went looking for donors, and found Helena Rubinstein, the Polish-born Jewish cosmetics magnate. She paid for the first wing, which would carry her name. It opened in January 1959, and she came to the ceremony herself. Then, in 1962, the city decided to build the main museum somewhere else. The site was too small, it said, and there was a public row about cutting down the old sycamore trees here. The trees stayed, and became Ya'akov Garden. The Rubinstein pavilion carried on alone, and today it shows contemporary art. In 2019 the family of Eyal and Marilyn Ofer gave five million dollars for a renovation, and afterwards the pavilion took the new donor's name. Not everyone agreed. A group of residents fought a long campaign against removing a woman's name from public space. In 2024 the case ended in a compromise, and the plaza next to the pavilion was named after Helena Rubinstein.",
+    "audioPath": "audio/il-tlv-eyal-ofer-pavilion-en_l.m4a",
+    "duration": 81.2,
+    "breakPoints": [
+     0.0,
+     8.321,
+     14.079,
+     18.766,
+     27.288,
+     30.428,
+     35.616,
+     41.176,
+     47.567,
+     50.363,
+     55.334,
+     65.487,
+     67.017,
+     73.103
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "ביתן איל עופר (Eyal Ofer Pavilion, formerly the Helena Rubinstein Pavilion) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/ביתן_איל_עופר"
+   },
+   {
+    "title": "Habima Square – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Habima_Square"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-dizengoff-center-en",
+  "placeId": "il-tlv-dizengoff-center",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Dizengoff Center. Israel's first shopping mall straddles the street, its two halves joined by bridges and tunnels, and it took eleven years to finish.",
+    "audioPath": "audio/il-tlv-dizengoff-center-en_s.m4a",
+    "duration": 9.5,
+    "breakPoints": [
+     0.0,
+     1.394
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Dizengoff Center was Israel's first mall. Building began in 1972, the first shop opened in 1977, and the rest was finished in 1983. It sits on both sides of the street, joined by skywalks and tunnels, with around four hundred shops and a cinema. On Fridays it hosts a big food fair. Some blame it for the decline of Dizengoff Street, which lost many of its shoppers to the mall.",
+    "audioPath": "audio/il-tlv-dizengoff-center-en_m.m4a",
+    "duration": 26.3,
+    "breakPoints": [
+     0.0,
+     2.85,
+     11.509,
+     18.507,
+     20.962
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Dizengoff Center is named after Meir Dizengoff, the city's first mayor, and it was the first shopping mall in Israel. It was designed by the architect Yitzhak Yashar. It stands on the site of Nordiya, a neighbourhood begun in the nineteen twenties by homeless newcomers who organised to build homes of their own. Construction started in 1972. The first shop opened five years later, and the whole centre was not finished until 1983. The mall straddles Dizengoff Street, with its two halves linked by skywalks overhead and passages underground. There are around four hundred shops, a cinema, a rooftop swimming pool, and a residential tower whose zigzag shape was inspired by a rose. Every Friday the halls fill with a food fair, with food from many cuisines. About forty thousand people come on an ordinary weekday, and twice that during the holidays. The mall changed the street outside. In its heyday, Dizengoff Street was called the Champs-Élysées of Tel Aviv, and Hebrew even gained a verb, lehizdangef, meaning to stroll down Dizengoff. Then the mall arrived and pulled the shoppers indoors, and the street went into a long decline. It has never quite lost its cafés, though. Underground, the centre also has a bomb shelter with toilets and showers, and rooms for families.",
+    "audioPath": "audio/il-tlv-dizengoff-center-en_l.m4a",
+    "duration": 82.1,
+    "breakPoints": [
+     0.0,
+     7.839,
+     11.001,
+     19.946,
+     22.737,
+     28.922,
+     35.986,
+     45.252,
+     49.818,
+     55.763,
+     57.748,
+     67.97,
+     73.442,
+     75.966
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Dizengoff Center – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dizengoff_Center"
+   },
+   {
+    "title": "Dizengoff Street – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dizengoff_Street"
+   },
+   {
+    "title": "History of Tel Aviv – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-dizengoff-square-en",
+  "placeId": "il-tlv-dizengoff-square",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Dizengoff Square. Genia Averbuch designed it in 1934 as a circle where six streets meet, and it was soon nicknamed the Étoile of Tel Aviv.",
+    "audioPath": "audio/il-tlv-dizengoff-square-en_s.m4a",
+    "duration": 10.0,
+    "breakPoints": [
+     0.0,
+     1.328
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Dizengoff Square is named after Zina Dizengoff, the first mayor's wife. In 1978 it was lifted onto a raised plaza with the traffic running underneath. In 1986 Yaacov Agam added his Fire and Water fountain, with painted wheels that turned, shot jets of water and flames, and played music. In 2018 the square came back down to street level, and the fountain returned without its colours.",
+    "audioPath": "audio/il-tlv-dizengoff-square-en_m.m4a",
+    "duration": 27.4,
+    "breakPoints": [
+     0.0,
+     4.811,
+     10.888,
+     21.249
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Dizengoff Square is named after Zina Dizengoff, the wife of the first mayor, and it is a small lesson in how cities change their minds. In 1934 a young city held a design competition, and the winner was the architect Genia Averbuch. Her plan was a round plaza where six streets meet, with rules for the buildings around it, and people called it the Étoile of Tel Aviv. In the city's master plan this was meant to be a busy commercial centre, a contrast to the cultural square near Habima. By 1978 the traffic had grown so heavy that the square was rebuilt on two levels. Cars went underneath, and pedestrians climbed ramps to a raised plaza on top. In 1986 the artist Yaacov Agam installed his Fire and Water fountain, the work of ten years. It was a kinetic sculpture of big jagged wheels in bright geometric colours. At set times the wheels turned, water shot upwards, fire spat into the air, and music played. Some residents grumbled about the cost of keeping it running. In 2016 the city decided to bring the square back down to street level, and the work was finished in 2018. The fountain came back too, but without its colours and its machinery.",
+    "audioPath": "audio/il-tlv-dizengoff-square-en_l.m4a",
+    "duration": 77.3,
+    "breakPoints": [
+     0.0,
+     8.916,
+     16.357,
+     24.924,
+     32.771,
+     38.843,
+     43.812,
+     50.883,
+     55.957,
+     62.145,
+     65.762,
+     73.354
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Dizengoff Square – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dizengoff_Square"
+   },
+   {
+    "title": "Fire and Water Fountain – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fire_and_Water_Fountain"
+   },
+   {
+    "title": "Habima Square – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Habima_Square"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-cinema-hotel-en",
+  "placeId": "il-tlv-cinema-hotel",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Cinema Hotel. This curved building was the Esther Cinema, a thousand-seat picture palace whose very first film, in 1939, was Snow White and the Seven Dwarfs.",
+    "audioPath": "audio/il-tlv-cinema-hotel-en_s.m4a",
+    "duration": 11.7,
+    "breakPoints": [
+     0.0,
+     1.39
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Cinema Hotel was built as a cinema by Esther and Moshe Nathaniel, who had come from Aden in 1924. It had a thousand seats, and it was the first building in the country with central air conditioning. It showed the best of Hollywood, but it also served as a synagogue on the holidays, a boxing hall, and a place for political rallies. In 1998 the family turned it into a hotel.",
+    "audioPath": "audio/il-tlv-cinema-hotel-en_m.m4a",
+    "duration": 25.5,
+    "breakPoints": [
+     0.0,
+     7.654,
+     13.554,
+     22.072
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Cinema Hotel was once the Esther Cinema, and the building still remembers it. It was put up in 1938 and 1939 by Esther and Moshe Nathaniel, a couple from Aden who came to the country in 1924. With their family they built around twenty-five buildings in Tel Aviv. Their architects were Yehuda Magidovitch and his son Raphael, and they ignored some of the rules laid down for the square. They raised the building on pillars and curved its front inwards, wrapping it in balconies like a ribbon. Inside were a grand foyer, a monumental staircase, and a hall for a thousand people, with boxes upstairs fitted with leather armchairs. It was the first building in the country with central air conditioning. The first film shown was Snow White and the Seven Dwarfs. Later came Ben-Hur, Woodstock and Dirty Harry. The hall also served as a synagogue on the holidays, as a boxing venue and as a place for political rallies. On the corner, the city's first department store opened. For more than fifty years the family ran the cinema. In 1998 they began turning it into a hotel, which opened in 2001. The lobby and the staircase were preserved, and the old leather armchairs and the great projectors from the thirties and forties are on show inside.",
+    "audioPath": "audio/il-tlv-cinema-hotel-en_l.m4a",
+    "duration": 81.8,
+    "breakPoints": [
+     0.0,
+     4.983,
+     15.172,
+     19.489,
+     26.759,
+     33.171,
+     42.609,
+     46.681,
+     50.154,
+     53.227,
+     60.508,
+     63.708,
+     66.987,
+     73.028
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "קולנוע אסתר (Esther Cinema) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/קולנוע_אסתר"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-tel-aviv-promenade-en",
+  "placeId": "il-tlv-tel-aviv-promenade",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Tel Aviv Promenade runs along the sea from the old Tel Aviv port to Jaffa. This stretch is named after a former mayor, Shlomo Lahat.",
+    "audioPath": "audio/il-tlv-tel-aviv-promenade-en_s.m4a",
+    "duration": 9.0,
+    "breakPoints": [
+     0.0,
+     5.422
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Tel Aviv Promenade was first built in 1939, just as the Second World War began. The British banned swimming, the city poured its sewage into the sea, and the seaside cafés turned into shady bars, gambling dens and brothels. Only in the nineteen eighties was the sewage sent to a treatment plant and the beaches cleaned up. The new promenade opened in 1982, paved with pebbles, and the city came back to the sea.",
+    "audioPath": "audio/il-tlv-tel-aviv-promenade-en_m.m4a",
+    "duration": 28.2,
+    "breakPoints": [
+     0.0,
+     6.529,
+     16.251,
+     22.017
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Tel Aviv Promenade is the city's front porch, but for a long time Tel Aviv turned its back on the sea. In the late nineteen thirties the council decided to build a promenade to separate the bathers from the strollers. The first one, along this very street, opened in 1939, a narrow walkway raised above the water. Then the Second World War began, and the British authorities banned bathing. The young city was also pouring its sewage into the sea, so the beaches were closed for health reasons too. The seaside hotels and cafés slid into questionable bars, gambling joints and brothels, and the city's social life moved inland, to Dizengoff Street. The cure came in the nineteen eighties. A new treatment plant took the sewage away from the sea, and breakwaters were built offshore, which made the beaches much wider. The old promenade was knocked down and rebuilt, broad and paved with pebbles, and the first section opened in 1982. In 1998 this stretch was named after Shlomo Lahat, the mayor who pushed the project through. In 2011 the city renovated the promenade again, and now it runs all the way from the old Tel Aviv port to the port of Jaffa. Near Jaffa, the outline of the town's vanished walls is marked in the paving.",
+    "audioPath": "audio/il-tlv-tel-aviv-promenade-en_l.m4a",
+    "duration": 80.1,
+    "breakPoints": [
+     0.0,
+     7.086,
+     13.801,
+     21.053,
+     25.473,
+     31.716,
+     42.195,
+     44.196,
+     51.63,
+     59.669,
+     66.185,
+     75.212
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Tel Aviv Promenade – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tel_Aviv_Promenade"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-opera-tower-en",
+  "placeId": "il-tlv-opera-tower",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Opera Tower. It stands where the Kessem Cinema used to be, and in 1949 that cinema was home to Israel's first Knesset, the brand new parliament.",
+    "audioPath": "audio/il-tlv-opera-tower-en_s.m4a",
+    "duration": 10.4,
+    "breakPoints": [
+     0.0,
+     1.263
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Opera Tower took its name from the Israeli Opera, which performed in the old Kessem Cinema on this site from 1958 until 1982. Before that, the cinema had housed the first Knesset. The tower went up in 1993, and its architects could not agree on a colour. One wanted pink, one wanted blue, and the developer chose pink. Years of salty sea air weakened the stone, and the new cladding is white and blue.",
+    "audioPath": "audio/il-tlv-opera-tower-en_m.m4a",
+    "duration": 27.5,
+    "breakPoints": [
+     0.0,
+     10.267,
+     13.365,
+     18.547,
+     22.699
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Opera Tower is a pink-era landmark with a surprising past. In the early nineteen thirties a hotel stood here, and in 1945 the Kessem Cinema was built next door. During the war of 1948 the cinema housed the headquarters of the navy. Then, from March to December 1949, it became the home of the first Knesset, Israel's new parliament, which is why the square here is called Knesset Square. When the Knesset moved to Jerusalem, the building passed to the city council, then to the tax office. In 1958 the Israeli Opera moved in, and it stayed until 1982, which is why everybody calls this Opera Square. The cinema was demolished in 1988, and this tower was finished in 1993. Its architects, Avraham Yaski and Yossi Sivan, designed it in an unmistakably American postmodern style. The pointed arches on the lower floors echo the front of the old cinema. Then came the argument over colour. Yaski wanted pink, inspired by buildings put up for the Olympic Games in Los Angeles. Sivan wanted blue. The developer stepped in and chose pink, which could be seen from far away. The sea air was not kind to it. Over the years the stone panels weakened and some fell, and in 2017 it was decided to re-clad the whole building in aluminium, this time in white and blue.",
+    "audioPath": "audio/il-tlv-opera-tower-en_l.m4a",
+    "duration": 86.9,
+    "breakPoints": [
+     0.0,
+     4.132,
+     11.475,
+     16.455,
+     27.26,
+     33.702,
+     42.552,
+     48.444,
+     55.878,
+     60.276,
+     62.497,
+     68.383,
+     69.858,
+     74.261,
+     76.169
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "מגדל האופרה (Opera Tower) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/מגדל_האופרה"
+   },
+   {
+    "title": "Opera Tower (Tel Aviv) – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Opera_Tower_(Tel_Aviv)"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-hassan-bek-mosque-en",
+  "placeId": "il-tlv-hassan-bek-mosque",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Hassan Bek Mosque. An Ottoman governor of Jaffa began it in 1916, and its slender minaret is now twice as tall as the original.",
+    "audioPath": "audio/il-tlv-hassan-bek-mosque-en_s.m4a",
+    "duration": 9.7,
+    "breakPoints": [
+     0.0,
+     1.577
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Hassan Bek Mosque was ordered by Hassan Bey, Jaffa's Ottoman governor during the First World War. He chose the spot on purpose, to stop Tel Aviv spreading west towards the sea. His designer was Jaffa's city engineer, a Jewish man named Ben-Zion Gini. After 1948 the Arab neighbourhood around it, Manshiya, was cleared away, but the mosque survived. Its minaret was later rebuilt twice as tall, and prayers are held here regularly.",
+    "audioPath": "audio/il-tlv-hassan-bek-mosque-en_m.m4a",
+    "duration": 28.2,
+    "breakPoints": [
+     0.0,
+     6.492,
+     11.263,
+     16.377,
+     23.139
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Hassan Bek Mosque has spent its whole life on a frontier. It was ordered by Hassan Bey, who governed Jaffa for the Ottomans from 1914 to 1916. Jaffa and the brand new Tel Aviv were both growing fast, and he chose this plot deliberately, to block Tel Aviv's growth to the west. The design was by Ben-Zion Gini, Jaffa's Jewish city engineer. Work began in 1916, the war slowed it down, and it was finished in 1923. The mosque was built of white limestone rather than the usual local sandstone, with colourful glazed windows. It belonged to Manshiya, the northern neighbourhood of Arab Jaffa. In the months of fighting before the British withdrawal in 1948, snipers often fired from its minaret. Afterwards the neighbourhood around it was razed, and office towers and a seaside park took its place. The mosque was spared, partly because the authorities did not want to be seen destroying a Muslim house of worship. It stood empty and neglected for years. In 1979 it emerged that the mosque had been sold to a developer, and there was a storm of protest. The sale was cancelled and the building returned to Jaffa's Muslim community. They rebuilt the minaret, twice as tall as before, and today prayers are held here again.",
+    "audioPath": "audio/il-tlv-hassan-bek-mosque-en_l.m4a",
+    "duration": 80.6,
+    "breakPoints": [
+     0.0,
+     3.639,
+     10.277,
+     18.824,
+     23.103,
+     29.383,
+     36.563,
+     40.687,
+     47.597,
+     53.667,
+     60.643,
+     63.35,
+     70.4,
+     75.142
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Hassan Bek Mosque – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-nahalat-binyamin-en",
+  "placeId": "il-tlv-nahalat-binyamin",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Nahalat Binyamin. Until 1987, some sixty thousand vehicles a day drove down this street. Then it went car-free, and twice a week it fills with craft stalls.",
+    "audioPath": "audio/il-tlv-nahalat-binyamin-en_s.m4a",
+    "duration": 10.4,
+    "breakPoints": [
+     0.0,
+     1.455,
+     6.725
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Nahalat Binyamin means the estate of Binyamin. Officially that is Theodor Herzl's Hebrew name, but local lore says the founders also had in mind Baron Rothschild, another Binyamin, hoping for his money. They were shopkeepers, craftsmen, a baker and a laundress. In 1987 the street became a pedestrian mall with Israel's first arts and crafts fair. On Tuesdays and Fridays, more than two hundred artists set up their stalls.",
+    "audioPath": "audio/il-tlv-nahalat-binyamin-en_m.m4a",
+    "duration": 29.0,
+    "breakPoints": [
+     0.0,
+     3.401,
+     14.13,
+     17.772,
+     24.561
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Nahalat Binyamin was the neighbourhood of people who could not afford the first Tel Aviv. The wealthier families of Ahuzat Bayit had a loan from the Jewish National Fund. The Nahalat Binyamin society, made up of clerks, craftsmen, shopkeepers, booksellers, a baker and a laundress, was turned down. In 1911 a journalist known as Rabbi Binyamin wrote an angry article accusing the institutions of favouring the rich. Soon afterwards the society bought a long strip of dunes, divided it into thirty-five plots, and started building simple stone houses. Officially the name honours Theodor Herzl, whose Hebrew name was Binyamin. Local lore says the founders also had in mind Baron Rothschild, whose Hebrew name was Binyamin too, and who might be persuaded to pay. In 1912 the little neighbourhood became part of Tel Aviv, and for a while this was the longest street in town. In the nineteen twenties it turned into the main shopping street, with extra floors added and shops at street level. By the nineteen eighties it was one of the noisiest streets in the city, with some sixty thousand vehicles a day. In 1987 it was closed to cars, and the city started an arts and crafts fair here, the first of its kind in Israel. Today more than two hundred artists show their work every Tuesday and Friday.",
+    "audioPath": "audio/il-tlv-nahalat-binyamin-en_l.m4a",
+    "duration": 84.5,
+    "breakPoints": [
+     0.0,
+     5.499,
+     10.552,
+     18.937,
+     27.717,
+     36.485,
+     41.316,
+     50.43,
+     57.696,
+     64.802,
+     71.537,
+     79.981
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Nahalat Binyamin – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nahalat_Binyamin"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-carmel-market-en",
+  "placeId": "il-tlv-carmel-market",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Carmel Market. Tel Aviv's biggest market was started around 1920 by refugees from revolutionary Russia, whose only remaining wealth was a few plots of land along this street.",
+    "audioPath": "audio/il-tlv-carmel-market-en_s.m4a",
+    "duration": 12.1,
+    "breakPoints": [
+     0.0,
+     1.238
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Carmel Market began with a bad investment. In 1913, wealthy Jews in Russia were urged to buy plots in the new Hebrew city, as something to leave their children. Then came the revolution. They fled with nothing, owning only these plots, and they were in no shape for the manual labour on offer. So they asked to open a fruit and vegetable market. Mayor Dizengoff said yes, and around 1920 the market opened.",
+    "audioPath": "audio/il-tlv-carmel-market-en_m.m4a",
+    "duration": 26.3,
+    "breakPoints": [
+     0.0,
+     2.821,
+     10.82,
+     12.497,
+     18.719,
+     21.943
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Carmel Market is Tel Aviv's biggest market, and it was born from a bad investment. In 1913, on a visit to Russia, the Zionist official Arthur Ruppin encouraged Jews there to buy land in the new Hebrew city growing on the dunes. A group of wealthy families bought plots along this street, not to live on, but as something to leave to their children. Then came the October Revolution. The families fled to this country with empty hands, and all that remained to them were their plots of land, between Allenby Street and Jaffa's Manshiya quarter. People called them Ruppin's refugees. The work on offer here was mostly manual labour, which they were not used to, so they asked instead to open a market for fruit and vegetables. There were plenty of objections, but Mayor Meir Dizengoff gave his permission, and the little market opened officially around 1920. A few years later it took the name of its street, the Carmel. It grew along the whole length of the street, and spilled into the lanes of the Yemenite Quarter next door, a neighbourhood founded by Yemenite Jewish immigrants in 1906. Today it sells mostly food, but also clothes, flowers and household goods, and it is open every day except Saturday. Together with Nahalat Binyamin, it forms one of the largest car-free areas in the city.",
+    "audioPath": "audio/il-tlv-carmel-market-en_l.m4a",
+    "duration": 83.0,
+    "breakPoints": [
+     0.0,
+     5.545,
+     15.736,
+     22.852,
+     25.056,
+     35.073,
+     37.541,
+     46.395,
+     55.141,
+     58.475,
+     69.311,
+     77.383
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "שוק הכרמל (Carmel Market) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/שוק_הכרמל"
+   },
+   {
+    "title": "Carmel Market – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carmel_Market"
+   },
+   {
+    "title": "Kerem HaTeimanim – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kerem_HaTeimanim"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-neve-tzedek-en",
+  "placeId": "il-tlv-neve-tzedek",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Neve Tzedek. Founded in 1887, twenty-two years before Tel Aviv, it is usually called the first Jewish neighbourhood built outside the walls of old Jaffa.",
+    "audioPath": "audio/il-tlv-neve-tzedek-en_s.m4a",
+    "duration": 11.0,
+    "breakPoints": [
+     0.0,
+     1.188
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Neve Tzedek means oasis of justice, a phrase from the Book of Jeremiah. Its low houses and narrow lanes were built by families escaping crowded Jaffa. In the early nineteen hundreds it drew writers and artists, among them the future Nobel laureate Shmuel Yosef Agnon and the painter Nachum Gutman. By the nineteen sixties it was crumbling, and there were plans to flatten it for high-rises. Preservation won, and now it is a fashionable, upmarket address.",
+    "audioPath": "audio/il-tlv-neve-tzedek-en_m.m4a",
+    "duration": 29.6,
+    "breakPoints": [
+     0.0,
+     4.734,
+     9.991,
+     20.121,
+     25.443
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Neve Tzedek is usually called the first Jewish neighbourhood outside the walls of Jaffa. In 1883 the family of Aharon Chelouche, a Jaffa businessman, moved out to these sands, and dozens of families followed. Together with Shimon Rokach, Chelouche founded the neighbourhood officially in 1887, twenty-two years before Tel Aviv. The name means oasis of justice, a phrase from the Book of Jeremiah. The houses were low and the streets narrow, with touches of art nouveau, and some homes boasted a luxury of the day, their own bathroom. At the start of the twentieth century this was the cultural centre of the young Jewish town taking shape here. Shmuel Yosef Agnon, who would win the Nobel Prize for literature, lived here, and so did the painter Nachum Gutman, and both of them wrote about it. The writers Yosef Haim Brenner and Devorah Baron lived in a house on Rokach Street. Rabbi Abraham Isaac Kook was the neighbourhood's first rabbi. Then Tel Aviv grew north, the well-off moved away, and the salty air ate at the old buildings. By the nineteen sixties Neve Tzedek was badly decayed, and it was slated for demolition to make way for tower blocks. Instead, many of its buildings were declared worth preserving. Restoration began at the end of the nineteen eighties, and today it is a fashionable corner of the city.",
+    "audioPath": "audio/il-tlv-neve-tzedek-en_l.m4a",
+    "duration": 84.8,
+    "breakPoints": [
+     0.0,
+     5.459,
+     14.471,
+     22.756,
+     27.201,
+     35.385,
+     42.163,
+     51.949,
+     57.296,
+     61.201,
+     67.125,
+     74.929,
+     78.694
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Neve Tzedek – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Neve_Tzedek"
+   },
+   {
+    "title": "History of Tel Aviv – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-suzanne-dellal-centre-en",
+  "placeId": "il-tlv-suzanne-dellal-centre",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Suzanne Dellal Centre. Home to Batsheva and Israel's oldest modern dance company, it fills old school buildings joined by a piazza where a street once ran.",
+    "audioPath": "audio/il-tlv-suzanne-dellal-centre-en_s.m4a",
+    "duration": 10.9,
+    "breakPoints": [
+     0.0,
+     1.738
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Suzanne Dellal Centre opened in 1989, created by the family of Jack Dellal of London and Manchester in memory of their daughter Suzanne. The architect Elisha Rubin restored a girls' school and a boys' school, took down the walls between them, and persuaded the city to remove the street that divided them. An old well turned up during the building work. In 2010 the centre won the Israel Prize.",
+    "audioPath": "audio/il-tlv-suzanne-dellal-centre-en_m.m4a",
+    "duration": 26.0,
+    "breakPoints": [
+     0.0,
+     10.201,
+     20.328,
+     23.007
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Suzanne Dellal Centre is the home of contemporary dance in Israel, and it lives in a set of old schoolrooms. A century ago this compound held the Yechieli Girls School and the Alliance School for boys, and nearby stood Tel Aviv's first teachers' college. After the Second World War much of Neve Tzedek fell into decay, and by the nineteen eighties these buildings were empty and crumbling. The college had collapsed altogether. In 1986 a plan was made to bring the compound back to life as a dance centre. It was funded by the family of Jack Dellal, of Manchester and London, in memory of his late daughter Suzanne, together with the city and the government. The architect Elisha Rubin kept as much of the old buildings as he could. He also asked the city to remove Yechieli Street, which ran between the two schools. When the city agreed, the walls and gates came down, and the buildings were gathered around one central square. During the work, an old water well was discovered. A row of eucalyptus trees leads from the main building straight towards the park and the beach. The centre opened in 1989. It is home to the Batsheva Dance Company and to Inbal, Israel's oldest modern dance company. In 2010 it was awarded the Israel Prize.",
+    "audioPath": "audio/il-tlv-suzanne-dellal-centre-en_l.m4a",
+    "duration": 80.2,
+    "breakPoints": [
+     0.0,
+     7.568,
+     17.094,
+     25.448,
+     27.535,
+     33.293,
+     42.975,
+     47.633,
+     52.848,
+     59.649,
+     62.776,
+     68.233,
+     70.691,
+     77.161
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Suzanne Dellal Centre for Dance and Theatre – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Suzanne_Dellal_Centre_for_Dance_and_Theatre"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-charles-clore-park-en",
+  "placeId": "il-tlv-charles-clore-park",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Charles Clore Park. This seaside park opened in 1974, partly on rubble from Manshiya, the Arab neighbourhood of Jaffa that was emptied in 1948.",
+    "audioPath": "audio/il-tlv-charles-clore-park-en_s.m4a",
+    "duration": 11.2,
+    "breakPoints": [
+     0.0,
+     1.368
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Charles Clore Park is named after a British financier and philanthropist. Underneath it lies Manshiya, a neighbourhood of Jaffa whose people fled or were driven out in the fighting of 1948 and were never allowed back. In the nineteen sixties its buildings were demolished for a planned business district, and the rubble was pushed into the sea as new land. The park opened in 1974, and now it hosts the party at the end of Pride.",
+    "audioPath": "audio/il-tlv-charles-clore-park-en_m.m4a",
+    "duration": 27.8,
+    "breakPoints": [
+     0.0,
+     4.745,
+     14.414,
+     22.579
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Charles Clore Park is a long stretch of lawns by the sea, and it sits on a hidden layer of history. It is named after Charles Clore, a British financier, property developer and philanthropist, whose foundation still supports causes in Israel. Before the park, this was Manshiya, the northern neighbourhood of Arab Jaffa, which reached all the way to the edge of Tel Aviv. It was heavily bombarded in 1948, and its residents fled or were driven out, and were not allowed to return. In the nineteen sixties the remaining buildings were knocked down to make way for a new central business district. The rubble was dumped along the shore and became reclaimed land, and the park was laid out on top. It opened in 1974. Only two buildings of the old neighbourhood still stand. One is the Hassan Bek Mosque, whose minaret rises at the north end of the park. The other is a stone house by the shore, now wrapped in glass, which serves as a museum. In 2007 the park had a two-year makeover. Every June the Tel Aviv Pride Parade ends here with a big party. In 2019, when the city hosted the Eurovision Song Contest, the park became the Euro Village, with nine days of music and food. In June 2021 it hosted the country's largest gathering since the pandemic began.",
+    "audioPath": "audio/il-tlv-charles-clore-park-en_l.m4a",
+    "duration": 82.4,
+    "breakPoints": [
+     0.0,
+     6.127,
+     15.742,
+     23.481,
+     31.277,
+     38.03,
+     44.153,
+     46.427,
+     49.327,
+     54.334,
+     59.798,
+     63.183,
+     67.267,
+     76.428
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Charles Clore Park – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Charles_Clore_Park"
+   },
+   {
+    "title": "Hassan Bek Mosque – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-hatachana-en",
+  "placeId": "il-tlv-hatachana",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "HaTachana was the first railway station in what is now Israel, opened in 1891. The trip to Jerusalem took nearly four hours, about as long as a carriage.",
+    "audioPath": "audio/il-tlv-hatachana-en_s.m4a",
+    "duration": 10.8,
+    "breakPoints": [
+     0.0,
+     6.211
+    ]
+   },
+   {
+    "length": "m",
+    "text": "HaTachana simply means the station. When the first test train ran, in October 1890, about ten thousand people came to watch, more than half the population of Jaffa. The locomotive flew American and French flags. The line was meant to reach Jerusalem in two hours but took nearly four. The station closed in 1948, and in 2009 it reopened as a restored leisure and entertainment compound.",
+    "audioPath": "audio/il-tlv-hatachana-en_m.m4a",
+    "duration": 26.8,
+    "breakPoints": [
+     0.0,
+     2.266,
+     11.023,
+     13.867,
+     18.362
+    ]
+   },
+   {
+    "length": "l",
+    "text": "HaTachana, the station, was the end of the line for the Jaffa to Jerusalem railway. A businessman, Joseph Navon, won the permit from the Ottoman government, but he ran short of money. He sold it to a French company, which brought its rails from France and Belgium. The first test run, in October 1890, drew around ten thousand onlookers, more than half the population of Jaffa. The locomotive was American, built by Baldwin, and it carried American and French flags. The line opened to Ramla in May 1891, and reached Jerusalem the next year. The plan had promised a two-hour trip. In fact it took three and a half to four hours, about the same as a horse and carriage. In the First World War the Ottomans tore up the line from here to Lod and used the rails to build a railway towards Beersheba. The British rebuilt it, but after 1948 the trains moved to a new station in Tel Aviv, and this one closed. For many years it lay neglected. Between 2005 and 2009 the city restored the old buildings and opened them as a leisure and entertainment compound. The trains have come back, in a way. A light rail station now stands just south of the old platforms.",
+    "audioPath": "audio/il-tlv-hatachana-en_l.m4a",
+    "duration": 75.9,
+    "breakPoints": [
+     0.0,
+     5.632,
+     12.109,
+     16.771,
+     24.622,
+     30.345,
+     35.838,
+     38.132,
+     43.34,
+     51.19,
+     58.926,
+     60.897,
+     69.902,
+     71.896
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Jaffa railway station (HaTachana) – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa_railway_station"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-etzel-house-en",
+  "placeId": "il-tlv-etzel-house",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Etzel House. A modern glass shell wraps the ruins of a stone house from 1900, one of the last remnants of the old Manshiya neighbourhood.",
+    "audioPath": "audio/il-tlv-etzel-house-en_s.m4a",
+    "duration": 9.4,
+    "breakPoints": [
+     0.0,
+     1.076
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Etzel House is a museum of the Irgun, the Jewish underground group known in Hebrew as Etzel. It is also called Beit Gidi, after the commander Amichai Paglin, whose codename was Gidi, and it remembers forty-one Irgun fighters killed in the battle for Jaffa in 1948. The house itself is a survivor. It is one of only two buildings that survive from Manshiya, the Arab neighbourhood that once stood all around it.",
+    "audioPath": "audio/il-tlv-etzel-house-en_m.m4a",
+    "duration": 27.3,
+    "breakPoints": [
+     0.0,
+     6.192,
+     18.536,
+     20.77
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Etzel House is easy to spot, a glass box that seems to have swallowed an old stone house. The stone house was built in 1900, near the end of Ottoman rule, in Manshiya, the mostly Arab neighbourhood on the northern edge of Jaffa. Manshiya was largely destroyed in the fighting of 1948, and the rest was cleared later, but this house survived as a ruin. Today it is one of the two buildings of the Etzel Museum. Etzel is the Hebrew acronym of the Irgun, a Jewish underground military group of the British Mandate years. The museum is also called Beit Gidi, after Amichai Paglin, a senior Irgun officer whose codename was Gidi. It is dedicated to forty-one Irgun fighters who died in the battle for Jaffa. That battle began in late April 1948 with an Irgun offensive and three days of mortar fire, which fell mostly on civilians. Combined with the fall of Haifa a few days before, it caused panic, and most of Jaffa's Arab population fled. The city surrendered on the fourteenth of May, the same day the state was declared up the road. The museum tells the Irgun's side of the story. The park that surrounds it on three sides covers the neighbourhood that was lost, and the fourth side faces the sea.",
+    "audioPath": "audio/il-tlv-etzel-house-en_l.m4a",
+    "duration": 78.7,
+    "breakPoints": [
+     0.0,
+     5.79,
+     15.031,
+     23.713,
+     27.126,
+     34.395,
+     42.035,
+     46.995,
+     56.173,
+     63.581,
+     68.955,
+     71.698
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Etzel House – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Etzel_House"
+   },
+   {
+    "title": "Jaffa – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-jaffa-clock-tower-en",
+  "placeId": "il-tlv-jaffa-clock-tower",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Jaffa Clock Tower. It was built around 1900 to celebrate twenty-five years of the Ottoman sultan's reign, with money from all of Jaffa's communities.",
+    "audioPath": "audio/il-tlv-jaffa-clock-tower-en_s.m4a",
+    "duration": 10.2,
+    "breakPoints": [
+     0.0,
+     1.562
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Jaffa Clock Tower was begun in 1900 and finished in 1903. It is one of more than a hundred clock towers raised across the Ottoman Empire for the silver jubilee of Sultan Abdul Hamid the Second. The driving force was Joseph Bey Moyal, a Jewish businessman. In the First World War, when the Turks expelled the Jews of Jaffa, one Jewish clockmaker was given special permission to stay, so that someone could keep the clock running.",
+    "audioPath": "audio/il-tlv-jaffa-clock-tower-en_m.m4a",
+    "duration": 29.0,
+    "breakPoints": [
+     0.0,
+     5.164,
+     14.333,
+     18.442
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Jaffa Clock Tower was a gift to a sultan that ended up as a gift to the town. In 1900 a royal order told the governors of the Ottoman Empire to build clock towers for the twenty-fifth anniversary of Sultan Abdul Hamid the Second's reign. More than a hundred went up across the empire. Jaffa laid its cornerstone in September 1900, and the tower was finished in 1903. The money came from all the town's communities, led by Joseph Bey Moyal, a Jewish businessman, together with Christian merchants whose names went on the neighbouring streets. A public clock, in a square open to everyone, marked a shift towards a civic society. The square soon filled with a market, government offices, a police station, and a terminus for carriages to the rest of the country. During the First World War, when the Ottomans expelled the Jews of Jaffa, the clockmaker Natan Markovich was given special permission to stay and look after the clock. In the nineteen sixties the artist Arie Koren added stained glass windows with scenes from Jaffa's history and legends. Look for Jonah being spat out by the great fish, and cedars of Lebanon arriving at the port, on their way to the Temple in Jerusalem.",
+    "audioPath": "audio/il-tlv-jaffa-clock-tower-en_l.m4a",
+    "duration": 77.5,
+    "breakPoints": [
+     0.0,
+     4.913,
+     16.195,
+     19.134,
+     25.436,
+     36.466,
+     41.891,
+     50.17,
+     61.132,
+     69.117
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Jaffa Clock Tower – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa_Clock_Tower"
+   },
+   {
+    "title": "מגדל השעון ביפו (Jaffa Clock Tower) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/מגדל_השעון_(יפו)"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-mahmoudiya-mosque-en",
+  "placeId": "il-tlv-mahmoudiya-mosque",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Mahmoudiya Mosque. Jaffa's largest mosque was mostly built in 1812, and its builders reused ancient Roman columns brought from Caesarea and Ashkelon.",
+    "audioPath": "audio/il-tlv-mahmoudiya-mosque-en_s.m4a",
+    "duration": 10.8,
+    "breakPoints": [
+     0.0,
+     1.346
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Mahmoudiya Mosque is the largest and most important mosque in Jaffa, a complex of buildings around two big courtyards. Most of it was built in 1812 by Muhammad Abu Nabbut, the governor who rebuilt Jaffa after Napoleon's siege. From the street you mostly see shops, which hide its outer walls, but look up for the shallow domes and the slender minaret. One gate faces the clock tower square.",
+    "audioPath": "audio/il-tlv-mahmoudiya-mosque-en_m.m4a",
+    "duration": 25.6,
+    "breakPoints": [
+     0.0,
+     8.009,
+     15.971,
+     23.35
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Mahmoudiya Mosque hides in plain sight. From the street you mostly see a row of shops built against its outer walls. Above them rise a cluster of shallow domes and a tall, slender minaret, and beyond the shops lie two large courtyards and a third, smaller one. This is the largest and most important mosque in Jaffa. The first building on the site went up in 1730, on the orders of the governor, Sheikh Muhammad al-Khalili. In 1799 Napoleon's army besieged Jaffa and sacked it. The governor who rebuilt the town afterwards, Muhammad Abu Nabbut, built most of the mosque you see today, in 1812. He gave it the main courtyard with its arcades, the great prayer hall under two shallow domes, and the minaret. His builders reused Roman columns, carried here from the ruins of Caesarea and Ashkelon. Set into the southern wall is a public fountain, a sabil, for passers-by to drink from. In those days the mosque stood in the north-eastern corner of the walled town. When the walls came down in the nineteenth century and the government offices moved just outside, a new gate was cut in the eastern wall, facing the clock tower square. It is called the Gate of the Governors, and it was modelled on a fountain built in Jerusalem by Suleiman the Magnificent.",
+    "audioPath": "audio/il-tlv-mahmoudiya-mosque-en_l.m4a",
+    "duration": 80.6,
+    "breakPoints": [
+     0.0,
+     2.436,
+     6.915,
+     16.567,
+     20.115,
+     27.326,
+     32.092,
+     40.033,
+     46.714,
+     52.66,
+     58.419,
+     62.605,
+     73.199
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Mahmoudiya Mosque – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mahmoudiya_Mosque"
+   },
+   {
+    "title": "Jaffa – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-jaffa-flea-market-en",
+  "placeId": "il-tlv-jaffa-flea-market",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Jaffa Flea Market. People have traded here since the nineteenth century, and these lanes still overflow with old furniture, odd treasures and outright junk.",
+    "audioPath": "audio/il-tlv-jaffa-flea-market-en_s.m4a",
+    "duration": 9.8,
+    "breakPoints": [
+     0.0,
+     1.625
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Jaffa Flea Market is called Shuk HaPishpeshim in Hebrew, which really does mean the market of fleas. It fills a few lanes just south of the clock tower, with permanent shops, pop-up stalls, and dealers in antiques, nostalgia and scrap. Since a renewal plan began in 2001, galleries, studios and restaurants have moved in alongside the bric-a-brac. In 2018, Time Out magazine ranked the area among the coolest neighbourhoods in the world.",
+    "audioPath": "audio/il-tlv-jaffa-flea-market-en_m.m4a",
+    "duration": 28.2,
+    "breakPoints": [
+     0.0,
+     6.314,
+     14.927,
+     22.763
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Jaffa Flea Market is the place to lose an afternoon, and possibly your sense of proportion about old lamps. In Hebrew it is Shuk HaPishpeshim, the market of fleas. Trading has gone on in these lanes since the nineteenth century, when Jaffa was a busy port and a stop for pilgrims, and the market took its present shape under the British. It has three parts. There is a building with two covered lanes, an open yard surrounded by storerooms, and a pedestrian street lined with shops and cafés. Some stalls are permanent. Others belong to whoever turns up, with surplus stock, antiques, nostalgia and frankly, junk. The street names hold their own stories. One honours Yehuda Margoza, a rabbi sent from Jerusalem in 1825 to start a Jewish community in Jaffa, which at the time had none. Another, Beit Eshel, once had a terminus for carriages and carts leaving for towns across the country. In 2001 the city and the tourism ministry began a plan to restore the market and revive the area. Galleries, artists' studios and restaurants opened, and flats nearby became sought after. In 2018 Time Out magazine put the area sixteenth in its list of the fifty coolest neighbourhoods in the world.",
+    "audioPath": "audio/il-tlv-jaffa-flea-market-en_l.m4a",
+    "duration": 78.6,
+    "breakPoints": [
+     0.0,
+     7.44,
+     10.977,
+     21.377,
+     22.773,
+     31.51,
+     33.122,
+     39.207,
+     41.411,
+     51.643,
+     58.128,
+     65.564,
+     71.25
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "שוק הפשפשים (Jaffa Flea Market) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/שוק_הפשפשים_(יפו)"
+   },
+   {
+    "title": "History of Tel Aviv – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
+   },
+   {
+    "title": "מגדל השעון ביפו (Jaffa Clock Tower) – Hebrew Wikipedia",
+    "url": "https://he.wikipedia.org/wiki/מגדל_השעון_(יפו)"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-jaffa-lighthouse-en",
+  "placeId": "il-tlv-jaffa-lighthouse",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Jaffa Lighthouse. For almost a century, one Armenian family kept its lamp burning, from 1875 until the light was switched off for good in 1966.",
+    "audioPath": "audio/il-tlv-jaffa-lighthouse-en_s.m4a",
+    "duration": 11.6,
+    "breakPoints": [
+     0.0,
+     1.425
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Jaffa Lighthouse was built by French engineers in 1865, when the Ottomans were improving the port for a booming trade in Jaffa oranges. From 1875 its keeper was an Armenian from Jerusalem, trained by the French company. His son took over, and his grandson kept the lamp lit. When the new port of Ashdod opened, the lighthouse's glass lens was moved there, in 1966.",
+    "audioPath": "audio/il-tlv-jaffa-lighthouse-en_m.m4a",
+    "duration": 26.4,
+    "breakPoints": [
+     0.0,
+     10.01,
+     16.533,
+     19.985
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Jaffa Lighthouse stands on the hill above the old port, and its story is really a story about oranges. By the eighteen sixties, Jaffa's trade in oranges was growing fast, and ships came to carry the famous Jaffa oranges to Europe. The Ottoman authorities set about improving the port, and in 1865 French engineers built this lighthouse. From 1875 the keeper was an Armenian who had come from Jerusalem, trained by the same French company that built it. Around 1938 his son, trained by the French in turn, took his place, and he stayed the official keeper until the very end. The grandson, known as Abu George, was the technician who kept the lamp lit. So for almost a century, the light of Jaffa was in the hands of a single family. The British expanded the port in 1936 and rebuilt the lighthouse, which burned a carbide lamp. Then the world moved on. In 1965 the new deep-water port of Ashdod opened down the coast, and the old ports of Jaffa and Tel Aviv closed to cargo. In 1966 the lighthouse's glass optic was taken to light the way at Ashdod, and Jaffa's lamp went dark. The tower still helps sailors by day, as a landmark. In 2009 it even appeared on an Israeli stamp.",
+    "audioPath": "audio/il-tlv-jaffa-lighthouse-en_l.m4a",
+    "duration": 82.2,
+    "breakPoints": [
+     0.0,
+     6.908,
+     15.497,
+     23.297,
+     31.56,
+     40.394,
+     45.135,
+     50.284,
+     56.788,
+     58.388,
+     67.681,
+     75.279,
+     78.592
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Jaffa Light – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa_Light"
+   },
+   {
+    "title": "Jaffa Port – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa_Port"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-jaffa-port-en",
+  "placeId": "il-tlv-jaffa-port",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Jaffa Port. Ships have used this little harbour for nearly four thousand years. The Bible says the prophet Jonah sailed from here, running away from God.",
+    "audioPath": "audio/il-tlv-jaffa-port-en_s.m4a",
+    "duration": 9.1,
+    "breakPoints": [
+     0.0,
+     1.062,
+     4.908
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Jaffa Port is probably one of the oldest harbours on this coast. The Bible says the cedars of Lebanon for Solomon's Temple came here as rafts, and that Jonah set sail from here. For centuries there was no proper harbour, so big ships anchored offshore, passengers were rowed in, and some were carried ashore on porters' backs. Cargo moved to Ashdod in 1965, and now the quay belongs to fishing boats, yachts and fish restaurants.",
+    "audioPath": "audio/il-tlv-jaffa-port-en_m.m4a",
+    "duration": 28.0,
+    "breakPoints": [
+     0.0,
+     3.717,
+     11.121,
+     20.304
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Jaffa Port is small, but it has a very long memory. People have used this harbour for close to four thousand years. An old Egyptian tale tells how the general Djehuty took Jaffa by hiding two hundred soldiers in sacks, carried into the town as if they were goods. The Bible says the cedars of Lebanon for Solomon's Temple were floated here as rafts and hauled up to Jerusalem. It also says that the prophet Jonah came down to Jaffa and paid his fare on a ship to Tarshish, trying to run away from God. Crusaders landed here, and so did Richard the Lionheart. Later, pilgrims called Jaffa the port of Jerusalem. It was never an easy landing. Ships had to anchor outside the rocks, and passengers climbed down into small boats, and were often carried the last stretch on the backs of porters. Mark Twain, who came in 1867, wrote about the narrow and dangerous entrance. In 1898 the German Kaiser arrived through this port, and met Theodor Herzl, who had landed here too. Jaffa oranges went out by the shipload. In 1965 the new port at Ashdod took over the cargo, and Jaffa became a harbour for fishing boats and yachts. Today the port is a place for art, food and entertainment, and the fish here is very fresh.",
+    "audioPath": "audio/il-tlv-jaffa-port-en_l.m4a",
+    "duration": 77.9,
+    "breakPoints": [
+     0.0,
+     3.277,
+     6.747,
+     16.633,
+     23.912,
+     31.787,
+     35.455,
+     38.745,
+     40.666,
+     49.557,
+     55.353,
+     62.316,
+     64.661,
+     72.388
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Jaffa Port – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa_Port"
+   },
+   {
+    "title": "Jaffa – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-st-peters-church-en",
+  "placeId": "il-tlv-st-peters-church",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Saint Peter's Church. Seen from the sea, its tall front told pilgrims the Holy Land was near, and inside, the pulpit is carved like a tree.",
+    "audioPath": "audio/il-tlv-st-peters-church-en_s.m4a",
+    "duration": 9.4,
+    "breakPoints": [
+     0.0,
+     1.437
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Saint Peter's Church is a Franciscan church, the largest and most distinctive building in Old Jaffa. It is dedicated to Saint Peter, who according to the Acts of the Apostles raised a woman named Tabitha from the dead here in Jaffa. The present church was built between 1888 and 1894 over the remains of a medieval citadel. Napoleon is said to have stayed in two of the old citadel's rooms in 1799.",
+    "audioPath": "audio/il-tlv-st-peters-church-en_m.m4a",
+    "duration": 27.6,
+    "breakPoints": [
+     0.0,
+     6.288,
+     14.63,
+     21.909
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Saint Peter's Church crowns the hill of Old Jaffa, and for generations it dominated the view of Jaffa from the sea. Its tall brick front and bell tower told them the Holy Land was near. The church is dedicated to Saint Peter because of a story in the Acts of the Apostles. In Jaffa, Peter is said to have raised a disciple named Tabitha from the dead. A church was first built here in 1654, over a medieval citadel put up during the Crusades and restored by King Louis the Ninth of France. It was destroyed and rebuilt twice in the eighteenth century. The church you see today was built between 1888 and 1894, by the Spanish crown, which is why most of the saints in its stained glass windows are Spanish. The glass itself was made in Munich. Inside, the high vaulted ceiling and marble walls feel like a cathedral in Europe, and the pulpit is carved in the shape of a lifelike tree. Two round rooms from the old citadel survive beside the church, with low ceilings and slits for firing. Napoleon is said to have stayed in them in 1799. Masses are said in English, Spanish, Polish and Hebrew, and on Saturdays, Polish workers in Israel come here to pray on their day off.",
+    "audioPath": "audio/il-tlv-st-peters-church-en_l.m4a",
+    "duration": 77.3,
+    "breakPoints": [
+     0.0,
+     7.508,
+     11.73,
+     16.953,
+     22.013,
+     31.944,
+     35.579,
+     46.8,
+     49.038,
+     57.853,
+     64.588,
+     68.6
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "St. Peter's Church, Jaffa – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Jaffa"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "il-tlv-andromedas-rock-en",
+  "placeId": "il-tlv-andromedas-rock",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Andromeda's Rock. Greek myth says the princess Andromeda was chained to these rocks as an offering to a sea monster, until the hero Perseus came to her rescue.",
+    "audioPath": "audio/il-tlv-andromedas-rock-en_s.m4a",
+    "duration": 10.6,
+    "breakPoints": [
+     0.0,
+     1.4
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Andromeda's Rock is where, the Greeks said, the sea god Poseidon got his revenge. Queen Cassiopeia had boasted of her daughter's beauty, so Poseidon sent waves against the city, and Andromeda was chained here as an offering to a sea monster. Perseus killed the monster and married the princess. The Roman writer Pliny the Elder claimed you could still see the marks of her chains, and that a giant rib of the monster was taken to Rome.",
+    "audioPath": "audio/il-tlv-andromedas-rock-en_m.m4a",
+    "duration": 26.6,
+    "breakPoints": [
+     0.0,
+     5.039,
+     15.321,
+     18.603
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Andromeda's Rock is the little cluster of rocks just off the harbour, and it has collected more legends than any rock deserves. In the Greek myth, Queen Cassiopeia boasted that her daughter Andromeda was more beautiful than the daughters of Poseidon, god of the sea. Poseidon was furious. He sent waves to destroy the city, and to calm him, Andromeda was chained to a rock by the shore as an offering to a sea monster. At the last moment the hero Perseus arrived. In one version he killed the monster with the head of Medusa, which turned to stone anyone who looked at it. Then he freed Andromeda and married her. Greek tradition even linked the name of Jaffa to Iopeia, another name for Cassiopeia. A local version, retold by the writer Ze'ev Vilnai, makes the monster a giant fish that sank ships off Jaffa. Every year it demanded the town's most beautiful daughter, until Perseus came riding a winged horse. The Romans took the story seriously. Pliny the Elder wrote that the rock still showed the marks of Andromeda's chains, and that a forty-foot rib of the monster was brought to Rome. There is another legend too. Some said Jaffa was founded by Japheth, a son of Noah, and that Noah himself lies buried beneath a rock in the sea, just offshore.",
+    "audioPath": "audio/il-tlv-andromedas-rock-en_l.m4a",
+    "duration": 77.3,
+    "breakPoints": [
+     0.0,
+     7.685,
+     16.018,
+     17.538,
+     25.936,
+     28.742,
+     35.169,
+     37.56,
+     43.063,
+     50.444,
+     56.665,
+     58.73,
+     66.696,
+     68.408
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Andromeda's rock – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Andromeda%27s_rock"
+   },
+   {
+    "title": "Jaffa – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jaffa"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ }
+]

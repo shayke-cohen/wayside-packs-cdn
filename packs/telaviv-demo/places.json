@@ -1,0 +1,930 @@
+[
+ {
+  "id": "il-tlv-independence-hall",
+  "name": "Independence Hall",
+  "localizedNames": {
+   "he": "היכל העצמאות"
+  },
+  "coordinate": {
+   "lat": 32.062744,
+   "lon": 34.770926
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 1.0,
+  "tags": [
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-independence-hall-now.jpg",
+    "kind": "now",
+    "credit": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Independence_Hall%2C_Tel_Aviv-Yafo_20280708.jpg"
+   },
+   {
+    "file": "photos/il-tlv-independence-hall-then.jpg",
+    "kind": "then",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_46947_Tel_Aviv_Museum_building.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-shalom-meir-tower",
+  "name": "Shalom Meir Tower",
+  "localizedNames": {
+   "he": "מגדל שלום מאיר"
+  },
+  "coordinate": {
+   "lat": 32.064242,
+   "lon": 34.769704
+  },
+  "visibility": {
+   "radiusMeters": 200.0,
+   "preferredSide": "ahead"
+  },
+  "notability": 0.75,
+  "tags": [
+   "architecture",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-shalom-meir-tower-now.jpg",
+    "kind": "now",
+    "credit": "ישראל פרקר Israel Preker",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:89881_migdal_shalom_meir_PikiWiki_Israel.jpg"
+   },
+   {
+    "file": "photos/il-tlv-shalom-meir-tower-then.jpg",
+    "kind": "then",
+    "year": 1921,
+    "credit": "Frank Scholten",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:108798_tel_aviv_-_herzliya_gymnasium_PikiWiki_Israel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-founders-monument",
+  "name": "Founders' Monument",
+  "localizedNames": {
+   "he": "האנדרטה למייסדי העיר תל אביב"
+  },
+  "coordinate": {
+   "lat": 32.063062,
+   "lon": 34.771298
+  },
+  "visibility": {
+   "radiusMeters": 70.0,
+   "preferredSide": "left"
+  },
+  "notability": 0.35,
+  "tags": [
+   "history",
+   "art"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-founders-monument-now.jpg",
+    "kind": "now",
+    "credit": "Pleanog",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Bronzerelief_auf_dem_Tel_Aviv_Gruender_Monument.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-haganah-museum",
+  "name": "Haganah Museum",
+  "localizedNames": {
+   "he": "מוזיאון ההגנה"
+  },
+  "coordinate": {
+   "lat": 32.063507,
+   "lon": 34.77207
+  },
+  "visibility": {
+   "radiusMeters": 70.0
+  },
+  "notability": 0.45,
+  "tags": [
+   "history",
+   "museum"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-haganah-museum-now.jpg",
+    "kind": "now",
+    "credit": "שלמה רודד",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:150784_tel_aviv_-_defense_museum_beit_eliyahu_golomb_-_s._PikiWiki_Israel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-engel-house",
+  "name": "Engel House",
+  "localizedNames": {
+   "he": "בית אנגל"
+  },
+  "coordinate": {
+   "lat": 32.06604,
+   "lon": 34.77771
+  },
+  "visibility": {
+   "radiusMeters": 90.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.6,
+  "tags": [
+   "architecture",
+   "bauhaus"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-engel-house-now.jpg",
+    "kind": "now",
+    "credit": "Avi1111 dr. avishai teicher",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Engel_House_%282%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-rothschild-boulevard",
+  "name": "Rothschild Boulevard",
+  "localizedNames": {
+   "he": "שדרות רוטשילד"
+  },
+  "coordinate": {
+   "lat": 32.0695,
+   "lon": 34.77846
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "left"
+  },
+  "notability": 0.8,
+  "tags": [
+   "history",
+   "street"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-rothschild-boulevard-now.jpg",
+    "kind": "now",
+    "credit": "ד\"ר אבישי טייכר",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_8332_rotshild_blvd._tel-aviv.jpg"
+   },
+   {
+    "file": "photos/il-tlv-rothschild-boulevard-then.jpg",
+    "kind": "then",
+    "credit": "Matson Photo Service, photographer",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Tel_Aviv._Rothchild_Ave_1940-46.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-habima-theatre",
+  "name": "Habima Theatre",
+  "localizedNames": {
+   "he": "תיאטרון הבימה"
+  },
+  "coordinate": {
+   "lat": 32.072809,
+   "lon": 34.779024
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.95,
+  "tags": [
+   "culture",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-habima-theatre-now.jpg",
+    "kind": "now",
+    "credit": "StateofIsrael",
+    "license": "CC BY-SA 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Habima_Theatre_%28cropped%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-charles-bronfman-auditorium",
+  "name": "Charles Bronfman Auditorium",
+  "localizedNames": {
+   "he": "היכל התרבות"
+  },
+  "coordinate": {
+   "lat": 32.073427,
+   "lon": 34.780012
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.55,
+  "tags": [
+   "culture",
+   "music"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-charles-bronfman-auditorium-now.jpg",
+    "kind": "now",
+    "credit": "Yossipik",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Heichal_Hatarbut_Tel_Aviv_2023.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-eyal-ofer-pavilion",
+  "name": "Eyal Ofer Pavilion",
+  "localizedNames": {
+   "he": "ביתן איל עופר"
+  },
+  "coordinate": {
+   "lat": 32.073817,
+   "lon": 34.779327
+  },
+  "visibility": {
+   "radiusMeters": 90.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.3,
+  "tags": [
+   "art",
+   "museum"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-eyal-ofer-pavilion-now.jpg",
+    "kind": "now",
+    "credit": "ליאור גולגר",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_9169_Tel_Aviv_Culture_compound.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-dizengoff-center",
+  "name": "Dizengoff Center",
+  "localizedNames": {
+   "he": "דיזנגוף סנטר"
+  },
+  "coordinate": {
+   "lat": 32.075236,
+   "lon": 34.774974
+  },
+  "visibility": {
+   "radiusMeters": 140.0,
+   "preferredSide": "ahead"
+  },
+  "notability": 0.5,
+  "tags": [
+   "shopping",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-dizengoff-center-now.jpg",
+    "kind": "now",
+    "credit": "Rakoon",
+    "license": "CC0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:20171201_110226_December_2017_in_Tel_Aviv.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-dizengoff-square",
+  "name": "Dizengoff Square",
+  "localizedNames": {
+   "he": "כיכר דיזנגוף"
+  },
+  "coordinate": {
+   "lat": 32.077995,
+   "lon": 34.774195
+  },
+  "visibility": {
+   "radiusMeters": 130.0,
+   "preferredSide": "left"
+  },
+  "notability": 0.9,
+  "tags": [
+   "bauhaus",
+   "art",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-dizengoff-square-now.jpg",
+    "kind": "now",
+    "credit": "שלמה רודד",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:111656_dizengoff_square_-_a_view_from_above..._PikiWiki_Israel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-cinema-hotel",
+  "name": "Cinema Hotel",
+  "localizedNames": {
+   "he": "מלון סינמה"
+  },
+  "coordinate": {
+   "lat": 32.078025,
+   "lon": 34.77477
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.45,
+  "tags": [
+   "bauhaus",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-cinema-hotel-now.jpg",
+    "kind": "now",
+    "credit": "Robinbagon",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Hotel_Cinema_1.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-tel-aviv-promenade",
+  "name": "Tel Aviv Promenade",
+  "localizedNames": {
+   "he": "הטיילת"
+  },
+  "coordinate": {
+   "lat": 32.076847,
+   "lon": 34.765956
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.7,
+  "tags": [
+   "sea",
+   "beach"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-tel-aviv-promenade-now.jpg",
+    "kind": "now",
+    "credit": "Simon Cobb",
+    "license": "CC0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Promenade.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-opera-tower",
+  "name": "Opera Tower",
+  "localizedNames": {
+   "he": "מגדל האופרה"
+  },
+  "coordinate": {
+   "lat": 32.073938,
+   "lon": 34.765821
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "left"
+  },
+  "notability": 0.4,
+  "tags": [
+   "history",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-opera-tower-now.jpg",
+    "kind": "now",
+    "credit": "Валерий Дед",
+    "license": "CC BY 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:2014_Opera_-_panoramio.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-hassan-bek-mosque",
+  "name": "Hassan Bek Mosque",
+  "localizedNames": {
+   "he": "מסגד חסן בק"
+  },
+  "coordinate": {
+   "lat": 32.066373,
+   "lon": 34.763423
+  },
+  "visibility": {
+   "radiusMeters": 140.0,
+   "preferredSide": "left"
+  },
+  "notability": 0.75,
+  "tags": [
+   "history",
+   "religion"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-hassan-bek-mosque-now.jpg",
+    "kind": "now",
+    "credit": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:110602-Tel-Aviv_%2816226547476%29.jpg"
+   },
+   {
+    "file": "photos/il-tlv-hassan-bek-mosque-then.jpg",
+    "kind": "then",
+    "year": 1921,
+    "credit": "Frank Scholten",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Mosque_and_its_minaret%2C_NINO_F_Scholten_Jaffa_17_52.tiff"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-nahalat-binyamin",
+  "name": "Nahalat Binyamin",
+  "localizedNames": {
+   "he": "נחלת בנימין"
+  },
+  "coordinate": {
+   "lat": 32.0672,
+   "lon": 34.77035
+  },
+  "visibility": {
+   "radiusMeters": 120.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.5,
+  "tags": [
+   "market",
+   "art"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-nahalat-binyamin-now.jpg",
+    "kind": "now",
+    "credit": "NataliaSil",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%93%D7%A8%D7%97%D7%95%D7%91_%D7%A0%D7%97%D7%9C%D7%AA_%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-carmel-market",
+  "name": "Carmel Market",
+  "localizedNames": {
+   "he": "שוק הכרמל"
+  },
+  "coordinate": {
+   "lat": 32.06757,
+   "lon": 34.76762
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.9,
+  "tags": [
+   "food",
+   "market"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-carmel-market-now.jpg",
+    "kind": "now",
+    "credit": "Rakoon",
+    "license": "CC0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:0027-2_2015_in_Tel_Aviv-Yafo.jpg"
+   },
+   {
+    "file": "photos/il-tlv-carmel-market-then.jpg",
+    "kind": "then",
+    "year": 1948,
+    "credit": "Hans Pinn",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Carmel_Suk1948.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-neve-tzedek",
+  "name": "Neve Tzedek",
+  "localizedNames": {
+   "he": "נווה צדק"
+  },
+  "coordinate": {
+   "lat": 32.06228,
+   "lon": 34.76557
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "ahead"
+  },
+  "notability": 0.85,
+  "tags": [
+   "neighbourhood",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-neve-tzedek-now.jpg",
+    "kind": "now",
+    "credit": "Deror_avi",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Houses_in_Neve_Tzedek_P1080224.JPG"
+   },
+   {
+    "file": "photos/il-tlv-neve-tzedek-then.jpg",
+    "kind": "then",
+    "year": 1924,
+    "credit": "Unknown author (Bitmuna collection)",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:%D7%A0%D7%95%D7%94_%D7%A6%D7%93%D7%A7_1924_%D7%A9%D7%9B%D7%95%D7%A0%D7%AA_%D7%9E%D7%92%D7%95%D7%A8%D7%99_%D7%9E%D7%A9%D7%A4%D7%97%D7%AA_%D7%A4%D7%99%D7%A0%D7%A9%D7%98%D7%99%D7%99%D7%9F_-_i%D7%9E%D7%95%D7%A9%D7%91%D7%94_%D7%9B%D7%A0%D7%A8%D7%AA%D7%91%D7%9C%D7%99%D7%A0%D7%A7%D7%95%D7%91i_btm5258.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-suzanne-dellal-centre",
+  "name": "Suzanne Dellal Centre",
+  "localizedNames": {
+   "he": "מרכז סוזן דלל"
+  },
+  "coordinate": {
+   "lat": 32.060762,
+   "lon": 34.764252
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.8,
+  "tags": [
+   "culture",
+   "dance"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-suzanne-dellal-centre-now.jpg",
+    "kind": "now",
+    "credit": "ברוך ניב",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:111661_suzan_dellal_neve_tzedek_center_-_tel_aviv-yafo_PikiWiki_Israel.jpg"
+   },
+   {
+    "file": "photos/il-tlv-suzanne-dellal-centre-then.jpg",
+    "kind": "then",
+    "year": 1910,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:109896_tel_aviv_-_the_school_for_girls_PikiWiki_Israel.png"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-charles-clore-park",
+  "name": "Charles Clore Park",
+  "localizedNames": {
+   "he": "פארק צ'ארלס קלור"
+  },
+  "coordinate": {
+   "lat": 32.062565,
+   "lon": 34.760207
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.4,
+  "tags": [
+   "park",
+   "sea"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-charles-clore-park-now.jpg",
+    "kind": "now",
+    "credit": "ברוך ניב",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:113416_charles_clore_garden%2C_tel_aviv-jaffa_PikiWiki_Israel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-hatachana",
+  "name": "HaTachana",
+  "localizedNames": {
+   "he": "התחנה"
+  },
+  "coordinate": {
+   "lat": 32.058829,
+   "lon": 34.761694
+  },
+  "visibility": {
+   "radiusMeters": 200.0
+  },
+  "notability": 0.75,
+  "tags": [
+   "history",
+   "railway"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-hatachana-now.jpg",
+    "kind": "now",
+    "credit": "אבישי טייכר",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_3991_railway_station_in_jaffa.jpg"
+   },
+   {
+    "file": "photos/il-tlv-hatachana-then.jpg",
+    "kind": "then",
+    "year": 1921,
+    "credit": "Frank Scholten",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Men_waiting_for_a_train_at_Jaffa_train_station%2C_NINO_F_Scholten_Jaffa_20_71.tiff"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-etzel-house",
+  "name": "Etzel House",
+  "localizedNames": {
+   "he": "בית האצ\"ל"
+  },
+  "coordinate": {
+   "lat": 32.059332,
+   "lon": 34.758698
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.5,
+  "tags": [
+   "history",
+   "museum"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-etzel-house-now.jpg",
+    "kind": "now",
+    "credit": "שלמה רודד",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:138819_tel_aviv-irgun_museum_-_gidi_house_PikiWiki_Israel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-jaffa-clock-tower",
+  "name": "Jaffa Clock Tower",
+  "localizedNames": {
+   "he": "מגדל השעון ביפו"
+  },
+  "coordinate": {
+   "lat": 32.055066,
+   "lon": 34.75627
+  },
+  "visibility": {
+   "radiusMeters": 200.0,
+   "preferredSide": "ahead"
+  },
+  "notability": 1.0,
+  "tags": [
+   "history",
+   "landmark"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-jaffa-clock-tower-now.jpg",
+    "kind": "now",
+    "credit": "Sasha1506",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:20211010_073054_Clock_Square.jpg"
+   },
+   {
+    "file": "photos/il-tlv-jaffa-clock-tower-then.jpg",
+    "kind": "then",
+    "year": 1938,
+    "credit": "Government Press Office (Israel)",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:JAFFA%27S_CLOCKTOWER_SQUARE._%D7%9B%D7%99%D7%9B%D7%A8_%D7%94%D7%A9%D7%A2%D7%95%D7%9F_%D7%91%D7%99%D7%A4%D7%95.D269-078.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-mahmoudiya-mosque",
+  "name": "Mahmoudiya Mosque",
+  "localizedNames": {
+   "he": "מסגד אל-מחמודיה"
+  },
+  "coordinate": {
+   "lat": 32.055093,
+   "lon": 34.755659
+  },
+  "visibility": {
+   "radiusMeters": 120.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.55,
+  "tags": [
+   "history",
+   "religion"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-mahmoudiya-mosque-now.jpg",
+    "kind": "now",
+    "credit": "Ori~",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Mahmudija_124.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-jaffa-flea-market",
+  "name": "Jaffa Flea Market",
+  "localizedNames": {
+   "he": "שוק הפשפשים"
+  },
+  "coordinate": {
+   "lat": 32.053461,
+   "lon": 34.75635
+  },
+  "visibility": {
+   "radiusMeters": 150.0,
+   "preferredSide": "left"
+  },
+  "notability": 0.7,
+  "tags": [
+   "market"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-jaffa-flea-market-now.jpg",
+    "kind": "now",
+    "credit": "Rakoon",
+    "license": "CC0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:20171222_095154_December_2017_in_Tel_Aviv-Yafo.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-jaffa-lighthouse",
+  "name": "Jaffa Lighthouse",
+  "localizedNames": {
+   "he": "מגדלור יפו"
+  },
+  "coordinate": {
+   "lat": 32.053598,
+   "lon": 34.750454
+  },
+  "visibility": {
+   "radiusMeters": 200.0,
+   "preferredSide": "ahead"
+  },
+  "notability": 0.4,
+  "tags": [
+   "history",
+   "sea"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-jaffa-lighthouse-now.jpg",
+    "kind": "now",
+    "credit": "זאב שטיין",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:129101_the_lighthouse_at_jaffa_port_tel_aviv-jaffa_PikiWiki_Israel.jpg"
+   },
+   {
+    "file": "photos/il-tlv-jaffa-lighthouse-then.jpg",
+    "kind": "then",
+    "year": 1948,
+    "credit": "Hans Pinn",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:114619_tel_aviv_jaffa_PikiWiki_Israel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-jaffa-port",
+  "name": "Jaffa Port",
+  "localizedNames": {
+   "he": "נמל יפו"
+  },
+  "coordinate": {
+   "lat": 32.053985,
+   "lon": 34.750271
+  },
+  "visibility": {
+   "radiusMeters": 220.0,
+   "preferredSide": "ahead"
+  },
+  "notability": 0.9,
+  "tags": [
+   "history",
+   "sea"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-jaffa-port-now.jpg",
+    "kind": "now",
+    "credit": "Noam.armonn",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:OLD_JAFFA_PORT.jpg"
+   },
+   {
+    "file": "photos/il-tlv-jaffa-port-then.jpg",
+    "kind": "then",
+    "year": 1934,
+    "credit": "Zoltan Kluger",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:JAFFA_PORT._%D7%A0%D7%9E%D7%9C_%D7%99%D7%A4%D7%95.D26-083.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-st-peters-church",
+  "name": "Saint Peter's Church",
+  "localizedNames": {
+   "he": "כנסיית פטרוס הקדוש"
+  },
+  "coordinate": {
+   "lat": 32.054746,
+   "lon": 34.752059
+  },
+  "visibility": {
+   "radiusMeters": 220.0,
+   "preferredSide": "right"
+  },
+  "notability": 0.7,
+  "tags": [
+   "history",
+   "religion",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-st-peters-church-now.jpg",
+    "kind": "now",
+    "credit": "שלמה רודד",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:115103_old_jaffa_st._peters_church_PikiWiki_Israel.jpg"
+   },
+   {
+    "file": "photos/il-tlv-st-peters-church-then.jpg",
+    "kind": "then",
+    "year": 1921,
+    "credit": "Frank Scholten",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Church_and_the_sea%2C_NINO_F_Scholten_Porte_Entree_051-100_35.tiff"
+   }
+  ]
+ },
+ {
+  "id": "il-tlv-andromedas-rock",
+  "name": "Andromeda's Rock",
+  "localizedNames": {
+   "he": "סלע אנדרומדה"
+  },
+  "coordinate": {
+   "lat": 32.056222,
+   "lon": 34.750601
+  },
+  "visibility": {
+   "radiusMeters": 350.0,
+   "preferredSide": "ahead"
+  },
+  "notability": 0.55,
+  "tags": [
+   "myth",
+   "sea"
+  ],
+  "photos": [
+   {
+    "file": "photos/il-tlv-andromedas-rock-now.jpg",
+    "kind": "now",
+    "credit": "Baruch Niv (ברוך ניב)",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:AvneyMoreshet-0e5730d9-Andromeda_Rock_-_Jaffa_Port_-_Tel_Aviv-Yafo.jpg"
+   }
+  ]
+ }
+]

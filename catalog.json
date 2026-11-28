@@ -1,0 +1,16 @@
+{
+  "formatVersion": 1,
+  "packs": [
+    {
+      "id": "telaviv-demo",
+      "title": "Tel Aviv: Rothschild to Jaffa",
+      "version": 3,
+      "language": "en",
+      "areaSummary": "Rothschild Blvd to Jaffa Port",
+      "downloadBytes": 53900813,
+      "streamBytes": 228902,
+      "zipURL": "packs/telaviv-demo.zip",
+      "baseURL": "packs/telaviv-demo/"
+    }
+  ]
+}

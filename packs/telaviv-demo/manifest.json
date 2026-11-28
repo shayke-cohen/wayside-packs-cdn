@@ -1,0 +1,1918 @@
+{
+ "formatVersion": 1,
+ "id": "telaviv-demo",
+ "title": "Tel Aviv: Rothschild to Jaffa",
+ "version": 3,
+ "language": "en",
+ "area": {
+  "route": {
+   "_0": [
+    {
+     "lat": 32.060607,
+     "lon": 34.770479
+    },
+    {
+     "lat": 32.060881,
+     "lon": 34.77042
+    },
+    {
+     "lat": 32.061074,
+     "lon": 34.77038
+    },
+    {
+     "lat": 32.061115,
+     "lon": 34.770371
+    },
+    {
+     "lat": 32.061513,
+     "lon": 34.770289
+    },
+    {
+     "lat": 32.061565,
+     "lon": 34.770278
+    },
+    {
+     "lat": 32.061929,
+     "lon": 34.7702
+    },
+    {
+     "lat": 32.062137,
+     "lon": 34.770156
+    },
+    {
+     "lat": 32.062165,
+     "lon": 34.77015
+    },
+    {
+     "lat": 32.062218,
+     "lon": 34.770138
+    },
+    {
+     "lat": 32.062803,
+     "lon": 34.77001
+    },
+    {
+     "lat": 32.062837,
+     "lon": 34.770002
+    },
+    {
+     "lat": 32.06283,
+     "lon": 34.770045
+    },
+    {
+     "lat": 32.062826,
+     "lon": 34.770089
+    },
+    {
+     "lat": 32.062828,
+     "lon": 34.770136
+    },
+    {
+     "lat": 32.062836,
+     "lon": 34.770202
+    },
+    {
+     "lat": 32.063041,
+     "lon": 34.771744
+    },
+    {
+     "lat": 32.063046,
+     "lon": 34.771778
+    },
+    {
+     "lat": 32.063048,
+     "lon": 34.77181
+    },
+    {
+     "lat": 32.063357,
+     "lon": 34.772939
+    },
+    {
+     "lat": 32.063367,
+     "lon": 34.772974
+    },
+    {
+     "lat": 32.063377,
+     "lon": 34.773012
+    },
+    {
+     "lat": 32.063385,
+     "lon": 34.773038
+    },
+    {
+     "lat": 32.063391,
+     "lon": 34.773062
+    },
+    {
+     "lat": 32.063641,
+     "lon": 34.773828
+    },
+    {
+     "lat": 32.063653,
+     "lon": 34.773865
+    },
+    {
+     "lat": 32.063845,
+     "lon": 34.774491
+    },
+    {
+     "lat": 32.06402,
+     "lon": 34.77504
+    },
+    {
+     "lat": 32.06419,
+     "lon": 34.775579
+    },
+    {
+     "lat": 32.06421,
+     "lon": 34.775641
+    },
+    {
+     "lat": 32.064259,
+     "lon": 34.775706
+    },
+    {
+     "lat": 32.064522,
+     "lon": 34.775988
+    },
+    {
+     "lat": 32.065372,
+     "lon": 34.776902
+    },
+    {
+     "lat": 32.065875,
+     "lon": 34.777419
+    },
+    {
+     "lat": 32.066555,
+     "lon": 34.777632
+    },
+    {
+     "lat": 32.066618,
+     "lon": 34.777652
+    },
+    {
+     "lat": 32.066681,
+     "lon": 34.777674
+    },
+    {
+     "lat": 32.067116,
+     "lon": 34.777821
+    },
+    {
+     "lat": 32.067647,
+     "lon": 34.778002
+    },
+    {
+     "lat": 32.068114,
+     "lon": 34.778163
+    },
+    {
+     "lat": 32.068146,
+     "lon": 34.778173
+    },
+    {
+     "lat": 32.068186,
+     "lon": 34.778186
+    },
+    {
+     "lat": 32.068203,
+     "lon": 34.778192
+    },
+    {
+     "lat": 32.069527,
+     "lon": 34.778616
+    },
+    {
+     "lat": 32.069568,
+     "lon": 34.778629
+    },
+    {
+     "lat": 32.069612,
+     "lon": 34.778643
+    },
+    {
+     "lat": 32.07011,
+     "lon": 34.778802
+    },
+    {
+     "lat": 32.070497,
+     "lon": 34.778926
+    },
+    {
+     "lat": 32.070924,
+     "lon": 34.779082
+    },
+    {
+     "lat": 32.071326,
+     "lon": 34.779206
+    },
+    {
+     "lat": 32.071804,
+     "lon": 34.779364
+    },
+    {
+     "lat": 32.071932,
+     "lon": 34.779405
+    },
+    {
+     "lat": 32.071956,
+     "lon": 34.779409
+    },
+    {
+     "lat": 32.07199,
+     "lon": 34.779409
+    },
+    {
+     "lat": 32.072031,
+     "lon": 34.779401
+    },
+    {
+     "lat": 32.072079,
+     "lon": 34.77932
+    },
+    {
+     "lat": 32.072178,
+     "lon": 34.779163
+    },
+    {
+     "lat": 32.072205,
+     "lon": 34.779113
+    },
+    {
+     "lat": 32.072423,
+     "lon": 34.778627
+    },
+    {
+     "lat": 32.072449,
+     "lon": 34.778566
+    },
+    {
+     "lat": 32.072586,
+     "lon": 34.778648
+    },
+    {
+     "lat": 32.073191,
+     "lon": 34.778836
+    },
+    {
+     "lat": 32.073259,
+     "lon": 34.778858
+    },
+    {
+     "lat": 32.073521,
+     "lon": 34.778938
+    },
+    {
+     "lat": 32.073756,
+     "lon": 34.77901
+    },
+    {
+     "lat": 32.073979,
+     "lon": 34.779078
+    },
+    {
+     "lat": 32.074087,
+     "lon": 34.779111
+    },
+    {
+     "lat": 32.074122,
+     "lon": 34.779112
+    },
+    {
+     "lat": 32.07415,
+     "lon": 34.779108
+    },
+    {
+     "lat": 32.074167,
+     "lon": 34.779102
+    },
+    {
+     "lat": 32.074176,
+     "lon": 34.779011
+    },
+    {
+     "lat": 32.074191,
+     "lon": 34.778938
+    },
+    {
+     "lat": 32.074421,
+     "lon": 34.777806
+    },
+    {
+     "lat": 32.074645,
+     "lon": 34.7767
+    },
+    {
+     "lat": 32.074693,
+     "lon": 34.776436
+    },
+    {
+     "lat": 32.074749,
+     "lon": 34.776155
+    },
+    {
+     "lat": 32.074792,
+     "lon": 34.775941
+    },
+    {
+     "lat": 32.074867,
+     "lon": 34.775886
+    },
+    {
+     "lat": 32.074923,
+     "lon": 34.775779
+    },
+    {
+     "lat": 32.074979,
+     "lon": 34.775694
+    },
+    {
+     "lat": 32.075041,
+     "lon": 34.775613
+    },
+    {
+     "lat": 32.075056,
+     "lon": 34.775595
+    },
+    {
+     "lat": 32.075131,
+     "lon": 34.775514
+    },
+    {
+     "lat": 32.075333,
+     "lon": 34.775294
+    },
+    {
+     "lat": 32.075397,
+     "lon": 34.775248
+    },
+    {
+     "lat": 32.075583,
+     "lon": 34.775115
+    },
+    {
+     "lat": 32.075626,
+     "lon": 34.775083
+    },
+    {
+     "lat": 32.075672,
+     "lon": 34.775048
+    },
+    {
+     "lat": 32.075688,
+     "lon": 34.775038
+    },
+    {
+     "lat": 32.075832,
+     "lon": 34.774949
+    },
+    {
+     "lat": 32.075945,
+     "lon": 34.77489
+    },
+    {
+     "lat": 32.076048,
+     "lon": 34.774836
+    },
+    {
+     "lat": 32.076191,
+     "lon": 34.774779
+    },
+    {
+     "lat": 32.07687,
+     "lon": 34.774523
+    },
+    {
+     "lat": 32.076911,
+     "lon": 34.774511
+    },
+    {
+     "lat": 32.076994,
+     "lon": 34.774486
+    },
+    {
+     "lat": 32.077523,
+     "lon": 34.774333
+    },
+    {
+     "lat": 32.077563,
+     "lon": 34.774326
+    },
+    {
+     "lat": 32.077592,
+     "lon": 34.774323
+    },
+    {
+     "lat": 32.07761,
+     "lon": 34.774323
+    },
+    {
+     "lat": 32.077627,
+     "lon": 34.774323
+    },
+    {
+     "lat": 32.077642,
+     "lon": 34.774324
+    },
+    {
+     "lat": 32.077652,
+     "lon": 34.774325
+    },
+    {
+     "lat": 32.077668,
+     "lon": 34.774329
+    },
+    {
+     "lat": 32.077679,
+     "lon": 34.774332
+    },
+    {
+     "lat": 32.077689,
+     "lon": 34.774336
+    },
+    {
+     "lat": 32.077695,
+     "lon": 34.77434
+    },
+    {
+     "lat": 32.0777,
+     "lon": 34.774344
+    },
+    {
+     "lat": 32.077708,
+     "lon": 34.774352
+    },
+    {
+     "lat": 32.077715,
+     "lon": 34.774365
+    },
+    {
+     "lat": 32.077722,
+     "lon": 34.774377
+    },
+    {
+     "lat": 32.077745,
+     "lon": 34.774415
+    },
+    {
+     "lat": 32.077768,
+     "lon": 34.77445
+    },
+    {
+     "lat": 32.077799,
+     "lon": 34.774482
+    },
+    {
+     "lat": 32.077815,
+     "lon": 34.774497
+    },
+    {
+     "lat": 32.077832,
+     "lon": 34.774511
+    },
+    {
+     "lat": 32.07785,
+     "lon": 34.774521
+    },
+    {
+     "lat": 32.07787,
+     "lon": 34.774531
+    },
+    {
+     "lat": 32.077889,
+     "lon": 34.774541
+    },
+    {
+     "lat": 32.07791,
+     "lon": 34.774548
+    },
+    {
+     "lat": 32.077932,
+     "lon": 34.774553
+    },
+    {
+     "lat": 32.077967,
+     "lon": 34.774559
+    },
+    {
+     "lat": 32.077988,
+     "lon": 34.774561
+    },
+    {
+     "lat": 32.078011,
+     "lon": 34.774558
+    },
+    {
+     "lat": 32.078049,
+     "lon": 34.774553
+    },
+    {
+     "lat": 32.078067,
+     "lon": 34.774549
+    },
+    {
+     "lat": 32.078087,
+     "lon": 34.77454
+    },
+    {
+     "lat": 32.078113,
+     "lon": 34.774528
+    },
+    {
+     "lat": 32.078137,
+     "lon": 34.774513
+    },
+    {
+     "lat": 32.078149,
+     "lon": 34.774506
+    },
+    {
+     "lat": 32.078159,
+     "lon": 34.774499
+    },
+    {
+     "lat": 32.078167,
+     "lon": 34.774496
+    },
+    {
+     "lat": 32.078175,
+     "lon": 34.774495
+    },
+    {
+     "lat": 32.078184,
+     "lon": 34.774495
+    },
+    {
+     "lat": 32.078193,
+     "lon": 34.774497
+    },
+    {
+     "lat": 32.07821,
+     "lon": 34.774501
+    },
+    {
+     "lat": 32.078228,
+     "lon": 34.774508
+    },
+    {
+     "lat": 32.078241,
+     "lon": 34.774514
+    },
+    {
+     "lat": 32.078252,
+     "lon": 34.774521
+    },
+    {
+     "lat": 32.078276,
+     "lon": 34.774538
+    },
+    {
+     "lat": 32.078427,
+     "lon": 34.774652
+    },
+    {
+     "lat": 32.078465,
+     "lon": 34.77468
+    },
+    {
+     "lat": 32.078519,
+     "lon": 34.774713
+    },
+    {
+     "lat": 32.078587,
+     "lon": 34.774753
+    },
+    {
+     "lat": 32.07893,
+     "lon": 34.774894
+    },
+    {
+     "lat": 32.079081,
+     "lon": 34.774956
+    },
+    {
+     "lat": 32.079616,
+     "lon": 34.775102
+    },
+    {
+     "lat": 32.079691,
+     "lon": 34.775123
+    },
+    {
+     "lat": 32.079693,
+     "lon": 34.775055
+    },
+    {
+     "lat": 32.079701,
+     "lon": 34.774768
+    },
+    {
+     "lat": 32.079709,
+     "lon": 34.774494
+    },
+    {
+     "lat": 32.079717,
+     "lon": 34.774225
+    },
+    {
+     "lat": 32.079723,
+     "lon": 34.774015
+    },
+    {
+     "lat": 32.079726,
+     "lon": 34.773904
+    },
+    {
+     "lat": 32.079728,
+     "lon": 34.773839
+    },
+    {
+     "lat": 32.079731,
+     "lon": 34.773777
+    },
+    {
+     "lat": 32.079761,
+     "lon": 34.773041
+    },
+    {
+     "lat": 32.079793,
+     "lon": 34.772278
+    },
+    {
+     "lat": 32.079813,
+     "lon": 34.771778
+    },
+    {
+     "lat": 32.079833,
+     "lon": 34.771292
+    },
+    {
+     "lat": 32.079844,
+     "lon": 34.771033
+    },
+    {
+     "lat": 32.079874,
+     "lon": 34.769828
+    },
+    {
+     "lat": 32.079877,
+     "lon": 34.76969
+    },
+    {
+     "lat": 32.079913,
+     "lon": 34.768224
+    },
+    {
+     "lat": 32.079928,
+     "lon": 34.767693
+    },
+    {
+     "lat": 32.079937,
+     "lon": 34.767381
+    },
+    {
+     "lat": 32.079937,
+     "lon": 34.767342
+    },
+    {
+     "lat": 32.079918,
+     "lon": 34.767284
+    },
+    {
+     "lat": 32.079883,
+     "lon": 34.767231
+    },
+    {
+     "lat": 32.079788,
+     "lon": 34.767188
+    },
+    {
+     "lat": 32.079624,
+     "lon": 34.767129
+    },
+    {
+     "lat": 32.079481,
+     "lon": 34.767086
+    },
+    {
+     "lat": 32.079357,
+     "lon": 34.767061
+    },
+    {
+     "lat": 32.079144,
+     "lon": 34.767014
+    },
+    {
+     "lat": 32.078631,
+     "lon": 34.766924
+    },
+    {
+     "lat": 32.078352,
+     "lon": 34.766861
+    },
+    {
+     "lat": 32.07811,
+     "lon": 34.766782
+    },
+    {
+     "lat": 32.077284,
+     "lon": 34.766355
+    },
+    {
+     "lat": 32.076521,
+     "lon": 34.766077
+    },
+    {
+     "lat": 32.0756,
+     "lon": 34.7658
+    },
+    {
+     "lat": 32.075502,
+     "lon": 34.765771
+    },
+    {
+     "lat": 32.075414,
+     "lon": 34.765744
+    },
+    {
+     "lat": 32.075297,
+     "lon": 34.765694
+    },
+    {
+     "lat": 32.074996,
+     "lon": 34.765566
+    },
+    {
+     "lat": 32.074601,
+     "lon": 34.765357
+    },
+    {
+     "lat": 32.074014,
+     "lon": 34.765121
+    },
+    {
+     "lat": 32.073972,
+     "lon": 34.765104
+    },
+    {
+     "lat": 32.073915,
+     "lon": 34.765081
+    },
+    {
+     "lat": 32.073727,
+     "lon": 34.765002
+    },
+    {
+     "lat": 32.073566,
+     "lon": 34.764944
+    },
+    {
+     "lat": 32.072547,
+     "lon": 34.764573
+    },
+    {
+     "lat": 32.072497,
+     "lon": 34.764554
+    },
+    {
+     "lat": 32.070886,
+     "lon": 34.763968
+    },
+    {
+     "lat": 32.070821,
+     "lon": 34.763944
+    },
+    {
+     "lat": 32.068917,
+     "lon": 34.763241
+    },
+    {
+     "lat": 32.068892,
+     "lon": 34.763232
+    },
+    {
+     "lat": 32.068824,
+     "lon": 34.763212
+    },
+    {
+     "lat": 32.068425,
+     "lon": 34.76311
+    },
+    {
+     "lat": 32.068268,
+     "lon": 34.763066
+    },
+    {
+     "lat": 32.068073,
+     "lon": 34.763017
+    },
+    {
+     "lat": 32.067963,
+     "lon": 34.763022
+    },
+    {
+     "lat": 32.067849,
+     "lon": 34.763031
+    },
+    {
+     "lat": 32.067735,
+     "lon": 34.763042
+    },
+    {
+     "lat": 32.067452,
+     "lon": 34.763082
+    },
+    {
+     "lat": 32.06717,
+     "lon": 34.763099
+    },
+    {
+     "lat": 32.067009,
+     "lon": 34.763092
+    },
+    {
+     "lat": 32.06683,
+     "lon": 34.763063
+    },
+    {
+     "lat": 32.066757,
+     "lon": 34.763048
+    },
+    {
+     "lat": 32.066684,
+     "lon": 34.763025
+    },
+    {
+     "lat": 32.06611,
+     "lon": 34.762824
+    },
+    {
+     "lat": 32.066028,
+     "lon": 34.762935
+    },
+    {
+     "lat": 32.065967,
+     "lon": 34.763156
+    },
+    {
+     "lat": 32.065609,
+     "lon": 34.764419
+    },
+    {
+     "lat": 32.065563,
+     "lon": 34.764526
+    },
+    {
+     "lat": 32.065535,
+     "lon": 34.764564
+    },
+    {
+     "lat": 32.065439,
+     "lon": 34.764672
+    },
+    {
+     "lat": 32.065407,
+     "lon": 34.764692
+    },
+    {
+     "lat": 32.065386,
+     "lon": 34.764717
+    },
+    {
+     "lat": 32.065364,
+     "lon": 34.764744
+    },
+    {
+     "lat": 32.065344,
+     "lon": 34.764799
+    },
+    {
+     "lat": 32.06534,
+     "lon": 34.764834
+    },
+    {
+     "lat": 32.065344,
+     "lon": 34.764883
+    },
+    {
+     "lat": 32.065357,
+     "lon": 34.764925
+    },
+    {
+     "lat": 32.065381,
+     "lon": 34.764965
+    },
+    {
+     "lat": 32.065412,
+     "lon": 34.764995
+    },
+    {
+     "lat": 32.065448,
+     "lon": 34.765015
+    },
+    {
+     "lat": 32.065491,
+     "lon": 34.76505
+    },
+    {
+     "lat": 32.065526,
+     "lon": 34.76508
+    },
+    {
+     "lat": 32.065549,
+     "lon": 34.765103
+    },
+    {
+     "lat": 32.065575,
+     "lon": 34.765132
+    },
+    {
+     "lat": 32.065608,
+     "lon": 34.765176
+    },
+    {
+     "lat": 32.065633,
+     "lon": 34.765227
+    },
+    {
+     "lat": 32.065688,
+     "lon": 34.765338
+    },
+    {
+     "lat": 32.065695,
+     "lon": 34.765353
+    },
+    {
+     "lat": 32.065701,
+     "lon": 34.765368
+    },
+    {
+     "lat": 32.065705,
+     "lon": 34.765382
+    },
+    {
+     "lat": 32.065707,
+     "lon": 34.765399
+    },
+    {
+     "lat": 32.065708,
+     "lon": 34.765413
+    },
+    {
+     "lat": 32.065707,
+     "lon": 34.765426
+    },
+    {
+     "lat": 32.065702,
+     "lon": 34.765441
+    },
+    {
+     "lat": 32.06542,
+     "lon": 34.765795
+    },
+    {
+     "lat": 32.065106,
+     "lon": 34.766227
+    },
+    {
+     "lat": 32.065062,
+     "lon": 34.766287
+    },
+    {
+     "lat": 32.064958,
+     "lon": 34.766581
+    },
+    {
+     "lat": 32.064854,
+     "lon": 34.766873
+    },
+    {
+     "lat": 32.064828,
+     "lon": 34.766947
+    },
+    {
+     "lat": 32.064733,
+     "lon": 34.767249
+    },
+    {
+     "lat": 32.064708,
+     "lon": 34.767329
+    },
+    {
+     "lat": 32.064709,
+     "lon": 34.767334
+    },
+    {
+     "lat": 32.06471,
+     "lon": 34.767337
+    },
+    {
+     "lat": 32.064713,
+     "lon": 34.76734
+    },
+    {
+     "lat": 32.064843,
+     "lon": 34.767475
+    },
+    {
+     "lat": 32.065109,
+     "lon": 34.767749
+    },
+    {
+     "lat": 32.065451,
+     "lon": 34.768103
+    },
+    {
+     "lat": 32.066002,
+     "lon": 34.768668
+    },
+    {
+     "lat": 32.066033,
+     "lon": 34.768699
+    },
+    {
+     "lat": 32.066069,
+     "lon": 34.768735
+    },
+    {
+     "lat": 32.066961,
+     "lon": 34.769602
+    },
+    {
+     "lat": 32.066984,
+     "lon": 34.769624
+    },
+    {
+     "lat": 32.067229,
+     "lon": 34.769249
+    },
+    {
+     "lat": 32.067374,
+     "lon": 34.769033
+    },
+    {
+     "lat": 32.067395,
+     "lon": 34.769001
+    },
+    {
+     "lat": 32.067594,
+     "lon": 34.768695
+    },
+    {
+     "lat": 32.067769,
+     "lon": 34.768426
+    },
+    {
+     "lat": 32.066888,
+     "lon": 34.767524
+    },
+    {
+     "lat": 32.067168,
+     "lon": 34.767123
+    },
+    {
+     "lat": 32.066724,
+     "lon": 34.766567
+    },
+    {
+     "lat": 32.066611,
+     "lon": 34.766421
+    },
+    {
+     "lat": 32.066112,
+     "lon": 34.765835
+    },
+    {
+     "lat": 32.065765,
+     "lon": 34.765368
+    },
+    {
+     "lat": 32.065665,
+     "lon": 34.765099
+    },
+    {
+     "lat": 32.065651,
+     "lon": 34.765054
+    },
+    {
+     "lat": 32.065644,
+     "lon": 34.765011
+    },
+    {
+     "lat": 32.065641,
+     "lon": 34.764973
+    },
+    {
+     "lat": 32.065638,
+     "lon": 34.764936
+    },
+    {
+     "lat": 32.065638,
+     "lon": 34.764903
+    },
+    {
+     "lat": 32.065646,
+     "lon": 34.764861
+    },
+    {
+     "lat": 32.065646,
+     "lon": 34.764817
+    },
+    {
+     "lat": 32.06564,
+     "lon": 34.764785
+    },
+    {
+     "lat": 32.065627,
+     "lon": 34.764752
+    },
+    {
+     "lat": 32.065607,
+     "lon": 34.764719
+    },
+    {
+     "lat": 32.065571,
+     "lon": 34.764685
+    },
+    {
+     "lat": 32.06553,
+     "lon": 34.764665
+    },
+    {
+     "lat": 32.065488,
+     "lon": 34.764661
+    },
+    {
+     "lat": 32.065439,
+     "lon": 34.764672
+    },
+    {
+     "lat": 32.065407,
+     "lon": 34.764692
+    },
+    {
+     "lat": 32.065386,
+     "lon": 34.764717
+    },
+    {
+     "lat": 32.065342,
+     "lon": 34.764741
+    },
+    {
+     "lat": 32.065305,
+     "lon": 34.764751
+    },
+    {
+     "lat": 32.06526,
+     "lon": 34.764754
+    },
+    {
+     "lat": 32.06523,
+     "lon": 34.764753
+    },
+    {
+     "lat": 32.065193,
+     "lon": 34.76475
+    },
+    {
+     "lat": 32.06513,
+     "lon": 34.764736
+    },
+    {
+     "lat": 32.064916,
+     "lon": 34.764567
+    },
+    {
+     "lat": 32.064489,
+     "lon": 34.765156
+    },
+    {
+     "lat": 32.06425,
+     "lon": 34.765548
+    },
+    {
+     "lat": 32.06417,
+     "lon": 34.765665
+    },
+    {
+     "lat": 32.064083,
+     "lon": 34.765775
+    },
+    {
+     "lat": 32.063957,
+     "lon": 34.765861
+    },
+    {
+     "lat": 32.063683,
+     "lon": 34.76602
+    },
+    {
+     "lat": 32.06344,
+     "lon": 34.766136
+    },
+    {
+     "lat": 32.063145,
+     "lon": 34.766291
+    },
+    {
+     "lat": 32.062967,
+     "lon": 34.765784
+    },
+    {
+     "lat": 32.062621,
+     "lon": 34.76598
+    },
+    {
+     "lat": 32.062463,
+     "lon": 34.766069
+    },
+    {
+     "lat": 32.062301,
+     "lon": 34.765626
+    },
+    {
+     "lat": 32.062461,
+     "lon": 34.765543
+    },
+    {
+     "lat": 32.062272,
+     "lon": 34.765034
+    },
+    {
+     "lat": 32.062179,
+     "lon": 34.764788
+    },
+    {
+     "lat": 32.062105,
+     "lon": 34.764685
+    },
+    {
+     "lat": 32.061869,
+     "lon": 34.764412
+    },
+    {
+     "lat": 32.061595,
+     "lon": 34.764083
+    },
+    {
+     "lat": 32.0614,
+     "lon": 34.763815
+    },
+    {
+     "lat": 32.061264,
+     "lon": 34.763508
+    },
+    {
+     "lat": 32.061346,
+     "lon": 34.76342
+    },
+    {
+     "lat": 32.061591,
+     "lon": 34.763069
+    },
+    {
+     "lat": 32.061965,
+     "lon": 34.762513
+    },
+    {
+     "lat": 32.062066,
+     "lon": 34.762349
+    },
+    {
+     "lat": 32.062085,
+     "lon": 34.762318
+    },
+    {
+     "lat": 32.062317,
+     "lon": 34.762512
+    },
+    {
+     "lat": 32.062348,
+     "lon": 34.762547
+    },
+    {
+     "lat": 32.062371,
+     "lon": 34.762596
+    },
+    {
+     "lat": 32.062399,
+     "lon": 34.762668
+    },
+    {
+     "lat": 32.062365,
+     "lon": 34.76273
+    },
+    {
+     "lat": 32.062339,
+     "lon": 34.762852
+    },
+    {
+     "lat": 32.06234,
+     "lon": 34.762918
+    },
+    {
+     "lat": 32.062366,
+     "lon": 34.762977
+    },
+    {
+     "lat": 32.062408,
+     "lon": 34.763014
+    },
+    {
+     "lat": 32.062464,
+     "lon": 34.762991
+    },
+    {
+     "lat": 32.062527,
+     "lon": 34.762921
+    },
+    {
+     "lat": 32.062553,
+     "lon": 34.762842
+    },
+    {
+     "lat": 32.062568,
+     "lon": 34.762757
+    },
+    {
+     "lat": 32.062616,
+     "lon": 34.762555
+    },
+    {
+     "lat": 32.062673,
+     "lon": 34.762342
+    },
+    {
+     "lat": 32.06285,
+     "lon": 34.761787
+    },
+    {
+     "lat": 32.062878,
+     "lon": 34.761689
+    },
+    {
+     "lat": 32.0629,
+     "lon": 34.761519
+    },
+    {
+     "lat": 32.062516,
+     "lon": 34.761359
+    },
+    {
+     "lat": 32.061733,
+     "lon": 34.761025
+    },
+    {
+     "lat": 32.06136,
+     "lon": 34.760878
+    },
+    {
+     "lat": 32.061285,
+     "lon": 34.760847
+    },
+    {
+     "lat": 32.060942,
+     "lon": 34.760705
+    },
+    {
+     "lat": 32.06066,
+     "lon": 34.760591
+    },
+    {
+     "lat": 32.060221,
+     "lon": 34.760407
+    },
+    {
+     "lat": 32.059629,
+     "lon": 34.760171
+    },
+    {
+     "lat": 32.059537,
+     "lon": 34.760083
+    },
+    {
+     "lat": 32.059457,
+     "lon": 34.760008
+    },
+    {
+     "lat": 32.059389,
+     "lon": 34.759936
+    },
+    {
+     "lat": 32.059323,
+     "lon": 34.759863
+    },
+    {
+     "lat": 32.059264,
+     "lon": 34.759775
+    },
+    {
+     "lat": 32.059185,
+     "lon": 34.75961
+    },
+    {
+     "lat": 32.059153,
+     "lon": 34.75952
+    },
+    {
+     "lat": 32.059121,
+     "lon": 34.759444
+    },
+    {
+     "lat": 32.059097,
+     "lon": 34.759387
+    },
+    {
+     "lat": 32.059049,
+     "lon": 34.759308
+    },
+    {
+     "lat": 32.05898,
+     "lon": 34.75922
+    },
+    {
+     "lat": 32.05888,
+     "lon": 34.759107
+    },
+    {
+     "lat": 32.058746,
+     "lon": 34.758998
+    },
+    {
+     "lat": 32.058437,
+     "lon": 34.758806
+    },
+    {
+     "lat": 32.058271,
+     "lon": 34.75869
+    },
+    {
+     "lat": 32.058206,
+     "lon": 34.75864
+    },
+    {
+     "lat": 32.058155,
+     "lon": 34.758605
+    },
+    {
+     "lat": 32.058053,
+     "lon": 34.758526
+    },
+    {
+     "lat": 32.058009,
+     "lon": 34.758469
+    },
+    {
+     "lat": 32.057846,
+     "lon": 34.75823
+    },
+    {
+     "lat": 32.057789,
+     "lon": 34.758144
+    },
+    {
+     "lat": 32.057733,
+     "lon": 34.758074
+    },
+    {
+     "lat": 32.057652,
+     "lon": 34.757977
+    },
+    {
+     "lat": 32.057567,
+     "lon": 34.757888
+    },
+    {
+     "lat": 32.057465,
+     "lon": 34.7578
+    },
+    {
+     "lat": 32.057402,
+     "lon": 34.757748
+    },
+    {
+     "lat": 32.057007,
+     "lon": 34.757481
+    },
+    {
+     "lat": 32.056984,
+     "lon": 34.757465
+    },
+    {
+     "lat": 32.056923,
+     "lon": 34.757417
+    },
+    {
+     "lat": 32.056625,
+     "lon": 34.757191
+    },
+    {
+     "lat": 32.056411,
+     "lon": 34.757025
+    },
+    {
+     "lat": 32.056258,
+     "lon": 34.756912
+    },
+    {
+     "lat": 32.055876,
+     "lon": 34.75666
+    },
+    {
+     "lat": 32.055798,
+     "lon": 34.756585
+    },
+    {
+     "lat": 32.055762,
+     "lon": 34.756535
+    },
+    {
+     "lat": 32.055724,
+     "lon": 34.756467
+    },
+    {
+     "lat": 32.055719,
+     "lon": 34.756416
+    },
+    {
+     "lat": 32.055702,
+     "lon": 34.756369
+    },
+    {
+     "lat": 32.055674,
+     "lon": 34.756326
+    },
+    {
+     "lat": 32.055636,
+     "lon": 34.756295
+    },
+    {
+     "lat": 32.055593,
+     "lon": 34.756277
+    },
+    {
+     "lat": 32.055572,
+     "lon": 34.756274
+    },
+    {
+     "lat": 32.055546,
+     "lon": 34.756275
+    },
+    {
+     "lat": 32.055513,
+     "lon": 34.756283
+    },
+    {
+     "lat": 32.055482,
+     "lon": 34.756299
+    },
+    {
+     "lat": 32.055455,
+     "lon": 34.756322
+    },
+    {
+     "lat": 32.055418,
+     "lon": 34.756322
+    },
+    {
+     "lat": 32.055388,
+     "lon": 34.756314
+    },
+    {
+     "lat": 32.055338,
+     "lon": 34.756297
+    },
+    {
+     "lat": 32.055155,
+     "lon": 34.75622
+    },
+    {
+     "lat": 32.05498,
+     "lon": 34.756151
+    },
+    {
+     "lat": 32.054696,
+     "lon": 34.756039
+    },
+    {
+     "lat": 32.054672,
+     "lon": 34.756029
+    },
+    {
+     "lat": 32.054604,
+     "lon": 34.756004
+    },
+    {
+     "lat": 32.054586,
+     "lon": 34.755997
+    },
+    {
+     "lat": 32.054537,
+     "lon": 34.75597
+    },
+    {
+     "lat": 32.054495,
+     "lon": 34.755939
+    },
+    {
+     "lat": 32.054443,
+     "lon": 34.755891
+    },
+    {
+     "lat": 32.054379,
+     "lon": 34.755823
+    },
+    {
+     "lat": 32.054241,
+     "lon": 34.755662
+    },
+    {
+     "lat": 32.054218,
+     "lon": 34.755634
+    },
+    {
+     "lat": 32.05375,
+     "lon": 34.754979
+    },
+    {
+     "lat": 32.053713,
+     "lon": 34.754921
+    },
+    {
+     "lat": 32.053687,
+     "lon": 34.754871
+    },
+    {
+     "lat": 32.053682,
+     "lon": 34.754836
+    },
+    {
+     "lat": 32.053672,
+     "lon": 34.754808
+    },
+    {
+     "lat": 32.053466,
+     "lon": 34.75428
+    },
+    {
+     "lat": 32.053438,
+     "lon": 34.754213
+    },
+    {
+     "lat": 32.053411,
+     "lon": 34.754166
+    },
+    {
+     "lat": 32.053303,
+     "lon": 34.754019
+    },
+    {
+     "lat": 32.053195,
+     "lon": 34.753872
+    },
+    {
+     "lat": 32.052979,
+     "lon": 34.753687
+    },
+    {
+     "lat": 32.052897,
+     "lon": 34.753616
+    },
+    {
+     "lat": 32.052725,
+     "lon": 34.753466
+    },
+    {
+     "lat": 32.052598,
+     "lon": 34.75336
+    },
+    {
+     "lat": 32.052431,
+     "lon": 34.753221
+    },
+    {
+     "lat": 32.052401,
+     "lon": 34.753198
+    },
+    {
+     "lat": 32.052362,
+     "lon": 34.75317
+    },
+    {
+     "lat": 32.052309,
+     "lon": 34.753134
+    },
+    {
+     "lat": 32.052252,
+     "lon": 34.753101
+    },
+    {
+     "lat": 32.052176,
+     "lon": 34.753062
+    },
+    {
+     "lat": 32.052207,
+     "lon": 34.752992
+    },
+    {
+     "lat": 32.052339,
+     "lon": 34.752746
+    },
+    {
+     "lat": 32.052506,
+     "lon": 34.752407
+    },
+    {
+     "lat": 32.052795,
+     "lon": 34.751832
+    },
+    {
+     "lat": 32.05285,
+     "lon": 34.751721
+    },
+    {
+     "lat": 32.052951,
+     "lon": 34.751501
+    },
+    {
+     "lat": 32.05308,
+     "lon": 34.751219
+    },
+    {
+     "lat": 32.053118,
+     "lon": 34.751118
+    },
+    {
+     "lat": 32.053162,
+     "lon": 34.751053
+    },
+    {
+     "lat": 32.053209,
+     "lon": 34.751006
+    },
+    {
+     "lat": 32.053405,
+     "lon": 34.750955
+    },
+    {
+     "lat": 32.053427,
+     "lon": 34.75096
+    }
+   ]
+  }
+ },
+ "topics": [
+  "history",
+  "architecture",
+  "culture"
+ ],
+ "modeTags": [
+  "personal",
+  "family"
+ ],
+ "placeCount": 29,
+ "totalAudioDuration": 5140.4,
+ "created": "2026-11-27T22:33:59Z",
+ "files": {
+  "ambient.json": "f8412959b3c10367012e5a58efae6f7bc3598a0b2b294532f2ddb502b2f63fc6",
+  "audio/cues/ahead.m4a": "f03c93b4bb470bbca9fe2257902676baaae882a80f8192165144148371e1f3ba",
+  "audio/cues/left.m4a": "9609f9b73452f81aefa0982d76759bf3a1c7f5cf7ee2e1e8caa4a5f6fdfe452c",
+  "audio/cues/right.m4a": "354dbaa76611a0a5579a683f9de495db712ec84aebc90da2e3cf390873c5a640",
+  "audio/il-tlv-ambient-jaffa-en_l.m4a": "7e4c952e5475657160420ca119ee13dfdabcbf2f8af9bb985109f8d2ffca95f4",
+  "audio/il-tlv-ambient-ten-minutes-en_l.m4a": "a65bc2f2a62ff5c92994422a6f7d570ed316b5edbc7a19eaebe5aaa2e438aea6",
+  "audio/il-tlv-ambient-white-city-en_l.m4a": "40d5dd2c052fcecb16474171f9225a2d9b50b2377788d9e9f619866222f7afbe",
+  "audio/il-tlv-andromedas-rock-en_l.m4a": "aaee43b3c417bc0bf53cb15c5f08ff99292f515263181ca2d8834743f5ba4fe7",
+  "audio/il-tlv-andromedas-rock-en_m.m4a": "71de3a5926f34bb3b8824ab28a81497eb3d62adf7191fb6698f154b67b2df404",
+  "audio/il-tlv-andromedas-rock-en_s.m4a": "bbb4dc21bde1a205a3fbecc368405de124e77f4549646a67133deedc78b3b443",
+  "audio/il-tlv-carmel-market-en_l.m4a": "647277cb2740bd5c51f77c5c9f2c0b6bef47bd8a411b56c841de5d7fb1ffbed0",
+  "audio/il-tlv-carmel-market-en_m.m4a": "e12bb2111eba70fea2b1ab92951fb0e58d08b781722772e1344ef6897b459ce9",
+  "audio/il-tlv-carmel-market-en_s.m4a": "4f25f35f5dbefe79e44dc97c733471087e40477e4893098fa33d279a3cef92f3",
+  "audio/il-tlv-charles-bronfman-auditorium-en_l.m4a": "2d0256b82abb27a96374eb17285e66e7365e85673cda4595a102b9a2522c7377",
+  "audio/il-tlv-charles-bronfman-auditorium-en_m.m4a": "3674434e8390aae1cb53e86ab8bcfbb5d565bafd2e32fbfac44b3ed4d11510bd",
+  "audio/il-tlv-charles-bronfman-auditorium-en_s.m4a": "66fad9d150772c045744558c71afeedf9b33817be5264c4a032db8413e127503",
+  "audio/il-tlv-charles-clore-park-en_l.m4a": "454d7940424ebd934ab97b8ab2b639531e3d216173cb69d3d10d56f21cb0b7b3",
+  "audio/il-tlv-charles-clore-park-en_m.m4a": "c946b7c8d1d3b50d7017c8a66c88d3dba9e64e20d025ec0eeb00a7e37f92f304",
+  "audio/il-tlv-charles-clore-park-en_s.m4a": "20b06a717958f742613dd3ea719532a0852572fbd17bee959b8e7bec1a9809ea",
+  "audio/il-tlv-cinema-hotel-en_l.m4a": "64beb0cec45f96f148de3d8a2b3c5efe8110a9f6c2ccc7d8e99772b826a5f002",
+  "audio/il-tlv-cinema-hotel-en_m.m4a": "e529d528f44d8714513c82ea7add98b56d8842a1e7167f86c3eab56a808ea04e",
+  "audio/il-tlv-cinema-hotel-en_s.m4a": "3c75bd2766bf58e7e70e28c2feca2fed2766bd93fe390269743b12bfe56aa284",
+  "audio/il-tlv-dizengoff-center-en_l.m4a": "a6810f669997b04e921eac2be5ec4111ea026248c15bc5584dfb1565ec4e4208",
+  "audio/il-tlv-dizengoff-center-en_m.m4a": "5be659b7c4adc61728dff2127b4816f76ac2dfaa13defdbf4d637df4aadddcd4",
+  "audio/il-tlv-dizengoff-center-en_s.m4a": "23e0c8b51d30ce308d7bb7a373c72cb978be41b972e8e73bb9aeae8a9f2de6df",
+  "audio/il-tlv-dizengoff-square-en_l.m4a": "70bdd3d9a1b5626c35adcae341c356a56e778bde4e529738f2c8e676bd11be5a",
+  "audio/il-tlv-dizengoff-square-en_m.m4a": "49a3496d07a02ce4d780c91e6823249d0055c96dab59114d8c3846e82df273b3",
+  "audio/il-tlv-dizengoff-square-en_s.m4a": "7436b7a922bdaed8dad877aec223bf3e998dbfb5113fc9aae3598aa0b61c911f",
+  "audio/il-tlv-engel-house-en_l.m4a": "a10fabb1868f7690f788006efac9933ce625d88ca085b30f63248f4ace182bbe",
+  "audio/il-tlv-engel-house-en_m.m4a": "27ba9ff9de80d35500fe50d525315bbef2d423604a5fd998cd330001576aa9af",
+  "audio/il-tlv-engel-house-en_s.m4a": "528260a874a47bbed44e781c70fd26e7e5f097fe07e00edee45622fbeaf0fc03",
+  "audio/il-tlv-etzel-house-en_l.m4a": "d1d173c0b7f9df0a378faebf46ab0217e81f33d040417015a9fbfd2daa5c0f8e",
+  "audio/il-tlv-etzel-house-en_m.m4a": "32887b1a9873e6e657d5d6728f505003a2f1495e6f9cbcbb0b1024234e95ec6b",
+  "audio/il-tlv-etzel-house-en_s.m4a": "4e902ffb4c71e2d4a49f75483576240bf21a2e8244ce8f8a1b2ab10649a0f519",
+  "audio/il-tlv-eyal-ofer-pavilion-en_l.m4a": "5342360501c99792eb5f97dff371e75581af45345631508c9445fb56ec9607c9",
+  "audio/il-tlv-eyal-ofer-pavilion-en_m.m4a": "d9ed6a3be000658499da45559e1d9d4ab7e7919b7b3993a9e93858f96a7512a2",
+  "audio/il-tlv-eyal-ofer-pavilion-en_s.m4a": "9358080f6ac39b7c9a5f32d3f7f10e49f5747e0d5221d66ccb914bb1ceb33c1b",
+  "audio/il-tlv-founders-monument-en_l.m4a": "256f470c500a8361882119523ba6e6a007e5212fb5aea02b92f367fb2996e047",
+  "audio/il-tlv-founders-monument-en_m.m4a": "6b548cb3582f027be3ebe69d1b371ddaaae33014e0a4c9e30193aff389fffbf7",
+  "audio/il-tlv-founders-monument-en_s.m4a": "67b32879c934d1aa5fbf30c008ad76486553dd41b0eee1c31f11418b00b10c40",
+  "audio/il-tlv-habima-theatre-en_l.m4a": "564496ebf4fd977e45851c5d4086c06891835b7f861231191853c289f8b92f6b",
+  "audio/il-tlv-habima-theatre-en_m.m4a": "4ff082bc84e6ed2251f64f5c3b77c8f0c6cd5fcd92d2381b9c1ef510bb8a7975",
+  "audio/il-tlv-habima-theatre-en_s.m4a": "575b0f86b2d2030b67fea25cb9d30fd02c00c22e47b45d4759021f9bfe2d300f",
+  "audio/il-tlv-haganah-museum-en_l.m4a": "c1901fb4940e77898454638f0b26cf76e7e58b3fc4f26f76c132704119551308",
+  "audio/il-tlv-haganah-museum-en_m.m4a": "075aab2c1566e472e9885886cd2ec4a5547a86e1755e379f8ded1c89dfc0c1f8",
+  "audio/il-tlv-haganah-museum-en_s.m4a": "65ac7970505b89e95d256749452749c33663ac13303eb26aa4391f1039b08084",
+  "audio/il-tlv-hassan-bek-mosque-en_l.m4a": "a18a0ed717c6f3a435e32e8aaa8303e42201919c849c0c2fbdf3e1c5cb4cb84e",
+  "audio/il-tlv-hassan-bek-mosque-en_m.m4a": "6c9fd8748cb5f886cbf01ecc9ff931d63513f6f4593a7e4bf7f4295c8f99bc86",
+  "audio/il-tlv-hassan-bek-mosque-en_s.m4a": "5b4cdbbaaf4b53ab06db29d666928f7df2bb6fad27999ba992368d756b34bfef",
+  "audio/il-tlv-hatachana-en_l.m4a": "0b3c58f9cc14db6779ed297b7d1d81d187ed8746f57ecec8acb524e61a0c4f1f",
+  "audio/il-tlv-hatachana-en_m.m4a": "7e57fa94e559835d4c16fa7d09f942bf0cc490b773c0e50fddcd936f7e11281f",
+  "audio/il-tlv-hatachana-en_s.m4a": "973932f5aa50bbf5bf083e172f5b02ab5d3dfbeff14358eb4415cb0bcc162eb7",
+  "audio/il-tlv-independence-hall-en_l.m4a": "50cbafcb2565f17c25598421a87d53e79a19fff6a13f640920e66b2e70022455",
+  "audio/il-tlv-independence-hall-en_m.m4a": "ec8279bcdda242ea75286af6c06ff8840a445a263dd7ddad59fa8490b95c0204",
+  "audio/il-tlv-independence-hall-en_s.m4a": "dcc4e6a65f0cb60c781ee5620bebf77d7fa31a96ba3d2b2c38fe434e2d6b6403",
+  "audio/il-tlv-jaffa-clock-tower-en_l.m4a": "406436327e9fcb21fd69669fa76f985bff864385cfac69fff8e4f553ea58d14b",
+  "audio/il-tlv-jaffa-clock-tower-en_m.m4a": "ee5f3f5209f0325b5c2b48b55dcada008f6300be015478d72edfe274a236f8e5",
+  "audio/il-tlv-jaffa-clock-tower-en_s.m4a": "7dcfd12aca602ae699517d84bfb75bb62d72df76a0a98a5dc2aa656b48aec6f8",
+  "audio/il-tlv-jaffa-flea-market-en_l.m4a": "dc52d2257f3ffd21c09de35680151997d93826bf4828d7db0c15fc2f66aff348",
+  "audio/il-tlv-jaffa-flea-market-en_m.m4a": "c45e31ffa56d375c2f5b638279e1f7cc5663e3960d15f9c8e8303ccb0aafe0ec",
+  "audio/il-tlv-jaffa-flea-market-en_s.m4a": "304ae2503d2512c816a58deb90eda51fd56929b9552600a375309e54df18e003",
+  "audio/il-tlv-jaffa-lighthouse-en_l.m4a": "c7bc3b647337a67f21ce7275ae50a7f3c64c2240b2ef5263419644e4dc828fc3",
+  "audio/il-tlv-jaffa-lighthouse-en_m.m4a": "be2d707203d69a3ae8baa89a92c10842b05d89ffbaf248b1c86db0dddd765fbe",
+  "audio/il-tlv-jaffa-lighthouse-en_s.m4a": "baec6ccb18928e1fbe31121ab0dece1f7704925c2792763e8c23ba4aa81980c6",
+  "audio/il-tlv-jaffa-port-en_l.m4a": "0f35b5614d9e93c025dd3fb2ab7a42729f7d292ed267896d8c3aa1ebb58177b0",
+  "audio/il-tlv-jaffa-port-en_m.m4a": "b1b3c4ab97a9df872efb738d711bd9931ec3a40c0b105eb72bf81746fa39f6e5",
+  "audio/il-tlv-jaffa-port-en_s.m4a": "7da17febe1a6e65adc08830c1af7f5a3174a6aa20d7a724347a1848543731931",
+  "audio/il-tlv-mahmoudiya-mosque-en_l.m4a": "0202e4ce7b3f8b12c7aa6b7d75a8fcdcf9f8694e262fa20104b5f41544b91e64",
+  "audio/il-tlv-mahmoudiya-mosque-en_m.m4a": "758df6f02a3b9a843a1571a3c44b640da3342c124cb9b26a7ab0aadcd375be70",
+  "audio/il-tlv-mahmoudiya-mosque-en_s.m4a": "f8614079331594974817ec8c918f615719b155e3351dee63772be6251a2c64aa",
+  "audio/il-tlv-nahalat-binyamin-en_l.m4a": "903edfa4da0826ce53853669cde9ad848be18819bc5323dd0efe7056773765aa",
+  "audio/il-tlv-nahalat-binyamin-en_m.m4a": "8a9631c9eb816be652106404e615bec2e998fdc11a348090105b44bc92001655",
+  "audio/il-tlv-nahalat-binyamin-en_s.m4a": "6a98f3edbf14c6c6769d429422c6a85d0b389ac71db87557d9a7c93593dd29d7",
+  "audio/il-tlv-neve-tzedek-en_l.m4a": "d8b5ab616392ee52ecbde4b0ddf4c44484ba06911c2ab321798b93330b6b6312",
+  "audio/il-tlv-neve-tzedek-en_m.m4a": "ddafca3ff448f4a9810acfcaf367cd4f9e4b0ac6a38b94ed4fbb067bb2f08131",
+  "audio/il-tlv-neve-tzedek-en_s.m4a": "654dee67984b02e96e0cf3e4586734c1d656517b1b972b6cf4652da720f977ca",
+  "audio/il-tlv-opera-tower-en_l.m4a": "c166bb41aaa9853daaaf23a0be56e8f19ccafbe0228ff395485e28a1329954c0",
+  "audio/il-tlv-opera-tower-en_m.m4a": "5c98b45b34da3ec0df232549c1b6ea91117be1b667a86698b45adc8cdea07716",
+  "audio/il-tlv-opera-tower-en_s.m4a": "22c9f442a30720af9e254762e995d892df4bf9530ab1c899ea1fa93794dba93b",
+  "audio/il-tlv-rothschild-boulevard-en_l.m4a": "a7853bb724426f74c7b88b031c8a124f48aaaeb1ad48eb7c47797175d32395f8",
+  "audio/il-tlv-rothschild-boulevard-en_m.m4a": "bbb24a28501f63b58d30758dc331d1ca2608a726ca3afb423218a100db7201d6",
+  "audio/il-tlv-rothschild-boulevard-en_s.m4a": "9bf36a95b7d58078d9914f05fd6820fc2482b656543a8060b9a0143cc5a33b85",
+  "audio/il-tlv-shalom-meir-tower-en_l.m4a": "ae54b9e533efda7f3440d1a1a21d227323167fb3df82f7c3871b56ef35f445d1",
+  "audio/il-tlv-shalom-meir-tower-en_m.m4a": "9bc0164966a89518acf8757e354bd69a0c8840eeffcde840e44bc5f2f640714f",
+  "audio/il-tlv-shalom-meir-tower-en_s.m4a": "b13c0346ba218a96d46ae0e0f510b4f6cb94b7c1b171c5117436fcf46dfd6da5",
+  "audio/il-tlv-st-peters-church-en_l.m4a": "81d72e0a7a8b6b769d8f0b520c8d4724adbee0656f6c84f9e23d141a289eb034",
+  "audio/il-tlv-st-peters-church-en_m.m4a": "ffd34817b8cecec3cfd87eb99f8d0fbaa71050f1d782276a24c2d579c517e915",
+  "audio/il-tlv-st-peters-church-en_s.m4a": "9628548c04a29f120d526c5df4d424cf57e716deed16966201b93d0b69569658",
+  "audio/il-tlv-suzanne-dellal-centre-en_l.m4a": "400aab79fbdcd33f0fd2f1c228b0d081c8ac8c713179b14ac3fcd49b9998d793",
+  "audio/il-tlv-suzanne-dellal-centre-en_m.m4a": "522dfbb02af00256eafdfd5e2e9a8822b81e73a253b25a15be04f72d36cb7353",
+  "audio/il-tlv-suzanne-dellal-centre-en_s.m4a": "21afcb52c06f6fe834d57c93f54242fe11c577bb57818897045574f4bc9fe119",
+  "audio/il-tlv-tel-aviv-promenade-en_l.m4a": "1e391654f7eb63e218576c83d17e7e0fcc68bcc50ed1406284c33780b353bf23",
+  "audio/il-tlv-tel-aviv-promenade-en_m.m4a": "c6d80f085743edf4abdd317fb9a5a539fdf60643b96f51d67534b5539946e763",
+  "audio/il-tlv-tel-aviv-promenade-en_s.m4a": "22cff15e17453b9d289433ad9bfc3ade4f9cebfeca60406339084dc2a4c71223",
+  "cues.json": "770aaff5d01f307380a192a7efc73c83921d3f130d08ae3452f202ed51560bcf",
+  "photos/il-tlv-andromedas-rock-now.jpg": "860fe8d7933a5d563fa7c42aa1e97ccf695cb39aece132aead587d09450aef3b",
+  "photos/il-tlv-carmel-market-now.jpg": "f34eb3ffca7159f3f103c4078fec669ab63a44728867f1b42df62d5b11422cce",
+  "photos/il-tlv-carmel-market-then.jpg": "7f5bde91743509093ad9870c5ff30483866ebbdad38077c2aac2d34c59b7a361",
+  "photos/il-tlv-charles-bronfman-auditorium-now.jpg": "3bf9ab98c80bc5d89c0dff902d8640d6e9ad9603873c0f7a094727bccbde7953",
+  "photos/il-tlv-charles-clore-park-now.jpg": "65d5e0b538039e2f272562572cd058ec1555a513b265744e61cae4044f7c36b5",
+  "photos/il-tlv-cinema-hotel-now.jpg": "8a5efeb40153237aa2462380b72ab55b683307a0281abe1690e9121562316c3e",
+  "photos/il-tlv-dizengoff-center-now.jpg": "f2d1aafb39839321c42be9d6f16f82e89d7bfd92c8dcff4bcbf8a88ef043648e",
+  "photos/il-tlv-dizengoff-square-now.jpg": "ee69e46ecfc78b188805094bff467af2ac1640530fe756b22ca8f35a3b68e983",
+  "photos/il-tlv-engel-house-now.jpg": "acced6dadc7b44ddca0c97757ca5930a3b757511ca6107a3f0a3470351878b80",
+  "photos/il-tlv-etzel-house-now.jpg": "b93109b07d3d3684811b98caa4fb35c56fac86304a851eabe969589ab97d9d92",
+  "photos/il-tlv-eyal-ofer-pavilion-now.jpg": "65024a3a8a6127e75953521396f61e47d9cfc782b2ad3a24696bb7f8bfb73907",
+  "photos/il-tlv-founders-monument-now.jpg": "cfb3215336899702bef4c7f2defc80d7f9c7ca06d12a2031fe47b90a3dbc98e1",
+  "photos/il-tlv-habima-theatre-now.jpg": "88d9dc584f757bfaf01deb53c8bd4cb323aa4ac3dae8d9b2f9c2f2f97b3de18c",
+  "photos/il-tlv-haganah-museum-now.jpg": "ecc8aee3d922eef0092fe55ccd760f8530059cee6f4be431c97622ec30e340a1",
+  "photos/il-tlv-hassan-bek-mosque-now.jpg": "b323c60941ba2355e8ca995e53d9ee3f68e417e0d0b4e4080c77b20547d71efa",
+  "photos/il-tlv-hassan-bek-mosque-then.jpg": "312e38e7f79853df147f3611897f33daf96bb4da00fda646a8b30ce5efd26891",
+  "photos/il-tlv-hatachana-now.jpg": "a5a2faa063db4e05421653c30db2858223ecdc41c30484e42016726cd36153fc",
+  "photos/il-tlv-hatachana-then.jpg": "73b4894835f725317b113fbf3ca3f6dc135421cd97c20049dbca5e90360e351a",
+  "photos/il-tlv-independence-hall-now.jpg": "0c37a05fc7fce1c11fec5001ead53f5c3739be5a97edcf5110804f90e4606fbe",
+  "photos/il-tlv-independence-hall-then.jpg": "33fae708f3afc0d035e6cf08ad4b897946a9a10d4413ea951200ac419b9ad5dd",
+  "photos/il-tlv-jaffa-clock-tower-now.jpg": "810a20bd449b28b29bac4d231b4e1b9617aa43f851557056ad3c4ca6353f9ba3",
+  "photos/il-tlv-jaffa-clock-tower-then.jpg": "3dc9d13ba4ab090a9f61516408f9505041c71c71a48f685163ef52d7ba159232",
+  "photos/il-tlv-jaffa-flea-market-now.jpg": "6f0f2aada47c3184c32f53b7e3c098b3f4b8a599f8691ebc9dd1338f826382b3",
+  "photos/il-tlv-jaffa-lighthouse-now.jpg": "76121b2b8908418219dd7309114899f82279c624484073218b04f8f95f4a587a",
+  "photos/il-tlv-jaffa-lighthouse-then.jpg": "e580d985e5a5aba5f71f8453ac349773bc50dea8145902d5e34ad542bbc1f6c8",
+  "photos/il-tlv-jaffa-port-now.jpg": "4120287fa578189c92b859173ee98756af2015930dbec4dc25fb3c2a5fa1b09f",
+  "photos/il-tlv-jaffa-port-then.jpg": "514d6bfe8368595f2b9097cfbe43fea8128d1d4058a8ea5a4f5afa59c9bf6108",
+  "photos/il-tlv-mahmoudiya-mosque-now.jpg": "27a1179452441806499e2a8a768628aa55c50b82fad392908ad1793d11a33765",
+  "photos/il-tlv-nahalat-binyamin-now.jpg": "734f95025d358675efa0353a1c00e3ec45e92b27568ca8ae5cc5dc3e7fa3ce83",
+  "photos/il-tlv-neve-tzedek-now.jpg": "3556b2fe1d86c902a3861d966948266261d6ad0230e04919e894b5adce3458ff",
+  "photos/il-tlv-neve-tzedek-then.jpg": "25232c8227641baed8ea9ec825eef839a7a1811ee8f328b9d1be164d0c9033b9",
+  "photos/il-tlv-opera-tower-now.jpg": "781363131959fdec6121a1d0f97f55e11aa6464725d60021c82ce1abc08e2359",
+  "photos/il-tlv-rothschild-boulevard-now.jpg": "abd1970d418e99661bc2fb779b7256fcc7cba9b0d4043592c24e29ca67475fe5",
+  "photos/il-tlv-rothschild-boulevard-then.jpg": "6f3b4002ac4aefd067e8d535dcf817085d1ad80069909342f6583f6adc53dc78",
+  "photos/il-tlv-shalom-meir-tower-now.jpg": "c2bb85e86d954dce079c18aa115979df86a1bbd8086c341ed5938dd8bff9a48e",
+  "photos/il-tlv-shalom-meir-tower-then.jpg": "d01478f0cfd037bb9e6fe800e4182c9eca6f3aaddaaecd6f07465c208ceae494",
+  "photos/il-tlv-st-peters-church-now.jpg": "1de069cb31c1486553e36d522d051721b513d5c1e5b10e003cd36733fed249f0",
+  "photos/il-tlv-st-peters-church-then.jpg": "4ab22b323aaa49388e55bed29fbdcaf390e8aea80afc329e29b3f2a73d921b20",
+  "photos/il-tlv-suzanne-dellal-centre-now.jpg": "1015053552e12a90eae87394a35f2256ff68c25fe02891e126c63343ee1c8e27",
+  "photos/il-tlv-suzanne-dellal-centre-then.jpg": "142b20261c49f4bff80e619321b8bb733aa11736ea7599ea34b8aa2846d14ae7",
+  "photos/il-tlv-tel-aviv-promenade-now.jpg": "739222c386238b388432e60ef38c7a623b96673b8ac707dccf5180c516ed9320",
+  "places.json": "26baa9160ade92de2a4d21de98371d50d66448497734320cf97521d023d3df9d",
+  "sources.json": "3ed1a9375ce205aca308b2093b1845f9ae42eeec3bfd27819677e9997a1308c9",
+  "stories.json": "4fc60d60a638c06c6aabe9381626cd46826311d950bd8260b04c9986e4f3d935"
+ }
+}
