@@ -1,0 +1,788 @@
+[
+ {
+  "id": "es-bcn-palau-robert",
+  "name": "Palau Robert",
+  "localizedNames": {
+   "ca": "Palau Robert",
+   "es": "Palau Robert"
+  },
+  "coordinate": {
+   "lat": 41.396185,
+   "lon": 2.15937
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.4,
+  "tags": [
+   "architecture",
+   "culture"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-palau-robert-now.jpg",
+    "kind": "now",
+    "credit": "Jordiferrer",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Palaurobertbarcelona.JPG"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-casa-mila",
+  "name": "Casa Milà",
+  "localizedNames": {
+   "ca": "Casa Milà",
+   "es": "Casa Milà"
+  },
+  "coordinate": {
+   "lat": 41.395278,
+   "lon": 2.161667
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 1.0,
+  "tags": [
+   "architecture",
+   "gaudi"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-casa-mila-now.jpg",
+    "kind": "now",
+    "credit": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0%2C_general_view.jpg"
+   },
+   {
+    "file": "photos/es-bcn-casa-mila-then.jpg",
+    "kind": "then",
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0_%281914%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-passeig-de-gracia",
+  "name": "Passeig de Gràcia",
+  "localizedNames": {
+   "ca": "Passeig de Gràcia",
+   "es": "Paseo de Gracia"
+  },
+  "coordinate": {
+   "lat": 41.393044,
+   "lon": 2.163786
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.8,
+  "tags": [
+   "street",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-passeig-de-gracia-now.jpg",
+    "kind": "now",
+    "credit": "Enric",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:052_Edifici_al_pg._de_Gr%C3%A0cia%2C_89_%28Barcelona%29%2C_cantonada_c._Proven%C3%A7a.jpg"
+   },
+   {
+    "file": "photos/es-bcn-passeig-de-gracia-then.jpg",
+    "kind": "then",
+    "year": 1908,
+    "credit": "Frederic Ballell i Maymí",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Quitranat_al_Passeig_de_Gr%C3%A0cia_1_-_1908.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-casa-batllo",
+  "name": "Casa Batlló",
+  "localizedNames": {
+   "ca": "Casa Batlló",
+   "es": "Casa Batlló"
+  },
+  "coordinate": {
+   "lat": 41.39158,
+   "lon": 2.16492
+  },
+  "visibility": {
+   "radiusMeters": 130.0
+  },
+  "notability": 1.0,
+  "tags": [
+   "architecture",
+   "gaudi"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-casa-batllo-now.jpg",
+    "kind": "now",
+    "credit": "Mike McBey",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Casa_Batllo%2C_Barcelona_%2840897276590%29.jpg"
+   },
+   {
+    "file": "photos/es-bcn-casa-batllo-then.jpg",
+    "kind": "then",
+    "year": 1907,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Batll%C3%B3_Pathe_Freres.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-block-of-discord",
+  "name": "Block of Discord",
+  "localizedNames": {
+   "ca": "Illa de la Discòrdia",
+   "es": "Manzana de la Discordia"
+  },
+  "coordinate": {
+   "lat": 41.391244,
+   "lon": 2.165528
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.7,
+  "tags": [
+   "architecture",
+   "modernisme"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-block-of-discord-now.jpg",
+    "kind": "now",
+    "credit": "Fred Romero",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Illa_de_la_Disc%C3%B2rdia.jpg"
+   },
+   {
+    "file": "photos/es-bcn-block-of-discord-then.jpg",
+    "kind": "then",
+    "year": 1910,
+    "credit": "Jorge Venini",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Barcelona-MansanaDiscordia-008.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-placa-de-catalunya",
+  "name": "Plaça de Catalunya",
+  "localizedNames": {
+   "ca": "Plaça de Catalunya",
+   "es": "Plaza de Cataluña"
+  },
+  "coordinate": {
+   "lat": 41.387031,
+   "lon": 2.170079
+  },
+  "visibility": {
+   "radiusMeters": 230.0
+  },
+  "notability": 0.9,
+  "tags": [
+   "square",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-placa-de-catalunya-now.jpg",
+    "kind": "now",
+    "credit": "Sergi Larripa",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:050529_Barcelona_109.jpg"
+   },
+   {
+    "file": "photos/es-bcn-placa-de-catalunya-then.jpg",
+    "kind": "then",
+    "year": 1900,
+    "credit": "E. Bressanini",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Barcelona_Plaza_Catalunya.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-arc-de-triomf",
+  "name": "Arc de Triomf",
+  "localizedNames": {
+   "ca": "Arc de Triomf",
+   "es": "Arco de Triunfo"
+  },
+  "coordinate": {
+   "lat": 41.391111,
+   "lon": 2.180556
+  },
+  "visibility": {
+   "radiusMeters": 220.0
+  },
+  "notability": 0.95,
+  "tags": [
+   "history",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-arc-de-triomf-now.jpg",
+    "kind": "now",
+    "credit": "Bajajvikram",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomf_Barcelona.jpg"
+   },
+   {
+    "file": "photos/es-bcn-arc-de-triomf-then.jpg",
+    "kind": "then",
+    "year": 1887,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Construction_of_Arc_de_Triomf_1887-88.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-palau-de-justicia",
+  "name": "Palace of Justice",
+  "localizedNames": {
+   "ca": "Palau de Justícia",
+   "es": "Palacio de Justicia"
+  },
+  "coordinate": {
+   "lat": 41.39065,
+   "lon": 2.182395
+  },
+  "visibility": {
+   "radiusMeters": 160.0
+  },
+  "notability": 0.5,
+  "tags": [
+   "architecture",
+   "modernisme"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-palau-de-justicia-now.jpg",
+    "kind": "now",
+    "credit": "TumbleCow",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:El_Palau_de_Just%C3%ADcia_-_panoramio.jpg"
+   },
+   {
+    "file": "photos/es-bcn-palau-de-justicia-then.jpg",
+    "kind": "then",
+    "year": 1888,
+    "credit": "Màrius Aguirre i Serrat-Calvó",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Palau_de_Just%C3%ADcia_de_Barcelona.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-parc-de-la-ciutadella",
+  "name": "Ciutadella Park",
+  "localizedNames": {
+   "ca": "Parc de la Ciutadella",
+   "es": "Parque de la Ciudadela"
+  },
+  "coordinate": {
+   "lat": 41.3887,
+   "lon": 2.1832
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.9,
+  "tags": [
+   "park",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-parc-de-la-ciutadella-now.jpg",
+    "kind": "now",
+    "credit": "Enric",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:015_Parc_de_la_Ciutadella_%28Barcelona%29%2C_al_fons_el_Parlament_de_Catalunya.jpg"
+   },
+   {
+    "file": "photos/es-bcn-parc-de-la-ciutadella-then.jpg",
+    "kind": "then",
+    "year": 1898,
+    "credit": "Francesc Brunet i Recasens",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Grups_de_persones_observant_l%27elefant_del_zool%C3%B2gic_del_parc_de_la_Ciutadella%2C_a_Barcelona_%28ANC_561799_399174%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-castell-dels-tres-dragons",
+  "name": "Castle of the Three Dragons",
+  "localizedNames": {
+   "ca": "Castell dels Tres Dragons",
+   "es": "Castillo de los Tres Dragones"
+  },
+  "coordinate": {
+   "lat": 41.38806944,
+   "lon": 2.18338611
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.7,
+  "tags": [
+   "architecture",
+   "modernisme"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-castell-dels-tres-dragons-now.jpg",
+    "kind": "now",
+    "credit": "Canaan",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Tres_Dragons_2022.jpg"
+   },
+   {
+    "file": "photos/es-bcn-castell-dels-tres-dragons-then.jpg",
+    "kind": "then",
+    "year": 1900,
+    "credit": "Anonymous Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Gent_passejant_per_davant_del_Castell_dels_Tres_Dragons_del_Parc_de_la_Ciutadella.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-hivernacle",
+  "name": "Hivernacle",
+  "localizedNames": {
+   "ca": "Hivernacle",
+   "es": "Invernáculo"
+  },
+  "coordinate": {
+   "lat": 41.387638,
+   "lon": 2.183928
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.4,
+  "tags": [
+   "architecture",
+   "park"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-hivernacle-now.jpg",
+    "kind": "now",
+    "credit": "Enric",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:025_Hivernacle_del_parc_de_la_Ciutadella_%28Barcelona%29%2C_angle_sud-oest.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-museu-martorell",
+  "name": "Martorell Museum",
+  "localizedNames": {
+   "ca": "Museu Martorell",
+   "es": "Museo Martorell"
+  },
+  "coordinate": {
+   "lat": 41.387115,
+   "lon": 2.184372
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.45,
+  "tags": [
+   "museum",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-museu-martorell-now.jpg",
+    "kind": "now",
+    "credit": "Enfo",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:059_Museu_Martorell%2C_parc_de_la_Ciutadella.JPG"
+   },
+   {
+    "file": "photos/es-bcn-museu-martorell-then.jpg",
+    "kind": "then",
+    "year": 1919,
+    "credit": "Josep Salvany i Blanch",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ana_del_museu_Martorell.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-el-born",
+  "name": "El Born Market",
+  "localizedNames": {
+   "ca": "Mercat del Born",
+   "es": "Mercado del Born"
+  },
+  "coordinate": {
+   "lat": 41.38539722,
+   "lon": 2.1841
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.7,
+  "tags": [
+   "history",
+   "market"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-el-born-now.jpg",
+    "kind": "now",
+    "credit": "Enric",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:088_El_Born_Centre_de_Cultura_i_Mem%C3%B2ria%2C_antic_mercat%2C_pl._Comercial_%28Barcelona%29.jpg"
+   },
+   {
+    "file": "photos/es-bcn-el-born-then.jpg",
+    "kind": "then",
+    "year": 1895,
+    "credit": "Anonymous Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Carros_i_gent_davant_del_mercat_del_Born.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-estacio-de-franca",
+  "name": "Estació de França",
+  "localizedNames": {
+   "ca": "Estació de França",
+   "es": "Estación de Francia"
+  },
+  "coordinate": {
+   "lat": 41.384,
+   "lon": 2.186
+  },
+  "visibility": {
+   "radiusMeters": 170.0
+  },
+  "notability": 0.6,
+  "tags": [
+   "railway",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-estacio-de-franca-now.jpg",
+    "kind": "now",
+    "credit": "Enric",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:010_Estaci%C3%B3_de_Fran%C3%A7a_%28Barcelona%29%2C_marquesines_que_cobreixen_les_andanes.jpg"
+   },
+   {
+    "file": "photos/es-bcn-estacio-de-franca-then.jpg",
+    "kind": "then",
+    "year": 1885,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:EstacioFrancaAntiga.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-llotja-de-mar",
+  "name": "Llotja de Mar",
+  "localizedNames": {
+   "ca": "Llotja de Mar",
+   "es": "Lonja de Mar"
+  },
+  "coordinate": {
+   "lat": 41.3822,
+   "lon": 2.1825
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.6,
+  "tags": [
+   "history",
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-llotja-de-mar-now.jpg",
+    "kind": "now",
+    "credit": "Enfo",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:006_Pl._Antonio_L%C3%B3pez%2C_la_Llotja.JPG"
+   },
+   {
+    "file": "photos/es-bcn-llotja-de-mar-then.jpg",
+    "kind": "then",
+    "year": 1842,
+    "credit": "Antoni Roca Sallent (1813-1864)",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:1842_La_Lonja_Roca_Sallent%2C_AHCB_Num_18013.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-porxos-den-xifre",
+  "name": "Porxos d'en Xifré",
+  "localizedNames": {
+   "ca": "Porxos d'en Xifré",
+   "es": "Pórticos de Xifré"
+  },
+  "coordinate": {
+   "lat": 41.3819108,
+   "lon": 2.1830485
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.45,
+  "tags": [
+   "architecture",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-porxos-den-xifre-now.jpg",
+    "kind": "now",
+    "credit": "Enric",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:417_Cases_d%27en_Xifr%C3%A9%2C_passeig_d%27Isabel_II_8-14_bis_-_Pla_de_Palau_%28Barcelona%29.jpg"
+   },
+   {
+    "file": "photos/es-bcn-porxos-den-xifre-then.jpg",
+    "kind": "then",
+    "year": 1848,
+    "credit": "Unknown author (restored by Mcapdevila)",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Daguerreotip_porxos_1848a.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-correus",
+  "name": "Post Office Building",
+  "localizedNames": {
+   "ca": "Edifici de Correus",
+   "es": "Edificio de Correos"
+  },
+  "coordinate": {
+   "lat": 41.381532,
+   "lon": 2.181454
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.55,
+  "tags": [
+   "architecture"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-correus-now.jpg",
+    "kind": "now",
+    "credit": "Enric",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:001_Edifici_de_Correus_%28Barcelona%29.jpg"
+   },
+   {
+    "file": "photos/es-bcn-correus-then.jpg",
+    "kind": "then",
+    "year": 1912,
+    "credit": "Frederic Ballell i Maymí",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Aterrament_de_les_cases_on_s%27ubicar%C3%A0_la_Casa_de_Correus_-_1912.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-barcelona-head",
+  "name": "Barcelona Head",
+  "localizedNames": {
+   "ca": "El Cap de Barcelona",
+   "es": "La Cara de Barcelona"
+  },
+  "coordinate": {
+   "lat": 41.38093,
+   "lon": 2.18247
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.6,
+  "tags": [
+   "art"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-barcelona-head-now.jpg",
+    "kind": "now",
+    "credit": "Enfo",
+    "license": "CC BY-SA 3.0 es",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:002_Cap_de_Barcelona%2C_Roy_Lichtenstein.jpg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-port-vell",
+  "name": "Port Vell",
+  "localizedNames": {
+   "ca": "Port Vell",
+   "es": "Puerto Viejo"
+  },
+  "coordinate": {
+   "lat": 41.3785,
+   "lon": 2.182
+  },
+  "visibility": {
+   "radiusMeters": 200.0
+  },
+  "notability": 0.8,
+  "tags": [
+   "sea",
+   "harbour"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-port-vell-now.jpg",
+    "kind": "now",
+    "credit": "Ad Meskens",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Barcelona_Port_Vell_2017_02.jpg"
+   },
+   {
+    "file": "photos/es-bcn-port-vell-then.jpg",
+    "kind": "then",
+    "year": 1927,
+    "credit": "Carles Fargas",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:El_moll_d%27Espanya_del_port_de_Barcelona_amb_velers_amarrats_i_gent.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-basilica-de-la-merce",
+  "name": "Basilica of La Mercè",
+  "localizedNames": {
+   "ca": "Basílica de la Mercè",
+   "es": "Basílica de la Merced"
+  },
+  "coordinate": {
+   "lat": 41.37952,
+   "lon": 2.17958
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.75,
+  "tags": [
+   "religion",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-basilica-de-la-merce-now.jpg",
+    "kind": "now",
+    "credit": "Enfo",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:262_Capitania_i_la_Merc%C3%A8_des_de_la_terrassa_del_Museu_d%27Hist%C3%B2ria_de_Catalunya.JPG"
+   },
+   {
+    "file": "photos/es-bcn-basilica-de-la-merce-then.jpg",
+    "kind": "then",
+    "credit": "Anonymous Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Campanar%2C_sostre_i_c%C3%BApula_de_l%27esgl%C3%A9sia_de_la_Merc%C3%A8_%28AFCEC_XXX_D_3678%29.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-columbus-monument",
+  "name": "Columbus Monument",
+  "localizedNames": {
+   "ca": "Monument a Colom",
+   "es": "Monumento a Colón"
+  },
+  "coordinate": {
+   "lat": 41.37580278,
+   "lon": 2.17776111
+  },
+  "visibility": {
+   "radiusMeters": 350.0
+  },
+  "notability": 1.0,
+  "tags": [
+   "landmark",
+   "history"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-columbus-monument-now.jpg",
+    "kind": "now",
+    "credit": "Mike McBey",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Barcelona_%2847934011408%29.jpg"
+   },
+   {
+    "file": "photos/es-bcn-columbus-monument-then.jpg",
+    "kind": "then",
+    "year": 1889,
+    "credit": "Anonymous Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:El_port_de_Barcelona_amb_el_monument_a_Colom_i_les_Drassanes_Reials.jpeg"
+   }
+  ]
+ },
+ {
+  "id": "es-bcn-drassanes",
+  "name": "Royal Shipyard",
+  "localizedNames": {
+   "ca": "Drassanes Reials",
+   "es": "Atarazanas Reales"
+  },
+  "coordinate": {
+   "lat": 41.375273,
+   "lon": 2.176282
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.75,
+  "tags": [
+   "history",
+   "museum"
+  ],
+  "photos": [
+   {
+    "file": "photos/es-bcn-drassanes-now.jpg",
+    "kind": "now",
+    "credit": "Enfo",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:001_Drassanes%2C_Museu_Mar%C3%ADtim.jpg"
+   },
+   {
+    "file": "photos/es-bcn-drassanes-then.jpg",
+    "kind": "then",
+    "year": 1935,
+    "credit": "Jaume Biosca i Juvé",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Maestran%C3%A7a_d%27artilleria_a_les_Drassanes_Reials_de_Barcelona.jpeg"
+   }
+  ]
+ }
+]

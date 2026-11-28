@@ -7,4 +7,4 @@ signed manifest before use.
 This repo holds built files only. It is generated; do not edit by hand.
 
 Photos are from Wikimedia Commons under public-domain, CC0, CC BY or CC BY-SA licences. Credits, licences and
-sources: [PHOTO-CREDITS-telaviv.md](PHOTO-CREDITS-telaviv.md).
+sources: [Tel Aviv](PHOTO-CREDITS-telaviv.md), [Barcelona](PHOTO-CREDITS-barcelona.md).

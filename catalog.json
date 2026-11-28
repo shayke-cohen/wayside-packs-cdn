@@ -2,6 +2,7 @@
   "formatVersion": 1,
   "packs": [
     {
+      "demoRouteURL": "packs/telaviv-demo.route.gpx",
       "id": "telaviv-demo",
       "title": "Tel Aviv: Rothschild to Jaffa",
       "version": 3,
@@ -11,6 +12,18 @@
       "streamBytes": 228902,
       "zipURL": "packs/telaviv-demo.zip",
       "baseURL": "packs/telaviv-demo/"
+    },
+    {
+      "demoRouteURL": "packs/barcelona-demo.route.gpx",
+      "id": "barcelona-demo",
+      "title": "Barcelona: Passeig de Gr\u00e0cia to the sea",
+      "version": 1,
+      "language": "en",
+      "areaSummary": "Passeig de Gr\u00e0cia to the Columbus Monument",
+      "downloadBytes": 43001240,
+      "streamBytes": 188559,
+      "zipURL": "packs/barcelona-demo.zip",
+      "baseURL": "packs/barcelona-demo/"
     }
   ]
 }

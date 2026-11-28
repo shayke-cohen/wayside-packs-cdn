@@ -1,0 +1,1276 @@
+{
+ "formatVersion": 1,
+ "id": "barcelona-demo",
+ "title": "Barcelona: Passeig de Gràcia to the sea",
+ "version": 1,
+ "language": "en",
+ "area": {
+  "route": {
+   "_0": [
+    {
+     "lat": 41.396021,
+     "lon": 2.15799
+    },
+    {
+     "lat": 41.396298,
+     "lon": 2.159074
+    },
+    {
+     "lat": 41.396306,
+     "lon": 2.159107
+    },
+    {
+     "lat": 41.396324,
+     "lon": 2.159181
+    },
+    {
+     "lat": 41.396343,
+     "lon": 2.159255
+    },
+    {
+     "lat": 41.396348,
+     "lon": 2.159274
+    },
+    {
+     "lat": 41.396357,
+     "lon": 2.159313
+    },
+    {
+     "lat": 41.396369,
+     "lon": 2.15938
+    },
+    {
+     "lat": 41.396372,
+     "lon": 2.159431
+    },
+    {
+     "lat": 41.39637,
+     "lon": 2.15956
+    },
+    {
+     "lat": 41.39635,
+     "lon": 2.159678
+    },
+    {
+     "lat": 41.396332,
+     "lon": 2.159751
+    },
+    {
+     "lat": 41.396306,
+     "lon": 2.159778
+    },
+    {
+     "lat": 41.396277,
+     "lon": 2.159808
+    },
+    {
+     "lat": 41.396246,
+     "lon": 2.159851
+    },
+    {
+     "lat": 41.396113,
+     "lon": 2.160003
+    },
+    {
+     "lat": 41.396076,
+     "lon": 2.160049
+    },
+    {
+     "lat": 41.395796,
+     "lon": 2.16041
+    },
+    {
+     "lat": 41.395716,
+     "lon": 2.160512
+    },
+    {
+     "lat": 41.395629,
+     "lon": 2.160619
+    },
+    {
+     "lat": 41.395237,
+     "lon": 2.161116
+    },
+    {
+     "lat": 41.394909,
+     "lon": 2.161522
+    },
+    {
+     "lat": 41.394837,
+     "lon": 2.161612
+    },
+    {
+     "lat": 41.394806,
+     "lon": 2.16165
+    },
+    {
+     "lat": 41.394757,
+     "lon": 2.16171
+    },
+    {
+     "lat": 41.394734,
+     "lon": 2.161738
+    },
+    {
+     "lat": 41.394199,
+     "lon": 2.162398
+    },
+    {
+     "lat": 41.394061,
+     "lon": 2.162568
+    },
+    {
+     "lat": 41.394036,
+     "lon": 2.162599
+    },
+    {
+     "lat": 41.393954,
+     "lon": 2.162702
+    },
+    {
+     "lat": 41.393922,
+     "lon": 2.162741
+    },
+    {
+     "lat": 41.393849,
+     "lon": 2.162831
+    },
+    {
+     "lat": 41.393832,
+     "lon": 2.162853
+    },
+    {
+     "lat": 41.393716,
+     "lon": 2.162997
+    },
+    {
+     "lat": 41.393455,
+     "lon": 2.16332
+    },
+    {
+     "lat": 41.393436,
+     "lon": 2.163344
+    },
+    {
+     "lat": 41.393196,
+     "lon": 2.163645
+    },
+    {
+     "lat": 41.393177,
+     "lon": 2.163668
+    },
+    {
+     "lat": 41.393091,
+     "lon": 2.163773
+    },
+    {
+     "lat": 41.393063,
+     "lon": 2.163809
+    },
+    {
+     "lat": 41.392995,
+     "lon": 2.163891
+    },
+    {
+     "lat": 41.392974,
+     "lon": 2.163917
+    },
+    {
+     "lat": 41.392351,
+     "lon": 2.164676
+    },
+    {
+     "lat": 41.392318,
+     "lon": 2.164716
+    },
+    {
+     "lat": 41.392187,
+     "lon": 2.164875
+    },
+    {
+     "lat": 41.392136,
+     "lon": 2.164938
+    },
+    {
+     "lat": 41.392037,
+     "lon": 2.16506
+    },
+    {
+     "lat": 41.392005,
+     "lon": 2.165098
+    },
+    {
+     "lat": 41.391909,
+     "lon": 2.165218
+    },
+    {
+     "lat": 41.391828,
+     "lon": 2.165319
+    },
+    {
+     "lat": 41.391676,
+     "lon": 2.165506
+    },
+    {
+     "lat": 41.391403,
+     "lon": 2.165844
+    },
+    {
+     "lat": 41.391379,
+     "lon": 2.165874
+    },
+    {
+     "lat": 41.391298,
+     "lon": 2.165974
+    },
+    {
+     "lat": 41.39127,
+     "lon": 2.166009
+    },
+    {
+     "lat": 41.391204,
+     "lon": 2.16609
+    },
+    {
+     "lat": 41.39117,
+     "lon": 2.166132
+    },
+    {
+     "lat": 41.390857,
+     "lon": 2.166525
+    },
+    {
+     "lat": 41.390821,
+     "lon": 2.166569
+    },
+    {
+     "lat": 41.390504,
+     "lon": 2.166956
+    },
+    {
+     "lat": 41.390445,
+     "lon": 2.167029
+    },
+    {
+     "lat": 41.39041,
+     "lon": 2.167072
+    },
+    {
+     "lat": 41.390315,
+     "lon": 2.167186
+    },
+    {
+     "lat": 41.390004,
+     "lon": 2.167567
+    },
+    {
+     "lat": 41.389986,
+     "lon": 2.167589
+    },
+    {
+     "lat": 41.389741,
+     "lon": 2.167899
+    },
+    {
+     "lat": 41.389668,
+     "lon": 2.167942
+    },
+    {
+     "lat": 41.38963,
+     "lon": 2.167964
+    },
+    {
+     "lat": 41.38955,
+     "lon": 2.168013
+    },
+    {
+     "lat": 41.389481,
+     "lon": 2.168031
+    },
+    {
+     "lat": 41.389467,
+     "lon": 2.168039
+    },
+    {
+     "lat": 41.389425,
+     "lon": 2.168068
+    },
+    {
+     "lat": 41.389369,
+     "lon": 2.168122
+    },
+    {
+     "lat": 41.389341,
+     "lon": 2.168156
+    },
+    {
+     "lat": 41.389325,
+     "lon": 2.16818
+    },
+    {
+     "lat": 41.389301,
+     "lon": 2.168212
+    },
+    {
+     "lat": 41.389242,
+     "lon": 2.168293
+    },
+    {
+     "lat": 41.389238,
+     "lon": 2.168373
+    },
+    {
+     "lat": 41.389204,
+     "lon": 2.168462
+    },
+    {
+     "lat": 41.389155,
+     "lon": 2.168587
+    },
+    {
+     "lat": 41.389141,
+     "lon": 2.168648
+    },
+    {
+     "lat": 41.389134,
+     "lon": 2.168657
+    },
+    {
+     "lat": 41.388743,
+     "lon": 2.169134
+    },
+    {
+     "lat": 41.388572,
+     "lon": 2.169351
+    },
+    {
+     "lat": 41.388546,
+     "lon": 2.169385
+    },
+    {
+     "lat": 41.388462,
+     "lon": 2.169487
+    },
+    {
+     "lat": 41.388534,
+     "lon": 2.169589
+    },
+    {
+     "lat": 41.388549,
+     "lon": 2.169613
+    },
+    {
+     "lat": 41.388627,
+     "lon": 2.169734
+    },
+    {
+     "lat": 41.388812,
+     "lon": 2.169972
+    },
+    {
+     "lat": 41.38899,
+     "lon": 2.170218
+    },
+    {
+     "lat": 41.389042,
+     "lon": 2.170288
+    },
+    {
+     "lat": 41.38929,
+     "lon": 2.170618
+    },
+    {
+     "lat": 41.3894,
+     "lon": 2.170772
+    },
+    {
+     "lat": 41.389513,
+     "lon": 2.170925
+    },
+    {
+     "lat": 41.389523,
+     "lon": 2.170937
+    },
+    {
+     "lat": 41.389585,
+     "lon": 2.171021
+    },
+    {
+     "lat": 41.389689,
+     "lon": 2.171146
+    },
+    {
+     "lat": 41.389518,
+     "lon": 2.171369
+    },
+    {
+     "lat": 41.389049,
+     "lon": 2.171994
+    },
+    {
+     "lat": 41.388995,
+     "lon": 2.172063
+    },
+    {
+     "lat": 41.388947,
+     "lon": 2.172125
+    },
+    {
+     "lat": 41.38892,
+     "lon": 2.172161
+    },
+    {
+     "lat": 41.388808,
+     "lon": 2.17235
+    },
+    {
+     "lat": 41.388758,
+     "lon": 2.172413
+    },
+    {
+     "lat": 41.388701,
+     "lon": 2.172488
+    },
+    {
+     "lat": 41.388612,
+     "lon": 2.172603
+    },
+    {
+     "lat": 41.38858,
+     "lon": 2.172644
+    },
+    {
+     "lat": 41.388552,
+     "lon": 2.17268
+    },
+    {
+     "lat": 41.388472,
+     "lon": 2.17278
+    },
+    {
+     "lat": 41.388583,
+     "lon": 2.172928
+    },
+    {
+     "lat": 41.3886,
+     "lon": 2.172948
+    },
+    {
+     "lat": 41.388817,
+     "lon": 2.173261
+    },
+    {
+     "lat": 41.388844,
+     "lon": 2.173298
+    },
+    {
+     "lat": 41.388888,
+     "lon": 2.173353
+    },
+    {
+     "lat": 41.388915,
+     "lon": 2.173386
+    },
+    {
+     "lat": 41.388942,
+     "lon": 2.173458
+    },
+    {
+     "lat": 41.38895,
+     "lon": 2.173503
+    },
+    {
+     "lat": 41.388953,
+     "lon": 2.173549
+    },
+    {
+     "lat": 41.388956,
+     "lon": 2.173604
+    },
+    {
+     "lat": 41.388957,
+     "lon": 2.173662
+    },
+    {
+     "lat": 41.388956,
+     "lon": 2.173706
+    },
+    {
+     "lat": 41.388956,
+     "lon": 2.173742
+    },
+    {
+     "lat": 41.388955,
+     "lon": 2.173902
+    },
+    {
+     "lat": 41.388957,
+     "lon": 2.175638
+    },
+    {
+     "lat": 41.388957,
+     "lon": 2.175672
+    },
+    {
+     "lat": 41.388958,
+     "lon": 2.175886
+    },
+    {
+     "lat": 41.389061,
+     "lon": 2.176023
+    },
+    {
+     "lat": 41.389085,
+     "lon": 2.176054
+    },
+    {
+     "lat": 41.389161,
+     "lon": 2.176153
+    },
+    {
+     "lat": 41.389224,
+     "lon": 2.176234
+    },
+    {
+     "lat": 41.389417,
+     "lon": 2.176487
+    },
+    {
+     "lat": 41.389722,
+     "lon": 2.176903
+    },
+    {
+     "lat": 41.389751,
+     "lon": 2.176941
+    },
+    {
+     "lat": 41.389798,
+     "lon": 2.177002
+    },
+    {
+     "lat": 41.389969,
+     "lon": 2.177222
+    },
+    {
+     "lat": 41.389993,
+     "lon": 2.177256
+    },
+    {
+     "lat": 41.39007,
+     "lon": 2.177365
+    },
+    {
+     "lat": 41.390094,
+     "lon": 2.177398
+    },
+    {
+     "lat": 41.390165,
+     "lon": 2.177557
+    },
+    {
+     "lat": 41.390505,
+     "lon": 2.178471
+    },
+    {
+     "lat": 41.390755,
+     "lon": 2.179119
+    },
+    {
+     "lat": 41.390998,
+     "lon": 2.179737
+    },
+    {
+     "lat": 41.391009,
+     "lon": 2.179763
+    },
+    {
+     "lat": 41.391101,
+     "lon": 2.179918
+    },
+    {
+     "lat": 41.391025,
+     "lon": 2.179947
+    },
+    {
+     "lat": 41.390991,
+     "lon": 2.179967
+    },
+    {
+     "lat": 41.390743,
+     "lon": 2.180268
+    },
+    {
+     "lat": 41.390716,
+     "lon": 2.180304
+    },
+    {
+     "lat": 41.390684,
+     "lon": 2.180353
+    },
+    {
+     "lat": 41.390612,
+     "lon": 2.180439
+    },
+    {
+     "lat": 41.390519,
+     "lon": 2.180551
+    },
+    {
+     "lat": 41.390261,
+     "lon": 2.180892
+    },
+    {
+     "lat": 41.390117,
+     "lon": 2.181096
+    },
+    {
+     "lat": 41.390033,
+     "lon": 2.181214
+    },
+    {
+     "lat": 41.390019,
+     "lon": 2.181236
+    },
+    {
+     "lat": 41.390003,
+     "lon": 2.181259
+    },
+    {
+     "lat": 41.389918,
+     "lon": 2.181378
+    },
+    {
+     "lat": 41.389804,
+     "lon": 2.181528
+    },
+    {
+     "lat": 41.389552,
+     "lon": 2.181858
+    },
+    {
+     "lat": 41.389532,
+     "lon": 2.181884
+    },
+    {
+     "lat": 41.38913,
+     "lon": 2.182407
+    },
+    {
+     "lat": 41.389116,
+     "lon": 2.182426
+    },
+    {
+     "lat": 41.388873,
+     "lon": 2.182751
+    },
+    {
+     "lat": 41.388773,
+     "lon": 2.182881
+    },
+    {
+     "lat": 41.388752,
+     "lon": 2.182908
+    },
+    {
+     "lat": 41.388743,
+     "lon": 2.182921
+    },
+    {
+     "lat": 41.388724,
+     "lon": 2.182945
+    },
+    {
+     "lat": 41.388672,
+     "lon": 2.183015
+    },
+    {
+     "lat": 41.388339,
+     "lon": 2.18258
+    },
+    {
+     "lat": 41.388307,
+     "lon": 2.182536
+    },
+    {
+     "lat": 41.38828,
+     "lon": 2.182502
+    },
+    {
+     "lat": 41.388254,
+     "lon": 2.182472
+    },
+    {
+     "lat": 41.388223,
+     "lon": 2.182444
+    },
+    {
+     "lat": 41.388191,
+     "lon": 2.18242
+    },
+    {
+     "lat": 41.388136,
+     "lon": 2.182384
+    },
+    {
+     "lat": 41.388085,
+     "lon": 2.182338
+    },
+    {
+     "lat": 41.388063,
+     "lon": 2.182366
+    },
+    {
+     "lat": 41.387969,
+     "lon": 2.18249
+    },
+    {
+     "lat": 41.387936,
+     "lon": 2.182535
+    },
+    {
+     "lat": 41.387528,
+     "lon": 2.183076
+    },
+    {
+     "lat": 41.387476,
+     "lon": 2.183145
+    },
+    {
+     "lat": 41.387429,
+     "lon": 2.183206
+    },
+    {
+     "lat": 41.387204,
+     "lon": 2.183505
+    },
+    {
+     "lat": 41.38699,
+     "lon": 2.18379
+    },
+    {
+     "lat": 41.386906,
+     "lon": 2.183901
+    },
+    {
+     "lat": 41.38683,
+     "lon": 2.184001
+    },
+    {
+     "lat": 41.386772,
+     "lon": 2.184077
+    },
+    {
+     "lat": 41.386405,
+     "lon": 2.184564
+    },
+    {
+     "lat": 41.385899,
+     "lon": 2.185234
+    },
+    {
+     "lat": 41.385675,
+     "lon": 2.185532
+    },
+    {
+     "lat": 41.385658,
+     "lon": 2.185554
+    },
+    {
+     "lat": 41.385631,
+     "lon": 2.18559
+    },
+    {
+     "lat": 41.385574,
+     "lon": 2.185665
+    },
+    {
+     "lat": 41.385486,
+     "lon": 2.185783
+    },
+    {
+     "lat": 41.385467,
+     "lon": 2.185767
+    },
+    {
+     "lat": 41.385444,
+     "lon": 2.185748
+    },
+    {
+     "lat": 41.385427,
+     "lon": 2.185733
+    },
+    {
+     "lat": 41.385077,
+     "lon": 2.185439
+    },
+    {
+     "lat": 41.385031,
+     "lon": 2.1854
+    },
+    {
+     "lat": 41.384941,
+     "lon": 2.185324
+    },
+    {
+     "lat": 41.384577,
+     "lon": 2.185017
+    },
+    {
+     "lat": 41.384555,
+     "lon": 2.184999
+    },
+    {
+     "lat": 41.384517,
+     "lon": 2.184967
+    },
+    {
+     "lat": 41.384436,
+     "lon": 2.184898
+    },
+    {
+     "lat": 41.384302,
+     "lon": 2.184786
+    },
+    {
+     "lat": 41.384172,
+     "lon": 2.184677
+    },
+    {
+     "lat": 41.384058,
+     "lon": 2.18458
+    },
+    {
+     "lat": 41.38379,
+     "lon": 2.184355
+    },
+    {
+     "lat": 41.383428,
+     "lon": 2.18405
+    },
+    {
+     "lat": 41.383312,
+     "lon": 2.183953
+    },
+    {
+     "lat": 41.38324,
+     "lon": 2.183892
+    },
+    {
+     "lat": 41.383208,
+     "lon": 2.183865
+    },
+    {
+     "lat": 41.3831,
+     "lon": 2.183679
+    },
+    {
+     "lat": 41.383058,
+     "lon": 2.183592
+    },
+    {
+     "lat": 41.383018,
+     "lon": 2.183525
+    },
+    {
+     "lat": 41.382967,
+     "lon": 2.183456
+    },
+    {
+     "lat": 41.382925,
+     "lon": 2.183407
+    },
+    {
+     "lat": 41.382852,
+     "lon": 2.183345
+    },
+    {
+     "lat": 41.382743,
+     "lon": 2.183265
+    },
+    {
+     "lat": 41.382696,
+     "lon": 2.183236
+    },
+    {
+     "lat": 41.382616,
+     "lon": 2.183198
+    },
+    {
+     "lat": 41.382533,
+     "lon": 2.183135
+    },
+    {
+     "lat": 41.382521,
+     "lon": 2.183125
+    },
+    {
+     "lat": 41.382487,
+     "lon": 2.183096
+    },
+    {
+     "lat": 41.38218,
+     "lon": 2.18284
+    },
+    {
+     "lat": 41.382045,
+     "lon": 2.182727
+    },
+    {
+     "lat": 41.381818,
+     "lon": 2.182537
+    },
+    {
+     "lat": 41.381788,
+     "lon": 2.182512
+    },
+    {
+     "lat": 41.381594,
+     "lon": 2.182349
+    },
+    {
+     "lat": 41.381555,
+     "lon": 2.182313
+    },
+    {
+     "lat": 41.381494,
+     "lon": 2.182258
+    },
+    {
+     "lat": 41.381375,
+     "lon": 2.182145
+    },
+    {
+     "lat": 41.381231,
+     "lon": 2.182005
+    },
+    {
+     "lat": 41.38119,
+     "lon": 2.181965
+    },
+    {
+     "lat": 41.381068,
+     "lon": 2.181852
+    },
+    {
+     "lat": 41.380989,
+     "lon": 2.181781
+    },
+    {
+     "lat": 41.380902,
+     "lon": 2.181706
+    },
+    {
+     "lat": 41.380796,
+     "lon": 2.181617
+    },
+    {
+     "lat": 41.380773,
+     "lon": 2.1816
+    },
+    {
+     "lat": 41.38057,
+     "lon": 2.181434
+    },
+    {
+     "lat": 41.380142,
+     "lon": 2.181087
+    },
+    {
+     "lat": 41.379989,
+     "lon": 2.180963
+    },
+    {
+     "lat": 41.379607,
+     "lon": 2.180653
+    },
+    {
+     "lat": 41.379577,
+     "lon": 2.180629
+    },
+    {
+     "lat": 41.379548,
+     "lon": 2.180605
+    },
+    {
+     "lat": 41.379312,
+     "lon": 2.180414
+    },
+    {
+     "lat": 41.379131,
+     "lon": 2.180278
+    },
+    {
+     "lat": 41.379046,
+     "lon": 2.180214
+    },
+    {
+     "lat": 41.379023,
+     "lon": 2.180197
+    },
+    {
+     "lat": 41.378295,
+     "lon": 2.1796
+    },
+    {
+     "lat": 41.378213,
+     "lon": 2.179535
+    },
+    {
+     "lat": 41.378147,
+     "lon": 2.179483
+    },
+    {
+     "lat": 41.378097,
+     "lon": 2.179442
+    },
+    {
+     "lat": 41.377991,
+     "lon": 2.179357
+    },
+    {
+     "lat": 41.377609,
+     "lon": 2.179045
+    },
+    {
+     "lat": 41.377256,
+     "lon": 2.178769
+    },
+    {
+     "lat": 41.376979,
+     "lon": 2.178543
+    },
+    {
+     "lat": 41.376739,
+     "lon": 2.178347
+    },
+    {
+     "lat": 41.376607,
+     "lon": 2.178238
+    },
+    {
+     "lat": 41.376419,
+     "lon": 2.178082
+    },
+    {
+     "lat": 41.376364,
+     "lon": 2.178037
+    },
+    {
+     "lat": 41.376313,
+     "lon": 2.177998
+    },
+    {
+     "lat": 41.376225,
+     "lon": 2.177933
+    },
+    {
+     "lat": 41.37617,
+     "lon": 2.177876
+    },
+    {
+     "lat": 41.37616,
+     "lon": 2.177818
+    },
+    {
+     "lat": 41.376109,
+     "lon": 2.177676
+    },
+    {
+     "lat": 41.376068,
+     "lon": 2.177603
+    },
+    {
+     "lat": 41.376027,
+     "lon": 2.177548
+    },
+    {
+     "lat": 41.375943,
+     "lon": 2.177475
+    },
+    {
+     "lat": 41.375884,
+     "lon": 2.177435
+    },
+    {
+     "lat": 41.37584,
+     "lon": 2.177405
+    },
+    {
+     "lat": 41.37581,
+     "lon": 2.177394
+    },
+    {
+     "lat": 41.375792,
+     "lon": 2.177389
+    },
+    {
+     "lat": 41.3757,
+     "lon": 2.177364
+    },
+    {
+     "lat": 41.375641,
+     "lon": 2.177372
+    },
+    {
+     "lat": 41.375603,
+     "lon": 2.177394
+    },
+    {
+     "lat": 41.375502,
+     "lon": 2.177381
+    },
+    {
+     "lat": 41.375424,
+     "lon": 2.177351
+    },
+    {
+     "lat": 41.375397,
+     "lon": 2.177331
+    },
+    {
+     "lat": 41.375358,
+     "lon": 2.177297
+    },
+    {
+     "lat": 41.375356,
+     "lon": 2.177296
+    },
+    {
+     "lat": 41.37483,
+     "lon": 2.176881
+    }
+   ]
+  }
+ },
+ "topics": [
+  "history",
+  "architecture",
+  "culture"
+ ],
+ "modeTags": [
+  "personal",
+  "family"
+ ],
+ "placeCount": 22,
+ "totalAudioDuration": 3882.9,
+ "created": "2026-11-28T08:29:58Z",
+ "files": {
+  "ambient.json": "bfbbbe1afa2d70addce9916a79a3cb36a90f9f2a24473e43cad1b436ebb64725",
+  "audio/cues/ahead.m4a": "0f5139d72d0c2f9c57ae7023c05fac124514a24c8766505d793ceff041aed89c",
+  "audio/cues/left.m4a": "abcb6da2a29a7d639b0b811b51a2f4c3de4db4a8814cb7488657a377dee65d39",
+  "audio/cues/right.m4a": "a64f746d59a55ce09526cf61ce1759020c29e09d93810d92f434189cd0d56451",
+  "audio/es-bcn-ambient-eixample-en_l.m4a": "96302f3c4079f4c4b35e3999224ae3905286cb7c2875b4b4addea84ff57ea142",
+  "audio/es-bcn-ambient-ten-minutes-en_l.m4a": "d7ed6f118e7b3fd0ca0762c44e1c013a813e5b22a91ff23748119584ea7ad9a6",
+  "audio/es-bcn-arc-de-triomf-en_l.m4a": "3c5864d087b9be20bbd90609ffb2bbf262c7ce129584f747d061379bd2040aae",
+  "audio/es-bcn-arc-de-triomf-en_m.m4a": "e257349c79f3025b772514581a02039b76fb7ff334ffc55f233b505225aeecee",
+  "audio/es-bcn-arc-de-triomf-en_s.m4a": "522b9f6aaff7549a9d502f567cc0606054d4cefa36875e26a529bb0e54f63f1c",
+  "audio/es-bcn-barcelona-head-en_l.m4a": "88a8000536ceefdf0629bd43eca95ddf9a68a82613f800245d0e641d4645f4bd",
+  "audio/es-bcn-barcelona-head-en_m.m4a": "d867de3cff1e19a02849f50114bfe8736035f8997afa9542d979efae5882ff81",
+  "audio/es-bcn-barcelona-head-en_s.m4a": "20eb06bd512759300120a660ce4813cd0d900bc5ab57fcb76ae79e0acfa4fc2a",
+  "audio/es-bcn-basilica-de-la-merce-en_l.m4a": "c03243c4418b9106543bf2c2f0daa105618fd626a9be669cd0cf2f893f41dbbb",
+  "audio/es-bcn-basilica-de-la-merce-en_m.m4a": "fbeaa73271cfb455b5c172212a3d19f477351b989b8a4b36205ddb3897f7b962",
+  "audio/es-bcn-basilica-de-la-merce-en_s.m4a": "6a47b81646f27441af8f8d42200f4ea79a1835a83fd34889071f891d0dab83dc",
+  "audio/es-bcn-block-of-discord-en_l.m4a": "1c0d68987bc7a3680c3fb78625ba8c991ed96e3573cf6ada338f7e9ca32d48d1",
+  "audio/es-bcn-block-of-discord-en_m.m4a": "748b953b415a3a4196fc299c91475b7eca164847b5df17d8760dc9b1dcfcbcb1",
+  "audio/es-bcn-block-of-discord-en_s.m4a": "a74e82463a5f0646c35fc8266937962579345ac7c06de529ddc1023a999dafcc",
+  "audio/es-bcn-casa-batllo-en_l.m4a": "8149e8c2578323c3fd6507f44873ac8e1ffd13340ee8ba72740f919dd82a7691",
+  "audio/es-bcn-casa-batllo-en_m.m4a": "c2bcf48527187dd94e31c1ecf7e33b1e0d189d4c82bab9ad9ffd6a8af8b3014c",
+  "audio/es-bcn-casa-batllo-en_s.m4a": "8a5b21b32b208e59e4247a17c3a64b016aefd1ae30d574ece54acc3b8972c792",
+  "audio/es-bcn-casa-mila-en_l.m4a": "d864c14fcc038ec6b6eef1d16dcf47b2cd080f8ec810d24d7f4d22293cddcb08",
+  "audio/es-bcn-casa-mila-en_m.m4a": "212f625eef37c3fc275d0fd0a09cb4dbcbb5925ab96ed7b58fd4e0f1bb5c7ec9",
+  "audio/es-bcn-casa-mila-en_s.m4a": "ea669be554634a4814833fc206b12e0eed426bba47fb2044b49614f48d9c3886",
+  "audio/es-bcn-castell-dels-tres-dragons-en_l.m4a": "74d5507be3397517fdd4db01bdfcdfbc90db2717f0cb53b6ef261010d30d0640",
+  "audio/es-bcn-castell-dels-tres-dragons-en_m.m4a": "afe4f3e206fb2f776f1bf093979ff41d3f3b7ee6948d9cc67ff3630d185d54af",
+  "audio/es-bcn-castell-dels-tres-dragons-en_s.m4a": "0cb8f1cb8143816241b035b1cbd6d838a5d605af69947c73413bfde8e8c3d64b",
+  "audio/es-bcn-columbus-monument-en_l.m4a": "47acebdd24a9248407e077a2e28a4b5ad52477fd845ed8929664b36e07f488a1",
+  "audio/es-bcn-columbus-monument-en_m.m4a": "eacbd74aeeb860206d597ec84308fb533a7dda3b6b9d5a7707b283ed38b3f6f7",
+  "audio/es-bcn-columbus-monument-en_s.m4a": "4973f2f0928938afbc7dfd223f025872c97824ea62bdbc08688081c484c1df07",
+  "audio/es-bcn-correus-en_l.m4a": "712918ff10882746af2e88214b97041a2ec216102014960ac62ac5d7fc476508",
+  "audio/es-bcn-correus-en_m.m4a": "49f9b9d7e73676b451a1ca172e4afee0f8c6c3419f2444472842a9cad459434f",
+  "audio/es-bcn-correus-en_s.m4a": "91804cb9d3104aae24d3c38948b007db6930573c715a121182a7f67cf3913c07",
+  "audio/es-bcn-drassanes-en_l.m4a": "eb4c2c201c42da81b9a5816a8385c015a2e2136976dc962c1867bbdf270abe7f",
+  "audio/es-bcn-drassanes-en_m.m4a": "e324d2c736d2556c063a1a3891d1d334a3467b77be0af70a74ec7eb1e9c10a3f",
+  "audio/es-bcn-drassanes-en_s.m4a": "d79d2675db1658a4a91706c2abfbfbd7c5f82597ca1a04a2d41b72c99dbc25f1",
+  "audio/es-bcn-el-born-en_l.m4a": "b93d57aeb2ab77670384566e51a6ce9bd3d0fecdacc7958013a8e1f58418436e",
+  "audio/es-bcn-el-born-en_m.m4a": "db26e9b5e581e544c3248c16383beccb5f5e8f62d4558ea752ccd80ade6c39e0",
+  "audio/es-bcn-el-born-en_s.m4a": "a51e656e1c7b211c04a5cef990d7b4beeb7db4eb0244056bdcad422a1dd98c23",
+  "audio/es-bcn-estacio-de-franca-en_l.m4a": "8a7d8ca52f59627dc4bc967d6704678fc73bbb55d14e05216e4a89a0b3025044",
+  "audio/es-bcn-estacio-de-franca-en_m.m4a": "ce96d75a49ffd89feb440d2fdc7caddd3bcca2226e1a57d2e4c05cc11b49bb2a",
+  "audio/es-bcn-estacio-de-franca-en_s.m4a": "93ad0b52e90ffb2accf649bd234568d9b4f791dd362fd4224cdeacb4cd8ffe8f",
+  "audio/es-bcn-hivernacle-en_l.m4a": "1aeb2b7b7ad13dfddc7349a1c99250a5bbe73cf624dc34e813b84ee633e9e3ba",
+  "audio/es-bcn-hivernacle-en_m.m4a": "a86ff359b09bb6c7908a2443247f02aff1d6c4da675c3a6c0d363b2a08f2d922",
+  "audio/es-bcn-hivernacle-en_s.m4a": "2483b7e9a77899e589152f241bfaad036250e9376967766ba8dd7a508895d34a",
+  "audio/es-bcn-llotja-de-mar-en_l.m4a": "9ebf7a7c88b22863bfafed882c9d2b4d2ec04bbd688be478c340e0edcd0faf83",
+  "audio/es-bcn-llotja-de-mar-en_m.m4a": "a475e87238de006a6b1693e9b1cf9a10ccae2d7cf10254315c5e27a5d064c307",
+  "audio/es-bcn-llotja-de-mar-en_s.m4a": "6d34e668d705e6fa546786268c07ff6de8c3637c08042564da06f17cb4ac1bdd",
+  "audio/es-bcn-museu-martorell-en_l.m4a": "6d3193f05236e3fd354f48bee5efe740f9f2b6dc1dcb8f7aca62003bb8d6672c",
+  "audio/es-bcn-museu-martorell-en_m.m4a": "b162e52fe2a1b99e4e515555c06409ecc781d96650177cedb11cee84bfbc9b81",
+  "audio/es-bcn-museu-martorell-en_s.m4a": "6239de5959f3ed90d0dab5ae066049a61d2dd929127b737f50adcdd55f70a8b5",
+  "audio/es-bcn-palau-de-justicia-en_l.m4a": "fa96559474969a98cc371619190e648ab36236462463dcda15011b7e6409f6f4",
+  "audio/es-bcn-palau-de-justicia-en_m.m4a": "4ad2b5208d246db831d16955a1f0595125c5af0cd6a68ddbee46354b78f9e78b",
+  "audio/es-bcn-palau-de-justicia-en_s.m4a": "294dd2e7f6b9b84445a9a969113dd40e85736b18c43e08657b4b4e5233986736",
+  "audio/es-bcn-palau-robert-en_l.m4a": "515ecb5f323c3f6f65b104ac3a940e506d37136e28dad4b1f3e6fd3984520534",
+  "audio/es-bcn-palau-robert-en_m.m4a": "8af8671d3c8f7a5d044c872b89d40f1f7adef13c15c85cf7a4174f47c16183cf",
+  "audio/es-bcn-palau-robert-en_s.m4a": "507d5ad1ff9ef1e9be4e67a89cddeffc2c486084974b68d271048e12d88d4cbf",
+  "audio/es-bcn-parc-de-la-ciutadella-en_l.m4a": "c2f983195b955dee2b9e47e0556fa8e884a9605f1110418b72b5401c4004ca60",
+  "audio/es-bcn-parc-de-la-ciutadella-en_m.m4a": "a7a7f435909ee2ad1cbfed6dc8c7dd84a41184932edcda7b35ba5b08e51c8a03",
+  "audio/es-bcn-parc-de-la-ciutadella-en_s.m4a": "7b06616abc2ac955a7b2c6b483b67037c3b01fb500a36d2e4129ae964cf3ab4b",
+  "audio/es-bcn-passeig-de-gracia-en_l.m4a": "051b0e99fcdf01722694969357564b42dc21634c9407ff5b25560a7444ffdf6a",
+  "audio/es-bcn-passeig-de-gracia-en_m.m4a": "944aaf50a9ee1bb9c897ce3150547d2f6d58d25f0ffa839b3501c5aa112e6cf5",
+  "audio/es-bcn-passeig-de-gracia-en_s.m4a": "c320631696650afbd40deeaccdf146284b9bf58bd37bbbf7b6363468fc899757",
+  "audio/es-bcn-placa-de-catalunya-en_l.m4a": "3ce58854ebc1fae1505f27e84345b86ffdb874162709b9f5a904b4586b017f24",
+  "audio/es-bcn-placa-de-catalunya-en_m.m4a": "40511312424804000fb484457f1dfe64365f7385c2ef3f50ef1324788c4d8a44",
+  "audio/es-bcn-placa-de-catalunya-en_s.m4a": "797a37ee64be463ed352232a7fcbf95f446baa975090c55057ebc75b1a17026c",
+  "audio/es-bcn-port-vell-en_l.m4a": "a2f405ada3a7d01969fd3161c7e67c297bd064d7d9559cbb9eee60548464eb7a",
+  "audio/es-bcn-port-vell-en_m.m4a": "57159dda3c8258d5a8065c9b5744cdc4fa20a0f4c85e90151aaf634cad49339a",
+  "audio/es-bcn-port-vell-en_s.m4a": "ee46f9c78e8b6fb90b3786ab2159aed020df5d8bfea0dc6b8f5270a86666ea26",
+  "audio/es-bcn-porxos-den-xifre-en_l.m4a": "87bcdfdfdfa676e003106b95f8c7fa2a26740e580c4a50c21847f6270888d8d3",
+  "audio/es-bcn-porxos-den-xifre-en_m.m4a": "96010c89bff13d3c4e9a44236eac621f1a41ef58a3ff68125bf2754582e33c1c",
+  "audio/es-bcn-porxos-den-xifre-en_s.m4a": "0b21560fa07903df571ee1775eed0c391134ecb50436ef879defbcef534d91a9",
+  "cues.json": "9fbe44d64db71d2bdc4d262801d31adc7217f3fa539f6c8b146eef0131de6a20",
+  "photos/es-bcn-arc-de-triomf-now.jpg": "8d90abf240d527fca09a0938a655258d7c75cc0fd7fa071fc9027ff5b07d0b60",
+  "photos/es-bcn-arc-de-triomf-then.jpg": "ba4bca77de6cf8289ca1abd4fb072383f57d92fb04628065e4cbca7cbe91ffa8",
+  "photos/es-bcn-barcelona-head-now.jpg": "e54d3f549bf29fe3650b1637aedcaf49a4618b72908f3c493ed63cd1accc49eb",
+  "photos/es-bcn-basilica-de-la-merce-now.jpg": "f61c2ba50b066b549b196276d904921a19c13b76d917279e1d60fdf4d9ec7b6f",
+  "photos/es-bcn-basilica-de-la-merce-then.jpg": "d8adadc23edaf93e8c1d3e9581e2750bd13b8507ef0a9394c83e61bd310ebd5a",
+  "photos/es-bcn-block-of-discord-now.jpg": "79e1c2f2d5e7c4298c50acbecbb10d85910aeaa3e30e9fc930fdf5a6e921d489",
+  "photos/es-bcn-block-of-discord-then.jpg": "11a89b7706715561393b5f34789e5073fa8b9cdac5c5c7244d3b73e30dd65118",
+  "photos/es-bcn-casa-batllo-now.jpg": "d2f145f06ef02d69075fba2432e7ffd6e1851b8e44e651f4a4c04fdda97d6890",
+  "photos/es-bcn-casa-batllo-then.jpg": "2f77ffe1b2194fc528c7872dc160ccdafd83c9834abba78758fdc744b5f71dc9",
+  "photos/es-bcn-casa-mila-now.jpg": "9fec6a99ec4278ac17dec304b9b4fe262f298bb9806d011f6ba0b12dae8a67cb",
+  "photos/es-bcn-casa-mila-then.jpg": "0ae2f38f6ccc1dd8df771bc3609b17d41d0b762849702045c96a2fe3851f6ed6",
+  "photos/es-bcn-castell-dels-tres-dragons-now.jpg": "3f2bba4ed8e27016caab08ec5b6b89445c5adbfdfe67a35fcd8a4eb8a7bbc554",
+  "photos/es-bcn-castell-dels-tres-dragons-then.jpg": "3de2ac5d355d84b289f4fe64c0e00aa038674a50e24ce18f0a3c10c19600741c",
+  "photos/es-bcn-columbus-monument-now.jpg": "b5d3a8e1e9a22d46606898c96363eb6cc41cff73e05f8a0b4512623996f3bb13",
+  "photos/es-bcn-columbus-monument-then.jpg": "2bc40951d3ec35402ac92da52d26048a95e60154f4ea8cfe2ce000cdd9f60499",
+  "photos/es-bcn-correus-now.jpg": "22dc46e66d0d2a9bbfc21d9fa12540f948e889175f0ac4f052408690e6655742",
+  "photos/es-bcn-correus-then.jpg": "6b83b72b4304495aca05d570c3f75bed2fe3d103eb2ee4a64781d126281408ba",
+  "photos/es-bcn-drassanes-now.jpg": "921b1a5f06d76be043fbed1e5c555602dbe3ae6d2a766b493b170e1e9b89347b",
+  "photos/es-bcn-drassanes-then.jpg": "056be934f29b50934b36e65ea3f01f4adf62c74249eb319071b4bf8dea3839e1",
+  "photos/es-bcn-el-born-now.jpg": "e681fb45b24fd92049af5fee5a508ecc6e338d5a19ed65cea4e51844c311e7eb",
+  "photos/es-bcn-el-born-then.jpg": "29f5389fceda470cc37a373bc97bf62687a0edb1b5fb2ce017a5917a95be2585",
+  "photos/es-bcn-estacio-de-franca-now.jpg": "96a7f61f3340cb594f9d53be5f7a29485628562a8f61d19374b80250d65a111d",
+  "photos/es-bcn-estacio-de-franca-then.jpg": "331f0568b7f5792d511dac0d983a1d655cd2d327090b5ab1f850176ca7424542",
+  "photos/es-bcn-hivernacle-now.jpg": "358ac843d30c59e5fdc77d56efb210326715148571b8631da28e0a934a9652a0",
+  "photos/es-bcn-llotja-de-mar-now.jpg": "342bdce360d3a29fba9b2d4a990887b68af997e282a384d9a8a283014629ed67",
+  "photos/es-bcn-llotja-de-mar-then.jpg": "dfbe44882ea5fc04a3005e6eaae3134adca5b56f58edcd9dc0a7b2ce99e1ca8d",
+  "photos/es-bcn-museu-martorell-now.jpg": "9d97b7df1a1a888801edc7f8e481d3a6c9990444181a4b109cdb2e81ab91aa84",
+  "photos/es-bcn-museu-martorell-then.jpg": "2954b79a163d3ff4e2393cb50f925ac84387cd90c61e506f945fd95c5ea11945",
+  "photos/es-bcn-palau-de-justicia-now.jpg": "21f8bc1e53f4594f6b5965575a9cb4a7483cabeea009341f544507fdf4f4a5e9",
+  "photos/es-bcn-palau-de-justicia-then.jpg": "8b2ce609132c6105b4935a78a9c4216edd9cf275a9731042e0b0c7e52e3e771a",
+  "photos/es-bcn-palau-robert-now.jpg": "ddb19e88c3b724113d094d32287a0e715ab27f8a41a316d19fd8fe98769dacef",
+  "photos/es-bcn-parc-de-la-ciutadella-now.jpg": "d0e25efa97594564a6f2b4743a70203023f090de05197ef8cf8d8203cb32800a",
+  "photos/es-bcn-parc-de-la-ciutadella-then.jpg": "9f9330595fd3eafff65442b435eb07fc6c1b0bbc48eece5a646560231e40523c",
+  "photos/es-bcn-passeig-de-gracia-now.jpg": "f3e65e986465d4358dd832c4608bf4739f0f0a658b1910b53d2bd7fbb87deee6",
+  "photos/es-bcn-passeig-de-gracia-then.jpg": "33313500c61e8527eca650cadab76ba44630e7a8266cefef028d49da5b7b78d6",
+  "photos/es-bcn-placa-de-catalunya-now.jpg": "46b798ecd4d6797c076c837b3af9f5a7f2e515c5fddf3f5a9b4471c4396d5cae",
+  "photos/es-bcn-placa-de-catalunya-then.jpg": "f13cbaa7fb5e93d1ab73ef3c7ebe8462f0e6dad25c741086d0c05810552b1149",
+  "photos/es-bcn-port-vell-now.jpg": "2319f0f858b7a186056b51915d12f2cda49de487b7ccc619857a2dfaf832ffd6",
+  "photos/es-bcn-port-vell-then.jpg": "b79eadc4c8a2fd3b2d81b079c31befb5b21d8729cb6667fb10343b75ec0609c4",
+  "photos/es-bcn-porxos-den-xifre-now.jpg": "ce46b03ced0452d2f115ac4764411e1910c0258a9a5462e3747cd14938be228c",
+  "photos/es-bcn-porxos-den-xifre-then.jpg": "b74cf6744c133152341737e6269c713f8401ece750afa7c7209c4ba3ec425eda",
+  "places.json": "732fb5b0b71e05315d3f3ff090b2793462bec645943237c1b528788427d54436",
+  "sources.json": "d64eb0acb163840e70954ca94b1d16b6cb452c1c8ac973a0fda8b155d2701537",
+  "stories.json": "29a0220cd17699e3ad15f44f2a66f7bb0a9fb7c2e113de746a5cd853cc7a40bc"
+ }
+}
