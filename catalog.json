@@ -52,6 +52,19 @@
       "zipURL": "packs/rome-demo.zip",
       "baseURL": "packs/rome-demo/",
       "demoWalkURL": "packs/rome-demo.walk.gpx"
+    },
+    {
+      "demoRouteURL": "packs/haifa-demo.route.gpx",
+      "id": "haifa-demo",
+      "title": "Haifa: Downtown to the Carmel",
+      "version": 1,
+      "language": "en",
+      "areaSummary": "The port and German Colony to the Carmel",
+      "downloadBytes": 36256923,
+      "streamBytes": 183541,
+      "zipURL": "packs/haifa-demo.zip",
+      "baseURL": "packs/haifa-demo/",
+      "demoWalkURL": "packs/haifa-demo.walk.gpx"
     }
   ]
 }

@@ -1,0 +1,478 @@
+[
+ {
+  "id": "il-hfa-israel-railway-museum",
+  "name": "Israel Railway Museum",
+  "localizedNames": {
+   "he": "מוזיאון רכבת ישראל",
+   "ar": "متحف قطارات إسرائيل"
+  },
+  "coordinate": {
+   "lat": 32.811172,
+   "lon": 35.006688
+  },
+  "visibility": {
+   "radiusMeters": 130.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-israel-railway-museum-now.jpg",
+    "kind": "now",
+    "credit": "The original uploader was Golf Bravo at Hebrew Wikipedia .",
+    "license": "CC BY 2.5",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Israel_Railway_Museum.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-haifa-east-railway-station",
+  "name": "Haifa East Railway Station",
+  "localizedNames": {
+   "he": "תחנת הרכבת חיפה מזרח",
+   "ar": "محطة قطار حيفا الشرقية"
+  },
+  "coordinate": {
+   "lat": 32.811191,
+   "lon": 35.005383
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.6,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-haifa-east-railway-station-now.jpg",
+    "kind": "now",
+    "credit": "Reinhard Dietrich",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Haifa_Ost_4.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-istiklal-mosque",
+  "name": "Istiklal Mosque",
+  "localizedNames": {
+   "ar": "مسجد الاستقلال",
+   "he": "מסגד אל-אסתקלאל"
+  },
+  "coordinate": {
+   "lat": 32.812526,
+   "lon": 35.003963
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.55,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-istiklal-mosque-now.jpg",
+    "kind": "now",
+    "credit": "DANAMR",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%A2%D7%9C_%D7%92%D7%92%D7%95%D7%AA_%D7%94%D7%A2%D7%99%D7%A8.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-al-zaghir-mosque-haifa",
+  "name": "Al-Zaghir Mosque",
+  "localizedNames": {
+   "he": "מסגד א-זע'יר",
+   "ar": "المسجد الصغير"
+  },
+  "coordinate": {
+   "lat": 32.81494233,
+   "lon": 35.00354648
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.35,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-al-zaghir-mosque-haifa-now.jpg",
+    "kind": "now",
+    "credit": "Hanay",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Al_Zaghir_Mosque_%285%29.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-sail-tower",
+  "name": "Sail Tower",
+  "localizedNames": {
+   "he": "מגדל המפרש",
+   "ar": "برج الشراع"
+  },
+  "coordinate": {
+   "lat": 32.816262,
+   "lon": 35.002776
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.5,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-sail-tower-now.jpg",
+    "kind": "now",
+    "credit": "Zairon",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Haifa_Gro%C3%9Fe_Moschee_%26_Sail_Tower_2.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-haifa-clock-tower",
+  "name": "Haifa Clock Tower",
+  "localizedNames": {
+   "ar": "برج الساعة",
+   "he": "מגדל השעון"
+  },
+  "coordinate": {
+   "lat": 32.8165324,
+   "lon": 35.0023512
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.5,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-haifa-clock-tower-now.jpg",
+    "kind": "now",
+    "credit": "Libi Fishman",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Old_and_new_in_Al_Jarina_mosque.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-al-jarina-mosque",
+  "name": "Al-Jarina Mosque",
+  "localizedNames": {
+   "he": "מסגד אל-ג'רינה",
+   "ar": "مسجد الجرينة"
+  },
+  "coordinate": {
+   "lat": 32.816671,
+   "lon": 35.002273
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.55,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-al-jarina-mosque-now.jpg",
+    "kind": "now",
+    "credit": "Hanay",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Al-Jarina_Mosque%2C_Haifa_%282%29.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-paris-square",
+  "name": "Paris Square",
+  "localizedNames": {
+   "he": "כיכר חמרה",
+   "ar": "ساحة الحناطير"
+  },
+  "coordinate": {
+   "lat": 32.817455,
+   "lon": 34.999773
+  },
+  "visibility": {
+   "radiusMeters": 130.0
+  },
+  "notability": 0.5,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-paris-square-now.jpg",
+    "kind": "now",
+    "credit": "Orrling",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Paris_Square.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-port-of-haifa",
+  "name": "Port of Haifa",
+  "localizedNames": {
+   "he": "נמל חיפה",
+   "ar": "ميناء حيفا"
+  },
+  "coordinate": {
+   "lat": 32.820322,
+   "lon": 34.998578
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.7,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-port-of-haifa-now.jpg",
+    "kind": "now",
+    "credit": "Zvi Roger",
+    "license": "CC BY 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Port_of_Haifa_2752-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-haifa-city-museum",
+  "name": "Haifa City Museum",
+  "localizedNames": {
+   "he": "מוזיאון העיר חיפה",
+   "ar": "متحف مدينة حيفا"
+  },
+  "coordinate": {
+   "lat": 32.82216,
+   "lon": 34.99215
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.35,
+  "tags": []
+ },
+ {
+  "id": "il-hfa-german-colony",
+  "name": "German Colony",
+  "localizedNames": {
+   "he": "המושבה הגרמנית",
+   "ar": "المستعمرة الألمانية"
+  },
+  "coordinate": {
+   "lat": 32.821487,
+   "lon": 34.990632
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.75,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-german-colony-now.jpg",
+    "kind": "now",
+    "credit": "StateofIsrael",
+    "license": "CC BY-SA 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:German_Colony_%288115431902%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-unesco-square",
+  "name": "UNESCO Square",
+  "localizedNames": {
+   "he": "כיכר אונסק\"ו",
+   "ar": "ساحة اليونسكو"
+  },
+  "coordinate": {
+   "lat": 32.81723611,
+   "lon": 34.98875278
+  },
+  "visibility": {
+   "radiusMeters": 60.0
+  },
+  "notability": 0.2,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-unesco-square-now.jpg",
+    "kind": "now",
+    "credit": "David King from Haifa, Israel",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Bahai_Shrine_-_Haifa_%282245815829%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-beit-hagefen-arab-jewish-culture-center",
+  "name": "Beit HaGefen",
+  "localizedNames": {
+   "he": "בית הגפן",
+   "ar": "بيت الكرمة"
+  },
+  "coordinate": {
+   "lat": 32.816111111,
+   "lon": 34.991944444
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-beit-hagefen-arab-jewish-culture-center-now.jpg",
+    "kind": "now",
+    "credit": "Almog",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Bethagefen.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-haifa-museum-of-art",
+  "name": "Haifa Museum of Art",
+  "localizedNames": {
+   "he": "מוזיאון חיפה לאמנות",
+   "ar": "متحف حيفا للفنون"
+  },
+  "coordinate": {
+   "lat": 32.815104,
+   "lon": 34.992697
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.5,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-haifa-museum-of-art-now.jpg",
+    "kind": "now",
+    "credit": "Talmoryair",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Haifa_Museum_of_Art.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-shrine-of-the-bab",
+  "name": "Shrine of the Báb",
+  "localizedNames": {
+   "he": "מקדש הבאב",
+   "ar": "ضريح الباب"
+  },
+  "coordinate": {
+   "lat": 32.814444,
+   "lon": 34.987222
+  },
+  "visibility": {
+   "radiusMeters": 130.0
+  },
+  "notability": 0.9,
+  "tags": []
+ },
+ {
+  "id": "il-hfa-baha-i-terraces",
+  "name": "Bahá'í Terraces",
+  "localizedNames": {
+   "he": "הגנים התלויים בחיפה",
+   "ar": "الحدائق البهائية في حيفا"
+  },
+  "coordinate": {
+   "lat": 32.8144,
+   "lon": 34.9869
+  },
+  "visibility": {
+   "radiusMeters": 130.0
+  },
+  "notability": 0.8,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-baha-i-terraces-now.jpg",
+    "kind": "now",
+    "credit": "Юкатан",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Bahai_Terraces.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-sculpture-garden",
+  "name": "Sculpture Garden",
+  "localizedNames": {
+   "he": "גן הפסלים (חיפה)",
+   "ar": "حديقة التماثيل"
+  },
+  "coordinate": {
+   "lat": 32.816091,
+   "lon": 34.981701
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.3,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-sculpture-garden-now.jpg",
+    "kind": "now",
+    "credit": "Hanay",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Ursula_Malbin_Sculpture.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-yefe-nof-street",
+  "name": "Yefe Nof Street",
+  "localizedNames": {
+   "he": "רחוב יפה נוף",
+   "ar": "شارع يفي نوف"
+  },
+  "coordinate": {
+   "lat": 32.813273,
+   "lon": 34.98336
+  },
+  "visibility": {
+   "radiusMeters": 70.0
+  },
+  "notability": 0.5,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-yefe-nof-street-now.jpg",
+    "kind": "now",
+    "credit": "FLLL",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Yefe_Nof_street_on_the_right_and_Ha%27Nassi_av_on_the_left.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-hfa-wilhelm-ii-of-germany-obelisk-in-haifa",
+  "name": "Kaiser Wilhelm Obelisk",
+  "localizedNames": {
+   "he": "אובליסק הקיסר בחיפה",
+   "ar": "مسلة القيصر"
+  },
+  "coordinate": {
+   "lat": 32.81151138,
+   "lon": 34.98458862
+  },
+  "visibility": {
+   "radiusMeters": 60.0
+  },
+  "notability": 0.35,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-hfa-wilhelm-ii-of-germany-obelisk-in-haifa-now.jpg",
+    "kind": "now",
+    "credit": "dr. avishai teicher User:Avi1111",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_the_Second_Obelisk_in_Haifa.jpg"
+   }
+  ]
+ }
+]
