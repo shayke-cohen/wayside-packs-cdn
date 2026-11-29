@@ -1,219 +1,207 @@
 {
  "es-bcn-palau-robert-en": [
   {
-   "title": "Palau Robert – Catalan Wikipedia",
+   "title": "Palau Robert",
    "url": "https://ca.wikipedia.org/wiki/Palau_Robert"
   },
   {
-   "title": "Palau Robert – Wikipedia",
+   "title": "Palau Robert",
    "url": "https://en.wikipedia.org/wiki/Palau_Robert"
   }
  ],
  "es-bcn-casa-mila-en": [
   {
-   "title": "La Pedrera, Barcelona – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Casa_Mil%C3%A0"
+   "title": "Casa Milà",
+   "url": "https://ca.wikipedia.org/wiki/Casa_Milà"
   },
   {
-   "title": "Casa Milà – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Casa_Mil%C3%A0"
+   "title": "La Pedrera, Barcelona",
+   "url": "https://en.wikipedia.org/wiki/La_Pedrera,_Barcelona"
   }
  ],
  "es-bcn-passeig-de-gracia-en": [
   {
-   "title": "Passeig de Gràcia – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Passeig_de_Gr%C3%A0cia"
+   "title": "Passeig de Gràcia",
+   "url": "https://en.wikipedia.org/wiki/Passeig_de_Gràcia"
   },
   {
-   "title": "Passeig de Gràcia – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Passeig_de_Gr%C3%A0cia"
+   "title": "Passeig de Gràcia",
+   "url": "https://ca.wikipedia.org/wiki/Passeig_de_Gràcia"
   },
   {
-   "title": "Panot (paving tile) – Catalan Wikipedia",
+   "title": "Panot",
    "url": "https://ca.wikipedia.org/wiki/Panot"
   }
  ],
  "es-bcn-casa-batllo-en": [
   {
-   "title": "Casa Batlló – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Casa_Batll%C3%B3"
+   "title": "Casa Batlló",
+   "url": "https://en.wikipedia.org/wiki/Casa_Batlló"
   },
   {
-   "title": "Casa Batlló – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Casa_Batll%C3%B3"
+   "title": "Casa Batlló",
+   "url": "https://ca.wikipedia.org/wiki/Casa_Batlló"
   }
  ],
  "es-bcn-block-of-discord-en": [
   {
-   "title": "Illa de la Discòrdia – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Illa_de_la_Disc%C3%B2rdia"
+   "title": "Illa de la Discòrdia (Barcelona)",
+   "url": "https://ca.wikipedia.org/wiki/Illa_de_la_Discòrdia_(Barcelona)"
   },
   {
-   "title": "Illa de la Discòrdia (Block of Discord) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Illa_de_la_Disc%C3%B2rdia_(Barcelona)"
+   "title": "Illa de la Discòrdia",
+   "url": "https://en.wikipedia.org/wiki/Illa_de_la_Discòrdia"
   },
   {
-   "title": "Casa Lleó i Morera – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Casa_Lle%C3%B3_i_Morera"
+   "title": "Casa Lleó Morera",
+   "url": "https://en.wikipedia.org/wiki/Casa_Lleó_Morera"
   },
   {
-   "title": "Casa Lleó Morera – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Casa_Lle%C3%B3_Morera"
+   "title": "Casa Amatller",
+   "url": "https://en.wikipedia.org/wiki/Casa_Amatller"
   },
   {
-   "title": "Casa Amatller – Catalan Wikipedia",
+   "title": "Casa Amatller",
    "url": "https://ca.wikipedia.org/wiki/Casa_Amatller"
   },
   {
-   "title": "Casa Amatller – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Casa_Amatller"
+   "title": "Casa Lleó i Morera",
+   "url": "https://ca.wikipedia.org/wiki/Casa_Lleó_i_Morera"
   }
  ],
  "es-bcn-placa-de-catalunya-en": [
   {
-   "title": "Plaça de Catalunya – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Pla%C3%A7a_de_Catalunya"
+   "title": "Plaça de Catalunya (Barcelona)",
+   "url": "https://ca.wikipedia.org/wiki/Plaça_de_Catalunya_(Barcelona)"
   },
   {
-   "title": "Plaça de Catalunya (Barcelona) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Pla%C3%A7a_de_Catalunya_(Barcelona)"
+   "title": "Plaça de Catalunya",
+   "url": "https://en.wikipedia.org/wiki/Plaça_de_Catalunya"
   }
  ],
  "es-bcn-arc-de-triomf-en": [
   {
-   "title": "Arc de Triomf – Wikipedia",
+   "title": "Arc de Triomf",
    "url": "https://en.wikipedia.org/wiki/Arc_de_Triomf"
   },
   {
-   "title": "Arc de Triomf de Barcelona – Catalan Wikipedia",
+   "title": "Arc de Triomf de Barcelona",
    "url": "https://ca.wikipedia.org/wiki/Arc_de_Triomf_de_Barcelona"
   }
  ],
  "es-bcn-palau-de-justicia-en": [
   {
-   "title": "Palau de Justícia de Barcelona (Palace of Justice of Barcelona) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Palau_de_Just%C3%ADcia_de_Barcelona"
+   "title": "Palau de Justícia de Barcelona",
+   "url": "https://ca.wikipedia.org/wiki/Palau_de_Justícia_de_Barcelona"
   },
   {
-   "title": "Palacio de Justicia de Barcelona (Palace of Justice of Barcelona) – Spanish Wikipedia",
+   "title": "Palacio de Justicia de Barcelona",
    "url": "https://es.wikipedia.org/wiki/Palacio_de_Justicia_de_Barcelona"
   }
  ],
  "es-bcn-parc-de-la-ciutadella-en": [
   {
-   "title": "Parc de la Ciutadella – Wikipedia",
+   "title": "Parc de la Ciutadella",
    "url": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella"
   },
   {
-   "title": "Parc de la Ciutadella – Catalan Wikipedia",
+   "title": "Parc de la Ciutadella",
    "url": "https://ca.wikipedia.org/wiki/Parc_de_la_Ciutadella"
   },
   {
-   "title": "Citadel of Barcelona – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Citadel_of_Barcelona"
-  },
-  {
-   "title": "Fortalesa de la Ciutadella (Citadel of Barcelona) – Catalan Wikipedia",
+   "title": "Fortalesa de la Ciutadella",
    "url": "https://ca.wikipedia.org/wiki/Fortalesa_de_la_Ciutadella"
   }
  ],
  "es-bcn-castell-dels-tres-dragons-en": [
   {
-   "title": "Castle of the Three Dragons – Wikipedia",
+   "title": "Castle of the Three Dragons",
    "url": "https://en.wikipedia.org/wiki/Castle_of_the_Three_Dragons"
   },
   {
-   "title": "Castell dels Tres Dragons – Catalan Wikipedia",
+   "title": "Castell dels Tres Dragons",
    "url": "https://ca.wikipedia.org/wiki/Castell_dels_Tres_Dragons"
   },
   {
-   "title": "Parc de la Ciutadella – Wikipedia",
+   "title": "Parc de la Ciutadella",
    "url": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella"
   }
  ],
  "es-bcn-hivernacle-en": [
   {
-   "title": "Hivernacle (Barcelona) – Catalan Wikipedia",
+   "title": "Hivernacle (Barcelona)",
    "url": "https://ca.wikipedia.org/wiki/Hivernacle_(Barcelona)"
   },
   {
-   "title": "Umbracle (Barcelona) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Umbracle_(Barcelona)"
-  },
-  {
-   "title": "1888 Barcelona Universal Exposition – Wikipedia",
+   "title": "1888 Barcelona Universal Exposition",
    "url": "https://en.wikipedia.org/wiki/1888_Barcelona_Universal_Exposition"
   },
   {
-   "title": "Parc de la Ciutadella – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Parc_de_la_Ciutadella"
+   "title": "Umbracle (Barcelona)",
+   "url": "https://ca.wikipedia.org/wiki/Umbracle_(Barcelona)"
   }
  ],
  "es-bcn-museu-martorell-en": [
   {
-   "title": "Centre Martorell d'Exposicions (Martorell Exhibition Centre) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Centre_Martorell_d%27Exposicions"
+   "title": "Centre Martorell d'Exposicions",
+   "url": "https://ca.wikipedia.org/wiki/Centre_Martorell_d'Exposicions"
   },
   {
-   "title": "Parc de la Ciutadella – Catalan Wikipedia",
+   "title": "Parc de la Ciutadella",
    "url": "https://ca.wikipedia.org/wiki/Parc_de_la_Ciutadella"
-  },
-  {
-   "title": "Parc de la Ciutadella – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Parc_de_la_Ciutadella"
   }
  ],
  "es-bcn-el-born-en": [
   {
-   "title": "Mercat del Born – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Mercat_del_Born"
-  },
-  {
-   "title": "Mercat del Born – Catalan Wikipedia",
+   "title": "Mercat del Born",
    "url": "https://ca.wikipedia.org/wiki/Mercat_del_Born"
   },
   {
-   "title": "El Born. Museu d'Història de Barcelona (El Born, Barcelona History Museum) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/El_Born._Museu_d%27Hist%C3%B2ria_de_Barcelona"
+   "title": "Mercat del Born",
+   "url": "https://en.wikipedia.org/wiki/Mercat_del_Born"
+  },
+  {
+   "title": "El Born. Museu d'Història de Barcelona",
+   "url": "https://ca.wikipedia.org/wiki/El_Born._Museu_d'Història_de_Barcelona"
   }
  ],
  "es-bcn-estacio-de-franca-en": [
   {
-   "title": "Estació de França (France Station) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Estaci%C3%B3_de_Fran%C3%A7a"
+   "title": "Estació de França",
+   "url": "https://ca.wikipedia.org/wiki/Estació_de_França"
   },
   {
-   "title": "Barcelona França railway station – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Barcelona_Fran%C3%A7a_railway_station"
+   "title": "Barcelona França railway station",
+   "url": "https://en.wikipedia.org/wiki/Barcelona_França_railway_station"
   }
  ],
  "es-bcn-llotja-de-mar-en": [
   {
-   "title": "Llotja de Barcelona – Wikipedia",
+   "title": "Llotja de Barcelona",
    "url": "https://en.wikipedia.org/wiki/Llotja_de_Barcelona"
   },
   {
-   "title": "Llotja de Mar – Catalan Wikipedia",
+   "title": "Llotja de Mar",
    "url": "https://ca.wikipedia.org/wiki/Llotja_de_Mar"
   }
  ],
  "es-bcn-porxos-den-xifre-en": [
   {
-   "title": "Porxos d'en Xifré (Xifré's Arcades) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Porxos_d%27en_Xifr%C3%A9"
+   "title": "Porxos d'en Xifré – Wikipedia",
+   "url": "https://ca.wikipedia.org/wiki/Porxos_d'en_Xifré"
   },
   {
-   "title": "Josep Xifré i Casas – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Josep_Xifr%C3%A9_i_Casas"
+   "title": "Josep Xifré i Casas – Wikipedia",
+   "url": "https://ca.wikipedia.org/wiki/Josep_Xifré_i_Casas"
   }
  ],
  "es-bcn-correus-en": [
   {
-   "title": "Casa de Correus i Telègrafs (Post and Telegraph Building) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Casa_de_Correus_i_Tel%C3%A8grafs_(Barcelona)"
+   "title": "Casa de Correus i Telègrafs (Barcelona) – Wikipedia",
+   "url": "https://ca.wikipedia.org/wiki/Casa_de_Correus_i_Telègrafs_(Barcelona)"
   },
   {
-   "title": "Via Laietana – Catalan Wikipedia",
+   "title": "Via Laietana – Wikipedia",
    "url": "https://ca.wikipedia.org/wiki/Via_Laietana"
   }
  ],
@@ -223,12 +211,12 @@
    "url": "https://en.wikipedia.org/wiki/El_Cap_de_Barcelona"
   },
   {
-   "title": "La cara de Barcelona (Barcelona Head) – Catalan Wikipedia",
+   "title": "La cara de Barcelona – Wikipedia",
    "url": "https://ca.wikipedia.org/wiki/La_cara_de_Barcelona"
   },
   {
-   "title": "Barcelona's Head – Spanish Wikipedia",
-   "url": "https://es.wikipedia.org/wiki/Barcelona%27s_Head"
+   "title": "Barcelona's Head – Wikipedia",
+   "url": "https://es.wikipedia.org/wiki/Barcelona's_Head"
   }
  ],
  "es-bcn-port-vell-en": [
@@ -237,153 +225,173 @@
    "url": "https://en.wikipedia.org/wiki/Port_Vell"
   },
   {
-   "title": "Port Vell de Barcelona – Catalan Wikipedia",
+   "title": "Port Vell de Barcelona – Wikipedia",
    "url": "https://ca.wikipedia.org/wiki/Port_Vell_de_Barcelona"
   },
   {
-   "title": "Rambla de Mar – Catalan Wikipedia",
+   "title": "Rambla de Mar – Wikipedia",
    "url": "https://ca.wikipedia.org/wiki/Rambla_de_Mar"
   },
   {
-   "title": "Museu Marítim de Barcelona (Maritime Museum of Barcelona) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Museu_Mar%C3%ADtim_de_Barcelona"
+   "title": "Museu Marítim de Barcelona – Wikipedia",
+   "url": "https://ca.wikipedia.org/wiki/Museu_Marítim_de_Barcelona"
   }
  ],
  "es-bcn-basilica-de-la-merce-en": [
   {
-   "title": "Basilica of Our Lady of Mercy – Wikipedia",
+   "title": "Basilica of Our Lady of Mercy",
    "url": "https://en.wikipedia.org/wiki/Basilica_of_Our_Lady_of_Mercy"
   },
   {
-   "title": "Basílica de la Mercè – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Bas%C3%ADlica_de_la_Merc%C3%A8"
+   "title": "Basílica de la Mercè",
+   "url": "https://ca.wikipedia.org/wiki/Basílica_de_la_Mercè"
   },
   {
-   "title": "Convent de la Mercè (Mercè Convent) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Convent_de_la_Merc%C3%A8_(Barcelona)"
+   "title": "La Mercè",
+   "url": "https://en.wikipedia.org/wiki/La_Mercè"
   },
   {
-   "title": "La Mercè – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/La_Merc%C3%A8"
+   "title": "Convent de la Mercè (Barcelona)",
+   "url": "https://ca.wikipedia.org/wiki/Convent_de_la_Mercè_(Barcelona)"
   },
   {
-   "title": "La Mercè – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/La_Merc%C3%A8"
+   "title": "La Mercè",
+   "url": "https://ca.wikipedia.org/wiki/La_Mercè"
   }
  ],
  "es-bcn-columbus-monument-en": [
   {
-   "title": "Columbus Monument, Barcelona – Wikipedia",
+   "title": "Columbus Monument, Barcelona",
    "url": "https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona"
   },
   {
-   "title": "Monument a Colom (Columbus Monument) – Catalan Wikipedia",
+   "title": "Monument a Colom",
    "url": "https://ca.wikipedia.org/wiki/Monument_a_Colom"
   }
  ],
  "es-bcn-drassanes-en": [
   {
-   "title": "Barcelona Royal Shipyard – Wikipedia",
+   "title": "Barcelona Royal Shipyard",
    "url": "https://en.wikipedia.org/wiki/Barcelona_Royal_Shipyard"
   },
   {
-   "title": "Drassanes Reials de Barcelona (Barcelona Royal Shipyard) – Catalan Wikipedia",
+   "title": "Drassanes Reials de Barcelona",
    "url": "https://ca.wikipedia.org/wiki/Drassanes_Reials_de_Barcelona"
   },
   {
-   "title": "Maritime Museum of Barcelona – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Maritime_Museum_of_Barcelona"
+   "title": "Museu Marítim de Barcelona",
+   "url": "https://ca.wikipedia.org/wiki/Museu_Marítim_de_Barcelona"
   },
   {
-   "title": "Museu Marítim de Barcelona (Maritime Museum of Barcelona) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Museu_Mar%C3%ADtim_de_Barcelona"
+   "title": "Maritime Museum of Barcelona",
+   "url": "https://en.wikipedia.org/wiki/Maritime_Museum_of_Barcelona"
   }
  ],
  "es-bcn-ambient-ten-minutes-en": [
   {
-   "title": "Barcelona – Wikipedia",
+   "title": "Barcelona",
    "url": "https://en.wikipedia.org/wiki/Barcelona"
   },
   {
-   "title": "History of Barcelona – Wikipedia",
+   "title": "History of Barcelona",
    "url": "https://en.wikipedia.org/wiki/History_of_Barcelona"
   },
   {
-   "title": "Història de Barcelona (History of Barcelona) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Hist%C3%B2ria_de_Barcelona"
+   "title": "Història de Barcelona",
+   "url": "https://ca.wikipedia.org/wiki/Història_de_Barcelona"
   },
   {
-   "title": "County of Barcelona – Wikipedia",
+   "title": "County of Barcelona",
    "url": "https://en.wikipedia.org/wiki/County_of_Barcelona"
   },
   {
-   "title": "Siege of Barcelona (1713–1714) – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Siege_of_Barcelona_(1713%E2%80%931714)"
+   "title": "Siege of Barcelona (1713–1714)",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Barcelona_(1713–1714)"
   },
   {
-   "title": "Setge de Barcelona (1713-1714) (Siege of Barcelona) – Catalan Wikipedia",
+   "title": "Setge de Barcelona (1713-1714)",
    "url": "https://ca.wikipedia.org/wiki/Setge_de_Barcelona_(1713-1714)"
   },
   {
-   "title": "Muralles de Barcelona (Walls of Barcelona) – Catalan Wikipedia",
+   "title": "Fortalesa de la Ciutadella",
+   "url": "https://ca.wikipedia.org/wiki/Fortalesa_de_la_Ciutadella"
+  },
+  {
+   "title": "Muralles de Barcelona",
    "url": "https://ca.wikipedia.org/wiki/Muralles_de_Barcelona"
   },
   {
-   "title": "Pla Cerdà (Cerdà Plan) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Pla_Cerd%C3%A0"
-  },
-  {
-   "title": "1888 Barcelona Universal Exposition – Wikipedia",
+   "title": "1888 Barcelona Universal Exposition",
    "url": "https://en.wikipedia.org/wiki/1888_Barcelona_Universal_Exposition"
   },
   {
-   "title": "1929 Barcelona International Exposition – Wikipedia",
+   "title": "Pla Cerdà",
+   "url": "https://ca.wikipedia.org/wiki/Pla_Cerdà"
+  },
+  {
+   "title": "1929 Barcelona International Exposition",
    "url": "https://en.wikipedia.org/wiki/1929_Barcelona_International_Exposition"
   },
   {
-   "title": "1992 Summer Olympics – Wikipedia",
+   "title": "Columbus Monument, Barcelona",
+   "url": "https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona"
+  },
+  {
+   "title": "Modernisme",
+   "url": "https://en.wikipedia.org/wiki/Modernisme"
+  },
+  {
+   "title": "1992 Summer Olympics",
    "url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics"
   }
  ],
  "es-bcn-ambient-eixample-en": [
   {
-   "title": "Eixample – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Eixample"
+   "title": "Pla Cerdà",
+   "url": "https://ca.wikipedia.org/wiki/Pla_Cerdà"
   },
   {
-   "title": "Eixample de Barcelona – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Eixample_de_Barcelona"
+   "title": "Muralles de Barcelona",
+   "url": "https://ca.wikipedia.org/wiki/Muralles_de_Barcelona"
   },
   {
-   "title": "Ildefons Cerdà – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Ildefons_Cerd%C3%A0"
-  },
-  {
-   "title": "Pla Cerdà (Cerdà Plan) – Catalan Wikipedia",
-   "url": "https://ca.wikipedia.org/wiki/Pla_Cerd%C3%A0"
-  },
-  {
-   "title": "Barcelona – Wikipedia",
+   "title": "Barcelona",
    "url": "https://en.wikipedia.org/wiki/Barcelona"
   },
   {
-   "title": "Renaixença – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Renaixen%C3%A7a"
+   "title": "Història de Barcelona",
+   "url": "https://ca.wikipedia.org/wiki/Història_de_Barcelona"
   },
   {
-   "title": "Modernisme – Wikipedia",
+   "title": "Eixample de Barcelona",
+   "url": "https://ca.wikipedia.org/wiki/Eixample_de_Barcelona"
+  },
+  {
+   "title": "Ildefons Cerdà",
+   "url": "https://en.wikipedia.org/wiki/Ildefons_Cerdà"
+  },
+  {
+   "title": "Eixample",
+   "url": "https://en.wikipedia.org/wiki/Eixample"
+  },
+  {
+   "title": "Lluís Domènech i Montaner",
+   "url": "https://en.wikipedia.org/wiki/Lluís_Domènech_i_Montaner"
+  },
+  {
+   "title": "Modernisme",
    "url": "https://en.wikipedia.org/wiki/Modernisme"
   },
   {
-   "title": "Antoni Gaudí – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Antoni_Gaud%C3%AD"
+   "title": "Renaixença",
+   "url": "https://en.wikipedia.org/wiki/Renaixença"
   },
   {
-   "title": "Lluís Domènech i Montaner – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Llu%C3%ADs_Dom%C3%A8nech_i_Montaner"
+   "title": "Antoni Gaudí",
+   "url": "https://en.wikipedia.org/wiki/Antoni_Gaudí"
   },
   {
-   "title": "Josep Puig i Cadafalch – Wikipedia",
+   "title": "Josep Puig i Cadafalch",
    "url": "https://en.wikipedia.org/wiki/Josep_Puig_i_Cadafalch"
   }
  ]

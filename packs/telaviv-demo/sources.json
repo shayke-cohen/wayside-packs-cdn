@@ -1,86 +1,102 @@
 {
  "il-tlv-independence-hall-en": [
   {
-   "title": "Independence Hall (Israel) – Wikipedia",
+   "title": "Independence Hall (Israel)",
    "url": "https://en.wikipedia.org/wiki/Independence_Hall_(Israel)"
   },
   {
-   "title": "Ahuzat Bayit – Wikipedia",
+   "title": "Ahuzat Bayit",
    "url": "https://en.wikipedia.org/wiki/Ahuzat_Bayit"
   }
  ],
  "il-tlv-shalom-meir-tower-en": [
   {
-   "title": "Shalom Meir Tower – Wikipedia",
+   "title": "Shalom Meir Tower",
    "url": "https://en.wikipedia.org/wiki/Shalom_Meir_Tower"
   },
   {
-   "title": "Herzliya Hebrew Gymnasium – Wikipedia",
+   "title": "Herzliya Hebrew Gymnasium",
    "url": "https://en.wikipedia.org/wiki/Herzliya_Hebrew_Gymnasium"
   },
   {
-   "title": "History of Tel Aviv – Wikipedia",
+   "title": "History of Tel Aviv",
    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
+  },
+  {
+   "title": "Ahuzat Bayit",
+   "url": "https://en.wikipedia.org/wiki/Ahuzat_Bayit"
   }
  ],
  "il-tlv-founders-monument-en": [
   {
-   "title": "האנדרטה למייסדי העיר תל אביב (Founders' Monument) – Hebrew Wikipedia",
+   "title": "האנדרטה למייסדי העיר תל אביב",
    "url": "https://he.wikipedia.org/wiki/האנדרטה_למייסדי_העיר_תל_אביב"
   },
   {
-   "title": "Ahuzat Bayit – Wikipedia",
+   "title": "Ahuzat Bayit",
    "url": "https://en.wikipedia.org/wiki/Ahuzat_Bayit"
   }
  ],
  "il-tlv-haganah-museum-en": [
   {
-   "title": "מוזיאון ההגנה (Haganah Museum) – Hebrew Wikipedia",
+   "title": "מוזיאון ההגנה",
    "url": "https://he.wikipedia.org/wiki/מוזיאון_ההגנה"
   },
   {
-   "title": "Eliyahu Golomb – Wikipedia",
+   "title": "Eliyahu Golomb",
    "url": "https://en.wikipedia.org/wiki/Eliyahu_Golomb"
   }
  ],
  "il-tlv-engel-house-en": [
   {
-   "title": "בית אנגל (Engel House) – Hebrew Wikipedia",
+   "title": "בית אנגל",
    "url": "https://he.wikipedia.org/wiki/בית_אנגל"
   },
   {
-   "title": "White City, Tel Aviv – Wikipedia",
+   "title": "White City, Tel Aviv",
    "url": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
   }
  ],
  "il-tlv-rothschild-boulevard-en": [
   {
-   "title": "Rothschild Boulevard – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Rothschild_Boulevard"
-  },
-  {
-   "title": "History of Tel Aviv – Wikipedia",
+   "title": "History of Tel Aviv",
    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
   },
   {
-   "title": "White City of Tel-Aviv – the Modern Movement – UNESCO World Heritage Centre",
-   "url": "https://whc.unesco.org/en/list/1096"
+   "title": "האנדרטה למייסדי העיר תל אביב",
+   "url": "https://he.wikipedia.org/wiki/האנדרטה_למייסדי_העיר_תל_אביב"
+  },
+  {
+   "title": "Rothschild Boulevard",
+   "url": "https://en.wikipedia.org/wiki/Rothschild_Boulevard"
+  },
+  {
+   "title": "Habima Square",
+   "url": "https://en.wikipedia.org/wiki/Habima_Square"
+  },
+  {
+   "title": "White City, Tel Aviv",
+   "url": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
   }
  ],
  "il-tlv-habima-theatre-en": [
   {
-   "title": "Habima Theatre – Wikipedia",
+   "title": "Habima Theatre",
    "url": "https://en.wikipedia.org/wiki/Habima_Theatre"
   },
   {
-   "title": "Habima Square – Wikipedia",
+   "title": "Habima Square",
    "url": "https://en.wikipedia.org/wiki/Habima_Square"
   }
  ],
  "il-tlv-charles-bronfman-auditorium-en": [
   {
-   "title": "Heichal HaTarbut (Charles Bronfman Auditorium) – Wikipedia",
+   "title": "Heichal HaTarbut – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Heichal_HaTarbut"
+  },
+  {
+   "title": "Tel Aviv – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv"
   },
   {
    "title": "Habima Square – Wikipedia",
@@ -89,8 +105,12 @@
  ],
  "il-tlv-eyal-ofer-pavilion-en": [
   {
-   "title": "ביתן איל עופר (Eyal Ofer Pavilion, formerly the Helena Rubinstein Pavilion) – Hebrew Wikipedia",
+   "title": "ביתן איל עופר – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/ביתן_איל_עופר"
+  },
+  {
+   "title": "Independence Hall (Israel) – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Independence_Hall_(Israel)"
   },
   {
    "title": "Habima Square – Wikipedia",
@@ -117,8 +137,16 @@
    "url": "https://en.wikipedia.org/wiki/Dizengoff_Square"
   },
   {
+   "title": "Genia Averbuch – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Genia_Averbuch"
+  },
+  {
    "title": "Fire and Water Fountain – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Fire_and_Water_Fountain"
+  },
+  {
+   "title": "קולנוע אסתר – Wikipedia",
+   "url": "https://he.wikipedia.org/wiki/קולנוע_אסתר"
   },
   {
    "title": "Habima Square – Wikipedia",
@@ -127,7 +155,7 @@
  ],
  "il-tlv-cinema-hotel-en": [
   {
-   "title": "קולנוע אסתר (Esther Cinema) – Hebrew Wikipedia",
+   "title": "קולנוע אסתר – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/קולנוע_אסתר"
   }
  ],
@@ -135,11 +163,15 @@
   {
    "title": "Tel Aviv Promenade – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Tel_Aviv_Promenade"
+  },
+  {
+   "title": "History of Tel Aviv – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
   }
  ],
  "il-tlv-opera-tower-en": [
   {
-   "title": "מגדל האופרה (Opera Tower) – Hebrew Wikipedia",
+   "title": "מגדל האופרה – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/מגדל_האופרה"
   },
   {
@@ -157,16 +189,24 @@
   {
    "title": "Nahalat Binyamin – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Nahalat_Binyamin"
+  },
+  {
+   "title": "History of Tel Aviv – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
   }
  ],
  "il-tlv-carmel-market-en": [
   {
-   "title": "שוק הכרמל (Carmel Market) – Hebrew Wikipedia",
+   "title": "Carmel Market – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carmel_Market"
+  },
+  {
+   "title": "שוק הכרמל – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/שוק_הכרמל"
   },
   {
-   "title": "Carmel Market – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Carmel_Market"
+   "title": "Hassan Bek Mosque – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque"
   },
   {
    "title": "Kerem HaTeimanim – Wikipedia",
@@ -197,18 +237,38 @@
   {
    "title": "Hassan Bek Mosque – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque"
+  },
+  {
+   "title": "Jaffa – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jaffa"
   }
  ],
  "il-tlv-hatachana-en": [
   {
-   "title": "Jaffa railway station (HaTachana) – Wikipedia",
+   "title": "Jaffa railway station – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Jaffa_railway_station"
+  },
+  {
+   "title": "Jaffa – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jaffa"
   }
  ],
  "il-tlv-etzel-house-en": [
   {
    "title": "Etzel House – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Etzel_House"
+  },
+  {
+   "title": "Tel Aviv – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv"
+  },
+  {
+   "title": "Hassan Bek Mosque – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque"
+  },
+  {
+   "title": "Charles Clore Park – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_Clore_Park"
   },
   {
    "title": "Jaffa – Wikipedia",
@@ -221,7 +281,7 @@
    "url": "https://en.wikipedia.org/wiki/Jaffa_Clock_Tower"
   },
   {
-   "title": "מגדל השעון ביפו (Jaffa Clock Tower) – Hebrew Wikipedia",
+   "title": "מגדל השעון (יפו) – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/מגדל_השעון_(יפו)"
   }
  ],
@@ -237,7 +297,7 @@
  ],
  "il-tlv-jaffa-flea-market-en": [
   {
-   "title": "שוק הפשפשים (Jaffa Flea Market) – Hebrew Wikipedia",
+   "title": "שוק הפשפשים (יפו) – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/שוק_הפשפשים_(יפו)"
   },
   {
@@ -245,7 +305,7 @@
    "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
   },
   {
-   "title": "מגדל השעון ביפו (Jaffa Clock Tower) – Hebrew Wikipedia",
+   "title": "מגדל השעון (יפו) – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/מגדל_השעון_(יפו)"
   }
  ],
@@ -255,8 +315,12 @@
    "url": "https://en.wikipedia.org/wiki/Jaffa_Light"
   },
   {
-   "title": "Jaffa Port – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Jaffa_Port"
+   "title": "Jaffa – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jaffa"
+  },
+  {
+   "title": "נמל יפו – Wikipedia",
+   "url": "https://he.wikipedia.org/wiki/נמל_יפו"
   }
  ],
  "il-tlv-jaffa-port-en": [
@@ -267,22 +331,34 @@
   {
    "title": "Jaffa – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Jaffa"
+  },
+  {
+   "title": "נמל יפו – Wikipedia",
+   "url": "https://he.wikipedia.org/wiki/נמל_יפו"
   }
  ],
  "il-tlv-st-peters-church-en": [
   {
    "title": "St. Peter's Church, Jaffa – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Jaffa"
+   "url": "https://en.wikipedia.org/wiki/St._Peter's_Church,_Jaffa"
+  },
+  {
+   "title": "Jaffa – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jaffa"
   }
  ],
  "il-tlv-andromedas-rock-en": [
   {
    "title": "Andromeda's rock – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Andromeda%27s_rock"
+   "url": "https://en.wikipedia.org/wiki/Andromeda's_rock"
   },
   {
    "title": "Jaffa – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Jaffa"
+  },
+  {
+   "title": "נמל יפו – Wikipedia",
+   "url": "https://he.wikipedia.org/wiki/נמל_יפו"
   }
  ],
  "il-tlv-ambient-ten-minutes-en": [
@@ -291,40 +367,76 @@
    "url": "https://en.wikipedia.org/wiki/Tel_Aviv"
   },
   {
-   "title": "History of Tel Aviv – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
-  },
-  {
    "title": "Ahuzat Bayit – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Ahuzat_Bayit"
   },
   {
-   "title": "Patrick Geddes – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Patrick_Geddes"
+   "title": "History of Tel Aviv – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
   },
   {
-   "title": "White City, Tel Aviv – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+   "title": "Nahalat Binyamin – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nahalat_Binyamin"
   },
   {
-   "title": "White City of Tel-Aviv – the Modern Movement – UNESCO World Heritage Centre",
-   "url": "https://whc.unesco.org/en/list/1096"
+   "title": "Independence Hall (Israel) – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Independence_Hall_(Israel)"
+  },
+  {
+   "title": "Herzliya Hebrew Gymnasium – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Herzliya_Hebrew_Gymnasium"
+  },
+  {
+   "title": "Rothschild Boulevard – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rothschild_Boulevard"
   },
   {
    "title": "Jaffa – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Jaffa"
   },
   {
-   "title": "Jaffa Port – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Jaffa_Port"
-  },
-  {
    "title": "Neve Tzedek – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Neve_Tzedek"
   },
   {
+   "title": "Kerem HaTeimanim – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kerem_HaTeimanim"
+  },
+  {
+   "title": "Hassan Bek Mosque – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hassan_Bek_Mosque"
+  },
+  {
+   "title": "White City, Tel Aviv – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
+  },
+  {
+   "title": "Patrick Geddes – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Patrick_Geddes"
+  },
+  {
    "title": "Geddes Plan for Tel Aviv – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Geddes_Plan_for_Tel_Aviv"
+  },
+  {
+   "title": "Habima Square – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Habima_Square"
+  },
+  {
+   "title": "בית אנגל – Wikipedia",
+   "url": "https://he.wikipedia.org/wiki/בית_אנגל"
+  },
+  {
+   "title": "Jaffa Port – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jaffa_Port"
+  },
+  {
+   "title": "Tel Aviv Promenade – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tel_Aviv_Promenade"
+  },
+  {
+   "title": "Jaffa Light – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jaffa_Light"
   }
  ],
  "il-tlv-ambient-white-city-en": [
@@ -333,16 +445,16 @@
    "url": "https://en.wikipedia.org/wiki/White_City,_Tel_Aviv"
   },
   {
-   "title": "העיר הלבנה (White City) – Hebrew Wikipedia",
+   "title": "העיר הלבנה – Wikipedia",
    "url": "https://he.wikipedia.org/wiki/העיר_הלבנה"
+  },
+  {
+   "title": "History of Tel Aviv – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_Tel_Aviv"
   },
   {
    "title": "Arieh Sharon – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Arieh_Sharon"
-  },
-  {
-   "title": "Richard Kauffmann – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Richard_Kauffmann"
   },
   {
    "title": "Genia Averbuch – Wikipedia",
@@ -353,46 +465,50 @@
    "url": "https://en.wikipedia.org/wiki/Dov_Karmi"
   },
   {
-   "title": "Max Liebling House – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Max_Liebling_House"
+   "title": "Richard Kauffmann – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Richard_Kauffmann"
   },
   {
    "title": "Geddes Plan for Tel Aviv – Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Geddes_Plan_for_Tel_Aviv"
   },
   {
-   "title": "בית אנגל (Engel House) – Hebrew Wikipedia",
-   "url": "https://he.wikipedia.org/wiki/בית_אנגל"
+   "title": "Nahalat Binyamin – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nahalat_Binyamin"
   },
   {
-   "title": "White City of Tel-Aviv – the Modern Movement – UNESCO World Heritage Centre",
-   "url": "https://whc.unesco.org/en/list/1096"
+   "title": "Max Liebling House – Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Max_Liebling_House"
+  },
+  {
+   "title": "בית אנגל – Wikipedia",
+   "url": "https://he.wikipedia.org/wiki/בית_אנגל"
   }
  ],
  "il-tlv-ambient-jaffa-en": [
   {
-   "title": "Jaffa – Wikipedia",
+   "title": "Jaffa",
    "url": "https://en.wikipedia.org/wiki/Jaffa"
   },
   {
-   "title": "Old Jaffa – Wikipedia",
+   "title": "Old Jaffa",
    "url": "https://en.wikipedia.org/wiki/Old_Jaffa"
   },
   {
-   "title": "יפו העתיקה (Old Jaffa) – Hebrew Wikipedia",
+   "title": "יפו העתיקה",
    "url": "https://he.wikipedia.org/wiki/יפו_העתיקה"
   },
   {
-   "title": "Walls of Jaffa – Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Walls_of_Jaffa"
-  },
-  {
-   "title": "Jaffa Port – Wikipedia",
+   "title": "Jaffa Port",
    "url": "https://en.wikipedia.org/wiki/Jaffa_Port"
   },
   {
-   "title": "נמל יפו (Jaffa Port) – Hebrew Wikipedia",
+   "title": "נמל יפו",
    "url": "https://he.wikipedia.org/wiki/נמל_יפו"
+  },
+  {
+   "title": "Walls of Jaffa",
+   "url": "https://en.wikipedia.org/wiki/Walls_of_Jaffa"
   }
  ]
 }
