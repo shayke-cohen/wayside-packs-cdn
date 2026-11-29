@@ -1,0 +1,557 @@
+[
+ {
+  "id": "it-rom-palace-of-justice",
+  "name": "Palace of Justice",
+  "localizedNames": {
+   "it": "Palazzo di Giustizia"
+  },
+  "coordinate": {
+   "lat": 41.904156,
+   "lon": 12.470441
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.6,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-palace-of-justice-now.jpg",
+    "kind": "now",
+    "credit": "Blackcat",
+    "license": "CC BY-SA 3.0 it",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Roma_2011_08_07_Palazzo_di_Giustizia.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-castel-sant-angelo",
+  "name": "Castel Sant'Angelo",
+  "localizedNames": {
+   "it": "Castel Sant'Angelo"
+  },
+  "coordinate": {
+   "lat": 41.903076,
+   "lon": 12.466331
+  },
+  "visibility": {
+   "radiusMeters": 210.0
+  },
+  "notability": 0.9,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-castel-sant-angelo-now.jpg",
+    "kind": "now",
+    "credit": "Ruud Koot",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Castel_and_Ponte_Sant%27Angelo_%28Rome%29.JPG"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-via-della-conciliazione",
+  "name": "Via della Conciliazione",
+  "localizedNames": {
+   "it": "via della Conciliazione"
+  },
+  "coordinate": {
+   "lat": 41.9023,
+   "lon": 12.462
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.65,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-via-della-conciliazione-now.jpg",
+    "kind": "now",
+    "credit": "Falk2",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:14_503_Via_della_Conciliazione%2C_San_Pietro.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-ospedale-di-santo-spirito-in-sassia",
+  "name": "Santo Spirito Hospital",
+  "localizedNames": {
+   "it": "arcispedale di Santo Spirito in Saxia"
+  },
+  "coordinate": {
+   "lat": 41.90153889,
+   "lon": 12.46266667
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.55,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-ospedale-di-santo-spirito-in-sassia-now.jpg",
+    "kind": "now",
+    "credit": "Blackcat",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Roma_S_Spirito_in_Sassia_2017.jpg"
+   },
+   {
+    "file": "photos/it-rom-ospedale-di-santo-spirito-in-sassia-then.jpg",
+    "kind": "then",
+    "year": 1665,
+    "credit": "Giovanni Battista Falda",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Archiospedale_Apostolico_di_S._Spirito_in_Sassia_by_Giovanni_Battista_Falda_%281665%29.png"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-bridge-vittorio-emanuele-ii",
+  "name": "Ponte Vittorio Emanuele II",
+  "localizedNames": {
+   "it": "Ponte Vittorio Emanuele II"
+  },
+  "coordinate": {
+   "lat": 41.901111,
+   "lon": 12.464444
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.55,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-bridge-vittorio-emanuele-ii-now.jpg",
+    "kind": "now",
+    "credit": "Timothy A. Gonsalves",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Bridge_Tiber_Rome_Italy_Sep19_D72_11542.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-palazzo-salviati",
+  "name": "Palazzo Salviati",
+  "localizedNames": {
+   "it": "Palazzo Salviati"
+  },
+  "coordinate": {
+   "lat": 41.898333333,
+   "lon": 12.462777777
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-palazzo-salviati-now.jpg",
+    "kind": "now",
+    "credit": "Lalupa",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Trastevere_-_pal_Salviati_alla_Lungara_150018.JPG"
+   },
+   {
+    "file": "photos/it-rom-palazzo-salviati-then.jpg",
+    "kind": "then",
+    "year": 1699,
+    "credit": "Alessandro Specchi",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Veduta_del_Palazzo_dell%27ecc._sig._Duca_Salviati_alla_Lungara_by_Alessandro_Specchi_%281699%29.png"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-ponte-giuseppe-mazzini",
+  "name": "Ponte Giuseppe Mazzini",
+  "localizedNames": {
+   "it": "Ponte Giuseppe Mazzini"
+  },
+  "coordinate": {
+   "lat": 41.896111,
+   "lon": 12.465833
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-ponte-giuseppe-mazzini-now.jpg",
+    "kind": "now",
+    "credit": "Blackcat",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:2014-05-10_Ponte_Mazzini_Rome.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-villa-farnesina",
+  "name": "Villa Farnesina",
+  "localizedNames": {
+   "it": "Villa Farnesina"
+  },
+  "coordinate": {
+   "lat": 41.893611111,
+   "lon": 12.4675
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.75,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-villa-farnesina-now.jpg",
+    "kind": "now",
+    "credit": "Jean-Pierre Dalbéra from Paris, France",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:La_villa_Farnesina_%28Rome%29_%2834029492720%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-ponte-sisto",
+  "name": "Ponte Sisto",
+  "localizedNames": {
+   "it": "Ponte Sisto"
+  },
+  "coordinate": {
+   "lat": 41.892336,
+   "lon": 12.470794
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.65,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-ponte-sisto-now.jpg",
+    "kind": "now",
+    "credit": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:10589_-_Rome_-_Tevere_%283507032928%29.jpg"
+   },
+   {
+    "file": "photos/it-rom-ponte-sisto-then.jpg",
+    "kind": "then",
+    "credit": "Thomas Roscoe",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Roscoe%2C_Thomas_%E2%80%93_Tourist_in_Switzerland_and_Italy%2C_1830_%E2%80%93_BEIC_6367249_Roma_Ponte_Sisto.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-tiber-island",
+  "name": "Tiber Island",
+  "localizedNames": {
+   "it": "Isola Tiberina"
+  },
+  "coordinate": {
+   "lat": 41.89046,
+   "lon": 12.47679
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.8,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-tiber-island-now.jpg",
+    "kind": "now",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Isla_Tiberina%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_31.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-pons-cestius",
+  "name": "Pons Cestius",
+  "localizedNames": {
+   "it": "Ponte Cestio"
+  },
+  "coordinate": {
+   "lat": 41.88999,
+   "lon": 12.47725
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.65,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-pons-cestius-now.jpg",
+    "kind": "now",
+    "credit": "Blackcat",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:2012-05-15_Roma_ponte_Cestio_da_ponte_Garibaldi_1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-pons-aemilius",
+  "name": "Pons Aemilius",
+  "localizedNames": {
+   "it": "Ponte Rotto"
+  },
+  "coordinate": {
+   "lat": 41.889444,
+   "lon": 12.479444
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.7,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-pons-aemilius-now.jpg",
+    "kind": "now",
+    "credit": "Jean-Pol GRANDMONT",
+    "license": "CC BY 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:0_Ponte_Rotto_ou_pont_%C3%86milius_et_l%27%C3%AEle_Tiberine_%C3%A0_Rome_1.JPG"
+   },
+   {
+    "file": "photos/it-rom-pons-aemilius-then.jpg",
+    "kind": "then",
+    "credit": "Jan Asselijn",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Asselijn%2C_Jan_-_Ponte_Rotto_-_c._1635-1645.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-temple-of-hercules-victor",
+  "name": "Temple of Hercules Victor",
+  "localizedNames": {
+   "it": "Tempio di Ercole Vincitore"
+  },
+  "coordinate": {
+   "lat": 41.88873,
+   "lon": 12.48075
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.7,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-temple-of-hercules-victor-now.jpg",
+    "kind": "now",
+    "credit": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Temple_of_Hercules_%28Rome%29.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-temple-of-portunus",
+  "name": "Temple of Portunus",
+  "localizedNames": {
+   "it": "Tempio di Portuno"
+  },
+  "coordinate": {
+   "lat": 41.88926,
+   "lon": 12.480908
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.7,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-temple-of-portunus-now.jpg",
+    "kind": "now",
+    "credit": "Miguel Hermoso Cuesta",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Foro_Boario_Portuno_04.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-san-nicola-in-carcere",
+  "name": "San Nicola in Carcere",
+  "localizedNames": {
+   "it": "basilica di San Nicola in Carcere"
+  },
+  "coordinate": {
+   "lat": 41.89112,
+   "lon": 12.48005
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.6,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-san-nicola-in-carcere-now.jpg",
+    "kind": "now",
+    "credit": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Basilique_San_Nicola_Carcere_-_Rome_%28IT62%29_-_2021-08-25_-_3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-theatre-of-marcellus",
+  "name": "Theatre of Marcellus",
+  "localizedNames": {
+   "it": "Teatro di Marcello"
+  },
+  "coordinate": {
+   "lat": 41.891951,
+   "lon": 12.479676
+  },
+  "visibility": {
+   "radiusMeters": 140.0
+  },
+  "notability": 0.8,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-theatre-of-marcellus-now.jpg",
+    "kind": "now",
+    "credit": "Fiat 500e",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Teatro_di_Marcello_intero.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-santa-maria-in-cosmedin",
+  "name": "Santa Maria in Cosmedin",
+  "localizedNames": {
+   "it": "basilica di Santa Maria in Cosmedin"
+  },
+  "coordinate": {
+   "lat": 41.888123,
+   "lon": 12.481567
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.75,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-santa-maria-in-cosmedin-now.jpg",
+    "kind": "now",
+    "credit": "Felix König",
+    "license": "CC BY 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_in_Cosmedin_Roma_2012.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-circus-maximus",
+  "name": "Circus Maximus",
+  "localizedNames": {
+   "it": "Circo Massimo"
+  },
+  "coordinate": {
+   "lat": 41.886002,
+   "lon": 12.485704
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.85,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-circus-maximus-now.jpg",
+    "kind": "now",
+    "credit": "Wknight94",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Circus_Maximus_2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-palatine-hill",
+  "name": "Palatine Hill",
+  "localizedNames": {
+   "it": "Palatino"
+  },
+  "coordinate": {
+   "lat": 41.8869,
+   "lon": 12.4891
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.9,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-palatine-hill-now.jpg",
+    "kind": "now",
+    "credit": "Lil Herodotus",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Palatine_Hill_from_across_the_Circus_Maximus_April_2019.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-arch-of-constantine",
+  "name": "Arch of Constantine",
+  "localizedNames": {
+   "it": "Arco di Costantino"
+  },
+  "coordinate": {
+   "lat": 41.889828,
+   "lon": 12.490605
+  },
+  "visibility": {
+   "radiusMeters": 120.0
+  },
+  "notability": 0.85,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-arch-of-constantine-now.jpg",
+    "kind": "now",
+    "credit": "NikonZ7II (Paris Orlando)",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg"
+   }
+  ]
+ },
+ {
+  "id": "it-rom-colosseum",
+  "name": "Colosseum",
+  "localizedNames": {
+   "it": "Colosseo"
+  },
+  "coordinate": {
+   "lat": 41.89026,
+   "lon": 12.492374
+  },
+  "visibility": {
+   "radiusMeters": 200.0
+  },
+  "notability": 1.0,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/it-rom-colosseum-now.jpg",
+    "kind": "now",
+    "credit": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+   }
+  ]
+ }
+]

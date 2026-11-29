@@ -39,6 +39,19 @@
       "zipURL": "packs/madrid-demo.zip",
       "baseURL": "packs/madrid-demo/",
       "demoWalkURL": "packs/madrid-demo.walk.gpx"
+    },
+    {
+      "demoRouteURL": "packs/rome-demo.route.gpx",
+      "id": "rome-demo",
+      "title": "Rome: Castel Sant'Angelo to the Colosseum",
+      "version": 1,
+      "language": "en",
+      "areaSummary": "Castel Sant'Angelo to the Colosseum",
+      "downloadBytes": 40312717,
+      "streamBytes": 187309,
+      "zipURL": "packs/rome-demo.zip",
+      "baseURL": "packs/rome-demo/",
+      "demoWalkURL": "packs/rome-demo.walk.gpx"
     }
   ]
 }

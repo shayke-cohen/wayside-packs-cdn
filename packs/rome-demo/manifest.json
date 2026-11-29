@@ -1,0 +1,1732 @@
+{
+ "formatVersion": 1,
+ "id": "rome-demo",
+ "title": "Rome: Castel Sant'Angelo to the Colosseum",
+ "version": 1,
+ "language": "en",
+ "area": {
+  "route": {
+   "_0": [
+    {
+     "lat": 41.902949,
+     "lon": 12.47
+    },
+    {
+     "lat": 41.902952,
+     "lon": 12.469981
+    },
+    {
+     "lat": 41.902958,
+     "lon": 12.469953
+    },
+    {
+     "lat": 41.902977,
+     "lon": 12.46991
+    },
+    {
+     "lat": 41.902993,
+     "lon": 12.469888
+    },
+    {
+     "lat": 41.903008,
+     "lon": 12.469865
+    },
+    {
+     "lat": 41.903028,
+     "lon": 12.469844
+    },
+    {
+     "lat": 41.903053,
+     "lon": 12.469823
+    },
+    {
+     "lat": 41.903099,
+     "lon": 12.469785
+    },
+    {
+     "lat": 41.903272,
+     "lon": 12.469675
+    },
+    {
+     "lat": 41.903688,
+     "lon": 12.469428
+    },
+    {
+     "lat": 41.904003,
+     "lon": 12.469247
+    },
+    {
+     "lat": 41.904099,
+     "lon": 12.469152
+    },
+    {
+     "lat": 41.904133,
+     "lon": 12.469117
+    },
+    {
+     "lat": 41.904163,
+     "lon": 12.469084
+    },
+    {
+     "lat": 41.90418,
+     "lon": 12.469064
+    },
+    {
+     "lat": 41.904199,
+     "lon": 12.469038
+    },
+    {
+     "lat": 41.904235,
+     "lon": 12.468986
+    },
+    {
+     "lat": 41.904263,
+     "lon": 12.46894
+    },
+    {
+     "lat": 41.904283,
+     "lon": 12.468903
+    },
+    {
+     "lat": 41.904301,
+     "lon": 12.468861
+    },
+    {
+     "lat": 41.904324,
+     "lon": 12.468803
+    },
+    {
+     "lat": 41.904338,
+     "lon": 12.468767
+    },
+    {
+     "lat": 41.904348,
+     "lon": 12.468737
+    },
+    {
+     "lat": 41.904356,
+     "lon": 12.468705
+    },
+    {
+     "lat": 41.904365,
+     "lon": 12.468674
+    },
+    {
+     "lat": 41.904386,
+     "lon": 12.468589
+    },
+    {
+     "lat": 41.904482,
+     "lon": 12.468118
+    },
+    {
+     "lat": 41.904633,
+     "lon": 12.467468
+    },
+    {
+     "lat": 41.904649,
+     "lon": 12.467402
+    },
+    {
+     "lat": 41.904667,
+     "lon": 12.467345
+    },
+    {
+     "lat": 41.904684,
+     "lon": 12.467299
+    },
+    {
+     "lat": 41.904721,
+     "lon": 12.46724
+    },
+    {
+     "lat": 41.904766,
+     "lon": 12.467177
+    },
+    {
+     "lat": 41.904857,
+     "lon": 12.467062
+    },
+    {
+     "lat": 41.904977,
+     "lon": 12.466906
+    },
+    {
+     "lat": 41.90504,
+     "lon": 12.466823
+    },
+    {
+     "lat": 41.905411,
+     "lon": 12.466319
+    },
+    {
+     "lat": 41.905449,
+     "lon": 12.466263
+    },
+    {
+     "lat": 41.905461,
+     "lon": 12.466238
+    },
+    {
+     "lat": 41.905467,
+     "lon": 12.466206
+    },
+    {
+     "lat": 41.905465,
+     "lon": 12.466176
+    },
+    {
+     "lat": 41.905458,
+     "lon": 12.466151
+    },
+    {
+     "lat": 41.905445,
+     "lon": 12.466127
+    },
+    {
+     "lat": 41.905433,
+     "lon": 12.466107
+    },
+    {
+     "lat": 41.90542,
+     "lon": 12.466093
+    },
+    {
+     "lat": 41.905335,
+     "lon": 12.466009
+    },
+    {
+     "lat": 41.905003,
+     "lon": 12.465676
+    },
+    {
+     "lat": 41.904852,
+     "lon": 12.465531
+    },
+    {
+     "lat": 41.904553,
+     "lon": 12.465251
+    },
+    {
+     "lat": 41.904533,
+     "lon": 12.46523
+    },
+    {
+     "lat": 41.904506,
+     "lon": 12.465181
+    },
+    {
+     "lat": 41.904487,
+     "lon": 12.465138
+    },
+    {
+     "lat": 41.904337,
+     "lon": 12.464776
+    },
+    {
+     "lat": 41.904047,
+     "lon": 12.464039
+    },
+    {
+     "lat": 41.904034,
+     "lon": 12.464017
+    },
+    {
+     "lat": 41.904015,
+     "lon": 12.463992
+    },
+    {
+     "lat": 41.903996,
+     "lon": 12.463976
+    },
+    {
+     "lat": 41.903972,
+     "lon": 12.463963
+    },
+    {
+     "lat": 41.903933,
+     "lon": 12.463954
+    },
+    {
+     "lat": 41.903898,
+     "lon": 12.46396
+    },
+    {
+     "lat": 41.90386,
+     "lon": 12.463973
+    },
+    {
+     "lat": 41.903847,
+     "lon": 12.463985
+    },
+    {
+     "lat": 41.903538,
+     "lon": 12.464241
+    },
+    {
+     "lat": 41.903533,
+     "lon": 12.464243
+    },
+    {
+     "lat": 41.903526,
+     "lon": 12.464246
+    },
+    {
+     "lat": 41.90352,
+     "lon": 12.464248
+    },
+    {
+     "lat": 41.903511,
+     "lon": 12.46425
+    },
+    {
+     "lat": 41.903382,
+     "lon": 12.46425
+    },
+    {
+     "lat": 41.903364,
+     "lon": 12.464251
+    },
+    {
+     "lat": 41.903323,
+     "lon": 12.464253
+    },
+    {
+     "lat": 41.903311,
+     "lon": 12.464238
+    },
+    {
+     "lat": 41.903304,
+     "lon": 12.464228
+    },
+    {
+     "lat": 41.903299,
+     "lon": 12.464214
+    },
+    {
+     "lat": 41.903294,
+     "lon": 12.464192
+    },
+    {
+     "lat": 41.903293,
+     "lon": 12.464167
+    },
+    {
+     "lat": 41.903298,
+     "lon": 12.463874
+    },
+    {
+     "lat": 41.903298,
+     "lon": 12.463829
+    },
+    {
+     "lat": 41.903311,
+     "lon": 12.463184
+    },
+    {
+     "lat": 41.903315,
+     "lon": 12.463086
+    },
+    {
+     "lat": 41.903258,
+     "lon": 12.463081
+    },
+    {
+     "lat": 41.903212,
+     "lon": 12.463073
+    },
+    {
+     "lat": 41.902559,
+     "lon": 12.462975
+    },
+    {
+     "lat": 41.902542,
+     "lon": 12.462972
+    },
+    {
+     "lat": 41.902498,
+     "lon": 12.462965
+    },
+    {
+     "lat": 41.902455,
+     "lon": 12.462958
+    },
+    {
+     "lat": 41.902418,
+     "lon": 12.462952
+    },
+    {
+     "lat": 41.902384,
+     "lon": 12.46295
+    },
+    {
+     "lat": 41.902365,
+     "lon": 12.462948
+    },
+    {
+     "lat": 41.902275,
+     "lon": 12.462948
+    },
+    {
+     "lat": 41.902248,
+     "lon": 12.46295
+    },
+    {
+     "lat": 41.902226,
+     "lon": 12.462956
+    },
+    {
+     "lat": 41.902203,
+     "lon": 12.462969
+    },
+    {
+     "lat": 41.902182,
+     "lon": 12.462988
+    },
+    {
+     "lat": 41.902165,
+     "lon": 12.463005
+    },
+    {
+     "lat": 41.901912,
+     "lon": 12.463333
+    },
+    {
+     "lat": 41.901814,
+     "lon": 12.463458
+    },
+    {
+     "lat": 41.901665,
+     "lon": 12.463661
+    },
+    {
+     "lat": 41.901632,
+     "lon": 12.463707
+    },
+    {
+     "lat": 41.901584,
+     "lon": 12.463769
+    },
+    {
+     "lat": 41.901357,
+     "lon": 12.463512
+    },
+    {
+     "lat": 41.901277,
+     "lon": 12.463421
+    },
+    {
+     "lat": 41.901196,
+     "lon": 12.463329
+    },
+    {
+     "lat": 41.901136,
+     "lon": 12.463264
+    },
+    {
+     "lat": 41.901123,
+     "lon": 12.463253
+    },
+    {
+     "lat": 41.901088,
+     "lon": 12.463221
+    },
+    {
+     "lat": 41.901031,
+     "lon": 12.46317
+    },
+    {
+     "lat": 41.90096,
+     "lon": 12.463105
+    },
+    {
+     "lat": 41.900926,
+     "lon": 12.463077
+    },
+    {
+     "lat": 41.900907,
+     "lon": 12.463062
+    },
+    {
+     "lat": 41.900812,
+     "lon": 12.463003
+    },
+    {
+     "lat": 41.900754,
+     "lon": 12.46297
+    },
+    {
+     "lat": 41.900636,
+     "lon": 12.462915
+    },
+    {
+     "lat": 41.900503,
+     "lon": 12.462862
+    },
+    {
+     "lat": 41.900353,
+     "lon": 12.462813
+    },
+    {
+     "lat": 41.900268,
+     "lon": 12.462786
+    },
+    {
+     "lat": 41.900209,
+     "lon": 12.462771
+    },
+    {
+     "lat": 41.900056,
+     "lon": 12.462729
+    },
+    {
+     "lat": 41.899983,
+     "lon": 12.462707
+    },
+    {
+     "lat": 41.899965,
+     "lon": 12.462702
+    },
+    {
+     "lat": 41.899903,
+     "lon": 12.462674
+    },
+    {
+     "lat": 41.899792,
+     "lon": 12.462636
+    },
+    {
+     "lat": 41.899684,
+     "lon": 12.462596
+    },
+    {
+     "lat": 41.899665,
+     "lon": 12.462588
+    },
+    {
+     "lat": 41.89963,
+     "lon": 12.462573
+    },
+    {
+     "lat": 41.899567,
+     "lon": 12.462549
+    },
+    {
+     "lat": 41.899501,
+     "lon": 12.462533
+    },
+    {
+     "lat": 41.899466,
+     "lon": 12.462543
+    },
+    {
+     "lat": 41.89907,
+     "lon": 12.462681
+    },
+    {
+     "lat": 41.898961,
+     "lon": 12.462727
+    },
+    {
+     "lat": 41.898898,
+     "lon": 12.462759
+    },
+    {
+     "lat": 41.898618,
+     "lon": 12.462939
+    },
+    {
+     "lat": 41.898518,
+     "lon": 12.463035
+    },
+    {
+     "lat": 41.89845,
+     "lon": 12.463105
+    },
+    {
+     "lat": 41.898386,
+     "lon": 12.463181
+    },
+    {
+     "lat": 41.898269,
+     "lon": 12.463285
+    },
+    {
+     "lat": 41.89778,
+     "lon": 12.463664
+    },
+    {
+     "lat": 41.897462,
+     "lon": 12.463912
+    },
+    {
+     "lat": 41.897272,
+     "lon": 12.46406
+    },
+    {
+     "lat": 41.89626,
+     "lon": 12.464844
+    },
+    {
+     "lat": 41.896045,
+     "lon": 12.465027
+    },
+    {
+     "lat": 41.895969,
+     "lon": 12.465096
+    },
+    {
+     "lat": 41.895904,
+     "lon": 12.465167
+    },
+    {
+     "lat": 41.895838,
+     "lon": 12.465238
+    },
+    {
+     "lat": 41.895723,
+     "lon": 12.465379
+    },
+    {
+     "lat": 41.895671,
+     "lon": 12.465448
+    },
+    {
+     "lat": 41.895628,
+     "lon": 12.465511
+    },
+    {
+     "lat": 41.895397,
+     "lon": 12.465815
+    },
+    {
+     "lat": 41.894864,
+     "lon": 12.46651
+    },
+    {
+     "lat": 41.894805,
+     "lon": 12.466591
+    },
+    {
+     "lat": 41.89467,
+     "lon": 12.466764
+    },
+    {
+     "lat": 41.894046,
+     "lon": 12.467565
+    },
+    {
+     "lat": 41.89383,
+     "lon": 12.467842
+    },
+    {
+     "lat": 41.892987,
+     "lon": 12.4689
+    },
+    {
+     "lat": 41.892143,
+     "lon": 12.469958
+    },
+    {
+     "lat": 41.89206,
+     "lon": 12.470065
+    },
+    {
+     "lat": 41.891909,
+     "lon": 12.470255
+    },
+    {
+     "lat": 41.891847,
+     "lon": 12.470332
+    },
+    {
+     "lat": 41.891807,
+     "lon": 12.470386
+    },
+    {
+     "lat": 41.891524,
+     "lon": 12.470766
+    },
+    {
+     "lat": 41.89142,
+     "lon": 12.470924
+    },
+    {
+     "lat": 41.891316,
+     "lon": 12.471082
+    },
+    {
+     "lat": 41.891125,
+     "lon": 12.471401
+    },
+    {
+     "lat": 41.891043,
+     "lon": 12.471547
+    },
+    {
+     "lat": 41.890976,
+     "lon": 12.471683
+    },
+    {
+     "lat": 41.890889,
+     "lon": 12.471875
+    },
+    {
+     "lat": 41.890861,
+     "lon": 12.471938
+    },
+    {
+     "lat": 41.890812,
+     "lon": 12.472083
+    },
+    {
+     "lat": 41.890764,
+     "lon": 12.472237
+    },
+    {
+     "lat": 41.890681,
+     "lon": 12.47252
+    },
+    {
+     "lat": 41.890657,
+     "lon": 12.472615
+    },
+    {
+     "lat": 41.890635,
+     "lon": 12.472711
+    },
+    {
+     "lat": 41.890589,
+     "lon": 12.472915
+    },
+    {
+     "lat": 41.89055,
+     "lon": 12.473114
+    },
+    {
+     "lat": 41.890495,
+     "lon": 12.473499
+    },
+    {
+     "lat": 41.89042,
+     "lon": 12.474031
+    },
+    {
+     "lat": 41.890412,
+     "lon": 12.474096
+    },
+    {
+     "lat": 41.89038,
+     "lon": 12.47431
+    },
+    {
+     "lat": 41.890365,
+     "lon": 12.474391
+    },
+    {
+     "lat": 41.890356,
+     "lon": 12.474426
+    },
+    {
+     "lat": 41.890345,
+     "lon": 12.474477
+    },
+    {
+     "lat": 41.890322,
+     "lon": 12.474576
+    },
+    {
+     "lat": 41.890278,
+     "lon": 12.474773
+    },
+    {
+     "lat": 41.890136,
+     "lon": 12.47537
+    },
+    {
+     "lat": 41.890001,
+     "lon": 12.475851
+    },
+    {
+     "lat": 41.889738,
+     "lon": 12.476658
+    },
+    {
+     "lat": 41.889674,
+     "lon": 12.47683
+    },
+    {
+     "lat": 41.889599,
+     "lon": 12.477046
+    },
+    {
+     "lat": 41.889575,
+     "lon": 12.477117
+    },
+    {
+     "lat": 41.889544,
+     "lon": 12.477226
+    },
+    {
+     "lat": 41.889447,
+     "lon": 12.477507
+    },
+    {
+     "lat": 41.88942,
+     "lon": 12.47759
+    },
+    {
+     "lat": 41.88942,
+     "lon": 12.477635
+    },
+    {
+     "lat": 41.889418,
+     "lon": 12.477678
+    },
+    {
+     "lat": 41.889414,
+     "lon": 12.477712
+    },
+    {
+     "lat": 41.889409,
+     "lon": 12.477742
+    },
+    {
+     "lat": 41.889394,
+     "lon": 12.477812
+    },
+    {
+     "lat": 41.889386,
+     "lon": 12.477842
+    },
+    {
+     "lat": 41.889377,
+     "lon": 12.477867
+    },
+    {
+     "lat": 41.889354,
+     "lon": 12.477918
+    },
+    {
+     "lat": 41.889293,
+     "lon": 12.478031
+    },
+    {
+     "lat": 41.889237,
+     "lon": 12.478131
+    },
+    {
+     "lat": 41.889227,
+     "lon": 12.478152
+    },
+    {
+     "lat": 41.889217,
+     "lon": 12.478173
+    },
+    {
+     "lat": 41.889214,
+     "lon": 12.478186
+    },
+    {
+     "lat": 41.889212,
+     "lon": 12.4782
+    },
+    {
+     "lat": 41.889209,
+     "lon": 12.478224
+    },
+    {
+     "lat": 41.889067,
+     "lon": 12.480185
+    },
+    {
+     "lat": 41.889066,
+     "lon": 12.480207
+    },
+    {
+     "lat": 41.88907,
+     "lon": 12.480237
+    },
+    {
+     "lat": 41.889082,
+     "lon": 12.480258
+    },
+    {
+     "lat": 41.889098,
+     "lon": 12.480264
+    },
+    {
+     "lat": 41.88918,
+     "lon": 12.480246
+    },
+    {
+     "lat": 41.889508,
+     "lon": 12.480186
+    },
+    {
+     "lat": 41.889748,
+     "lon": 12.480076
+    },
+    {
+     "lat": 41.890012,
+     "lon": 12.479927
+    },
+    {
+     "lat": 41.890249,
+     "lon": 12.47976
+    },
+    {
+     "lat": 41.890493,
+     "lon": 12.47958
+    },
+    {
+     "lat": 41.890662,
+     "lon": 12.479418
+    },
+    {
+     "lat": 41.890754,
+     "lon": 12.479774
+    },
+    {
+     "lat": 41.890866,
+     "lon": 12.480249
+    },
+    {
+     "lat": 41.890875,
+     "lon": 12.480297
+    },
+    {
+     "lat": 41.890888,
+     "lon": 12.480415
+    },
+    {
+     "lat": 41.890894,
+     "lon": 12.480481
+    },
+    {
+     "lat": 41.890897,
+     "lon": 12.480546
+    },
+    {
+     "lat": 41.890739,
+     "lon": 12.480608
+    },
+    {
+     "lat": 41.890137,
+     "lon": 12.480855
+    },
+    {
+     "lat": 41.889881,
+     "lon": 12.480961
+    },
+    {
+     "lat": 41.889833,
+     "lon": 12.480982
+    },
+    {
+     "lat": 41.8896,
+     "lon": 12.481092
+    },
+    {
+     "lat": 41.889538,
+     "lon": 12.48112
+    },
+    {
+     "lat": 41.889281,
+     "lon": 12.48124
+    },
+    {
+     "lat": 41.888936,
+     "lon": 12.481379
+    },
+    {
+     "lat": 41.888865,
+     "lon": 12.481403
+    },
+    {
+     "lat": 41.888829,
+     "lon": 12.481413
+    },
+    {
+     "lat": 41.888783,
+     "lon": 12.481428
+    },
+    {
+     "lat": 41.888726,
+     "lon": 12.481439
+    },
+    {
+     "lat": 41.888689,
+     "lon": 12.481445
+    },
+    {
+     "lat": 41.88862,
+     "lon": 12.481451
+    },
+    {
+     "lat": 41.888555,
+     "lon": 12.481451
+    },
+    {
+     "lat": 41.888519,
+     "lon": 12.481445
+    },
+    {
+     "lat": 41.888497,
+     "lon": 12.481441
+    },
+    {
+     "lat": 41.888446,
+     "lon": 12.481426
+    },
+    {
+     "lat": 41.888397,
+     "lon": 12.481405
+    },
+    {
+     "lat": 41.888373,
+     "lon": 12.48139
+    },
+    {
+     "lat": 41.888291,
+     "lon": 12.481345
+    },
+    {
+     "lat": 41.888183,
+     "lon": 12.481273
+    },
+    {
+     "lat": 41.888127,
+     "lon": 12.481231
+    },
+    {
+     "lat": 41.888063,
+     "lon": 12.481195
+    },
+    {
+     "lat": 41.888019,
+     "lon": 12.481176
+    },
+    {
+     "lat": 41.887823,
+     "lon": 12.481097
+    },
+    {
+     "lat": 41.887788,
+     "lon": 12.481083
+    },
+    {
+     "lat": 41.887761,
+     "lon": 12.481174
+    },
+    {
+     "lat": 41.887736,
+     "lon": 12.481259
+    },
+    {
+     "lat": 41.887703,
+     "lon": 12.481355
+    },
+    {
+     "lat": 41.887664,
+     "lon": 12.481455
+    },
+    {
+     "lat": 41.887624,
+     "lon": 12.481547
+    },
+    {
+     "lat": 41.887582,
+     "lon": 12.481634
+    },
+    {
+     "lat": 41.887418,
+     "lon": 12.481951
+    },
+    {
+     "lat": 41.88732,
+     "lon": 12.482089
+    },
+    {
+     "lat": 41.887287,
+     "lon": 12.482135
+    },
+    {
+     "lat": 41.887234,
+     "lon": 12.482199
+    },
+    {
+     "lat": 41.887209,
+     "lon": 12.482231
+    },
+    {
+     "lat": 41.887194,
+     "lon": 12.48225
+    },
+    {
+     "lat": 41.88706,
+     "lon": 12.48243
+    },
+    {
+     "lat": 41.886522,
+     "lon": 12.48312
+    },
+    {
+     "lat": 41.886428,
+     "lon": 12.483245
+    },
+    {
+     "lat": 41.886341,
+     "lon": 12.483361
+    },
+    {
+     "lat": 41.886255,
+     "lon": 12.483486
+    },
+    {
+     "lat": 41.886219,
+     "lon": 12.48354
+    },
+    {
+     "lat": 41.886119,
+     "lon": 12.483656
+    },
+    {
+     "lat": 41.886044,
+     "lon": 12.483753
+    },
+    {
+     "lat": 41.885952,
+     "lon": 12.483881
+    },
+    {
+     "lat": 41.885931,
+     "lon": 12.483915
+    },
+    {
+     "lat": 41.885824,
+     "lon": 12.484081
+    },
+    {
+     "lat": 41.885786,
+     "lon": 12.484135
+    },
+    {
+     "lat": 41.885749,
+     "lon": 12.484181
+    },
+    {
+     "lat": 41.885702,
+     "lon": 12.484225
+    },
+    {
+     "lat": 41.885647,
+     "lon": 12.484286
+    },
+    {
+     "lat": 41.885585,
+     "lon": 12.484365
+    },
+    {
+     "lat": 41.885319,
+     "lon": 12.484811
+    },
+    {
+     "lat": 41.885297,
+     "lon": 12.484848
+    },
+    {
+     "lat": 41.885272,
+     "lon": 12.484896
+    },
+    {
+     "lat": 41.885263,
+     "lon": 12.48492
+    },
+    {
+     "lat": 41.885246,
+     "lon": 12.484963
+    },
+    {
+     "lat": 41.885232,
+     "lon": 12.485005
+    },
+    {
+     "lat": 41.885218,
+     "lon": 12.485047
+    },
+    {
+     "lat": 41.885206,
+     "lon": 12.485082
+    },
+    {
+     "lat": 41.885193,
+     "lon": 12.485117
+    },
+    {
+     "lat": 41.885181,
+     "lon": 12.485145
+    },
+    {
+     "lat": 41.885168,
+     "lon": 12.485173
+    },
+    {
+     "lat": 41.88485,
+     "lon": 12.485819
+    },
+    {
+     "lat": 41.884713,
+     "lon": 12.486053
+    },
+    {
+     "lat": 41.884645,
+     "lon": 12.48617
+    },
+    {
+     "lat": 41.884577,
+     "lon": 12.486287
+    },
+    {
+     "lat": 41.884508,
+     "lon": 12.486403
+    },
+    {
+     "lat": 41.88444,
+     "lon": 12.486519
+    },
+    {
+     "lat": 41.884315,
+     "lon": 12.486738
+    },
+    {
+     "lat": 41.884213,
+     "lon": 12.486907
+    },
+    {
+     "lat": 41.884051,
+     "lon": 12.487171
+    },
+    {
+     "lat": 41.883993,
+     "lon": 12.487266
+    },
+    {
+     "lat": 41.883664,
+     "lon": 12.487775
+    },
+    {
+     "lat": 41.883638,
+     "lon": 12.487816
+    },
+    {
+     "lat": 41.883584,
+     "lon": 12.4879
+    },
+    {
+     "lat": 41.883575,
+     "lon": 12.487918
+    },
+    {
+     "lat": 41.883568,
+     "lon": 12.487937
+    },
+    {
+     "lat": 41.883561,
+     "lon": 12.487963
+    },
+    {
+     "lat": 41.883552,
+     "lon": 12.487997
+    },
+    {
+     "lat": 41.883546,
+     "lon": 12.488028
+    },
+    {
+     "lat": 41.883544,
+     "lon": 12.488045
+    },
+    {
+     "lat": 41.883541,
+     "lon": 12.488073
+    },
+    {
+     "lat": 41.883537,
+     "lon": 12.488118
+    },
+    {
+     "lat": 41.883536,
+     "lon": 12.488141
+    },
+    {
+     "lat": 41.883535,
+     "lon": 12.488154
+    },
+    {
+     "lat": 41.883536,
+     "lon": 12.488197
+    },
+    {
+     "lat": 41.883538,
+     "lon": 12.488238
+    },
+    {
+     "lat": 41.883957,
+     "lon": 12.488778
+    },
+    {
+     "lat": 41.883979,
+     "lon": 12.488805
+    },
+    {
+     "lat": 41.883999,
+     "lon": 12.488829
+    },
+    {
+     "lat": 41.884013,
+     "lon": 12.488847
+    },
+    {
+     "lat": 41.884184,
+     "lon": 12.48905
+    },
+    {
+     "lat": 41.88429,
+     "lon": 12.489144
+    },
+    {
+     "lat": 41.884396,
+     "lon": 12.489219
+    },
+    {
+     "lat": 41.884492,
+     "lon": 12.489278
+    },
+    {
+     "lat": 41.884539,
+     "lon": 12.489304
+    },
+    {
+     "lat": 41.884559,
+     "lon": 12.489315
+    },
+    {
+     "lat": 41.884575,
+     "lon": 12.489323
+    },
+    {
+     "lat": 41.884619,
+     "lon": 12.489339
+    },
+    {
+     "lat": 41.884661,
+     "lon": 12.489352
+    },
+    {
+     "lat": 41.884706,
+     "lon": 12.489363
+    },
+    {
+     "lat": 41.884761,
+     "lon": 12.489375
+    },
+    {
+     "lat": 41.884848,
+     "lon": 12.489389
+    },
+    {
+     "lat": 41.884894,
+     "lon": 12.489397
+    },
+    {
+     "lat": 41.884899,
+     "lon": 12.489398
+    },
+    {
+     "lat": 41.884959,
+     "lon": 12.489408
+    },
+    {
+     "lat": 41.884995,
+     "lon": 12.489414
+    },
+    {
+     "lat": 41.885052,
+     "lon": 12.489421
+    },
+    {
+     "lat": 41.885106,
+     "lon": 12.489431
+    },
+    {
+     "lat": 41.885161,
+     "lon": 12.489443
+    },
+    {
+     "lat": 41.8852,
+     "lon": 12.489454
+    },
+    {
+     "lat": 41.885252,
+     "lon": 12.489469
+    },
+    {
+     "lat": 41.886605,
+     "lon": 12.489861
+    },
+    {
+     "lat": 41.887797,
+     "lon": 12.490207
+    },
+    {
+     "lat": 41.887839,
+     "lon": 12.490219
+    },
+    {
+     "lat": 41.888414,
+     "lon": 12.490386
+    },
+    {
+     "lat": 41.888459,
+     "lon": 12.490402
+    },
+    {
+     "lat": 41.8885,
+     "lon": 12.490419
+    },
+    {
+     "lat": 41.888533,
+     "lon": 12.490438
+    },
+    {
+     "lat": 41.888581,
+     "lon": 12.490476
+    },
+    {
+     "lat": 41.888615,
+     "lon": 12.490509
+    },
+    {
+     "lat": 41.888645,
+     "lon": 12.490546
+    },
+    {
+     "lat": 41.88889,
+     "lon": 12.490869
+    },
+    {
+     "lat": 41.888931,
+     "lon": 12.490931
+    },
+    {
+     "lat": 41.888965,
+     "lon": 12.490986
+    },
+    {
+     "lat": 41.888996,
+     "lon": 12.49104
+    },
+    {
+     "lat": 41.889026,
+     "lon": 12.491107
+    },
+    {
+     "lat": 41.889059,
+     "lon": 12.491193
+    },
+    {
+     "lat": 41.889088,
+     "lon": 12.491277
+    },
+    {
+     "lat": 41.889113,
+     "lon": 12.491373
+    },
+    {
+     "lat": 41.889133,
+     "lon": 12.49146
+    },
+    {
+     "lat": 41.889153,
+     "lon": 12.491559
+    },
+    {
+     "lat": 41.889168,
+     "lon": 12.49165
+    },
+    {
+     "lat": 41.889178,
+     "lon": 12.491749
+    },
+    {
+     "lat": 41.889183,
+     "lon": 12.491815
+    },
+    {
+     "lat": 41.889183,
+     "lon": 12.4919
+    },
+    {
+     "lat": 41.889169,
+     "lon": 12.492597
+    },
+    {
+     "lat": 41.889164,
+     "lon": 12.492766
+    },
+    {
+     "lat": 41.889165,
+     "lon": 12.492926
+    },
+    {
+     "lat": 41.889145,
+     "lon": 12.493038
+    },
+    {
+     "lat": 41.889138,
+     "lon": 12.493121
+    },
+    {
+     "lat": 41.889133,
+     "lon": 12.493193
+    },
+    {
+     "lat": 41.88912,
+     "lon": 12.493416
+    },
+    {
+     "lat": 41.889114,
+     "lon": 12.493475
+    },
+    {
+     "lat": 41.889109,
+     "lon": 12.493503
+    }
+   ]
+  }
+ },
+ "walkRoute": {
+  "route": {
+   "_0": [
+    {
+     "lat": 41.8906,
+     "lon": 12.49105
+    },
+    {
+     "lat": 41.8901,
+     "lon": 12.4909
+    },
+    {
+     "lat": 41.8896,
+     "lon": 12.49075
+    },
+    {
+     "lat": 41.888692,
+     "lon": 12.490317
+    },
+    {
+     "lat": 41.886649,
+     "lon": 12.48963
+    },
+    {
+     "lat": 41.884606,
+     "lon": 12.488942
+    },
+    {
+     "lat": 41.884817,
+     "lon": 12.489435
+    },
+    {
+     "lat": 41.885643,
+     "lon": 12.488044
+    },
+    {
+     "lat": 41.886815,
+     "lon": 12.485905
+    },
+    {
+     "lat": 41.888244,
+     "lon": 12.483319
+    },
+    {
+     "lat": 41.8876,
+     "lon": 12.4825
+    },
+    {
+     "lat": 41.88805,
+     "lon": 12.48195
+    },
+    {
+     "lat": 41.8883,
+     "lon": 12.4814
+    },
+    {
+     "lat": 41.8887,
+     "lon": 12.4811
+    },
+    {
+     "lat": 41.888629,
+     "lon": 12.48034
+    },
+    {
+     "lat": 41.889478,
+     "lon": 12.480072
+    },
+    {
+     "lat": 41.890474,
+     "lon": 12.47945
+    },
+    {
+     "lat": 41.891283,
+     "lon": 12.478457
+    },
+    {
+     "lat": 41.8914,
+     "lon": 12.47835
+    },
+    {
+     "lat": 41.89095,
+     "lon": 12.478
+    },
+    {
+     "lat": 41.8906,
+     "lon": 12.4777
+    },
+    {
+     "lat": 41.89044,
+     "lon": 12.47755
+    },
+    {
+     "lat": 41.8904,
+     "lon": 12.4774
+    },
+    {
+     "lat": 41.89,
+     "lon": 12.4774
+    },
+    {
+     "lat": 41.88962,
+     "lon": 12.47716
+    },
+    {
+     "lat": 41.88945,
+     "lon": 12.477
+    }
+   ]
+  }
+ },
+ "topics": [
+  "history",
+  "architecture",
+  "archaeology"
+ ],
+ "modeTags": [
+  "personal",
+  "family"
+ ],
+ "placeCount": 21,
+ "totalAudioDuration": 3895.3,
+ "created": "2026-11-29T08:51:47Z",
+ "files": {
+  "ambient.json": "637fbc260825cde6d2a9cfcee16c62615075043c52331282f43c181f199f530b",
+  "audio/cues/ahead.m4a": "f03c93b4bb470bbca9fe2257902676baaae882a80f8192165144148371e1f3ba",
+  "audio/cues/behind.m4a": "4f5384c78af63fc07cef64bfad8314c7abbc83b6ab9cd15ff62be0b0e1dcfb00",
+  "audio/cues/left.m4a": "9609f9b73452f81aefa0982d76759bf3a1c7f5cf7ee2e1e8caa4a5f6fdfe452c",
+  "audio/cues/right.m4a": "354dbaa76611a0a5579a683f9de495db712ec84aebc90da2e3cf390873c5a640",
+  "audio/it-rom-ambient-ten-minutes-en_l.m4a": "72c12e91c90726662f8a1b3ddc1fb39e6b97f2cf991bf88d43a36d4f6eb15d9e",
+  "audio/it-rom-ambient-tiber-en_l.m4a": "acdd164254095c01947ccc04c3ce707c3c8aae0142b7d738098640adfce6228b",
+  "audio/it-rom-arch-of-constantine-en_l.m4a": "63a7be3688f7699021142196b08af909f0d3b15aa58b9943e3527b92a809c12f",
+  "audio/it-rom-arch-of-constantine-en_m.m4a": "34bd248e09dd7783e782867c820a880d6155e0e9202fe176cef32d7f5f98a358",
+  "audio/it-rom-arch-of-constantine-en_s.m4a": "20355090ac4446176a9c8c3d70f8f5437d1b0a2e6cc4fd6d656fc529e281c7db",
+  "audio/it-rom-bridge-vittorio-emanuele-ii-en_l.m4a": "3a05869a0bf26f29552f335d3a6b0de1120e26941d6a3302df1713107d2bae5a",
+  "audio/it-rom-bridge-vittorio-emanuele-ii-en_m.m4a": "08967db28102319c7d33ad442f8085a4620fdaa01a19722ecbf691931ec9b2ea",
+  "audio/it-rom-bridge-vittorio-emanuele-ii-en_s.m4a": "1b9fc94ea7bec9a8f08a02fb6e522c2b3506300e2d9473b9f284111791c5116f",
+  "audio/it-rom-castel-sant-angelo-en_l.m4a": "5b42f904ae3dcd18bbe03a5e0dd81c4a73158401089ba7a65a22ed934f04528a",
+  "audio/it-rom-castel-sant-angelo-en_m.m4a": "e97cb4b788b862233e87962181a037f61cb482d22c73ee6edb43969e20fa7d6f",
+  "audio/it-rom-castel-sant-angelo-en_s.m4a": "e9315704b0214fc832e0fd212fc514920754e7792f3e86829087a3fefbc71455",
+  "audio/it-rom-circus-maximus-en_l.m4a": "05570bbab0930a000609319a0e638bc965e29c96c0647a21d2cae574c4eb50f6",
+  "audio/it-rom-circus-maximus-en_m.m4a": "a64f3a9dc8065f3eeec27471ecc219ff68c936d4ee1e7668a4ec582c66b20275",
+  "audio/it-rom-circus-maximus-en_s.m4a": "6d7b2bc174a31651a3481a470a7d21603ee9b2cb23cf2f20ba27c7208ca4c9dc",
+  "audio/it-rom-colosseum-en_l.m4a": "f33b7786fb6907f13f0d0b93357fea0cd4e7d9da152d5567c0b866347d43f668",
+  "audio/it-rom-colosseum-en_m.m4a": "40bd4c5b5c0eb91349dfdbef65be3b269fde7b700b906b7dced96b4a506be7d4",
+  "audio/it-rom-colosseum-en_s.m4a": "e278e7b40041e6312c60a39902f7e5228a377a1bb0be912f671e31d3755879cf",
+  "audio/it-rom-ospedale-di-santo-spirito-in-sassia-en_l.m4a": "9bee6eb32a80065d2037fd9fec5154f9bec31ce8603d9440bbae2a4bcaa6e6a1",
+  "audio/it-rom-ospedale-di-santo-spirito-in-sassia-en_m.m4a": "5509a773f2e8925e2c9540589d3a7a3b1e91ca88729903f9481d34220ce6efda",
+  "audio/it-rom-ospedale-di-santo-spirito-in-sassia-en_s.m4a": "6f1db6f41f75a4111c4189c653171c312368e27f716c6a5f2a407a7778fbeced",
+  "audio/it-rom-palace-of-justice-en_l.m4a": "411536fb7f12513b15dc1f78c1ebe4c0b98e46035372c399a499553ea6a89e18",
+  "audio/it-rom-palace-of-justice-en_m.m4a": "a012bc21fd3da819cf853fcc8b8d13fc1e40c82a64e3e71cd05509f91ea92141",
+  "audio/it-rom-palace-of-justice-en_s.m4a": "b1835c7c57c95a884954d76674cd5ac40471f3dab73917a57492176cad8bbf83",
+  "audio/it-rom-palatine-hill-en_l.m4a": "b897fc024c47cac7a87e07f5d0cf68016bc740508fd3de6292e1155310be5382",
+  "audio/it-rom-palatine-hill-en_m.m4a": "64651a8fba6fc8e6112dab41d720ff7c977c7c92bd90bd00fe5ad34f1b76afc6",
+  "audio/it-rom-palatine-hill-en_s.m4a": "213968f11c79cc629c6e898e3cd40f2ed608199dbd13501773a41229a18e2d32",
+  "audio/it-rom-palazzo-salviati-en_l.m4a": "67c5bb92b50d199e39974523e5e1ff3f16f5f36a8fd895cbb5369be1c4c517d5",
+  "audio/it-rom-palazzo-salviati-en_m.m4a": "56181ef2e38ab3c23bc46f09701eccf2ed4c51c3aedabe0f21c25c39e9bf6a54",
+  "audio/it-rom-palazzo-salviati-en_s.m4a": "26329d5100e869c8bed8aa4973c3360cb8d0a1d071ea0542c363b282b3b1a511",
+  "audio/it-rom-pons-aemilius-en_l.m4a": "bdd32b5c238ed2a58355f5dc768e04e952da24c3759fe470e06314af8719c3a7",
+  "audio/it-rom-pons-aemilius-en_m.m4a": "88a180763076c0f53db9a1f2f03c72700fe0d8acc5d1c658d8acb86ec625338f",
+  "audio/it-rom-pons-aemilius-en_s.m4a": "15aa272ab9c47db118d67fab852330583db2d2aa2fb602efdb569dfa553e20bf",
+  "audio/it-rom-pons-cestius-en_l.m4a": "f842787702e2e1f025ce532b0353c1ee5f84894cc1d81c4fb8e6baa55ece7687",
+  "audio/it-rom-pons-cestius-en_m.m4a": "15f9fc1ae9a346d73f4b1f562a4de68395bb54b40cae731f89749deaafd97d5f",
+  "audio/it-rom-pons-cestius-en_s.m4a": "cd4fd08201721bc155f07fb1dcaa2ed12592585924687585533e5c6da6226d07",
+  "audio/it-rom-ponte-giuseppe-mazzini-en_l.m4a": "4bb680afad96497ad4edb667353d2ea558f58421ade2e293a8f2ffc934689d6d",
+  "audio/it-rom-ponte-giuseppe-mazzini-en_m.m4a": "6d087244aa6ef8caf51b129cbf2b5219ad1d83c7b7684175c5732308dec6258b",
+  "audio/it-rom-ponte-giuseppe-mazzini-en_s.m4a": "9755eb70f51eb7ef6755d11bb1d09aa4b40f76c423b8edabd673e24ae2656f79",
+  "audio/it-rom-ponte-sisto-en_l.m4a": "a32f0d541ff759e4ef81e052b2c83ffc8c2c4bcccfbf68802f493385b9651b3a",
+  "audio/it-rom-ponte-sisto-en_m.m4a": "a3ac8144df862a27d44a272adf4aa699d97fa36e81411266cb40c6ca666cc556",
+  "audio/it-rom-ponte-sisto-en_s.m4a": "b4e24bb447d8aeedd464677cf58bf9b66e0341d0f6cde3065d868dfcf8070570",
+  "audio/it-rom-san-nicola-in-carcere-en_l.m4a": "a0ddc289aa1f291fe06986ecc80affd46b38ba36707a5953052267496e51f18b",
+  "audio/it-rom-san-nicola-in-carcere-en_m.m4a": "b327b0ab93486226eee33edf9f34d58346cb3366d918454e5d232edccdfab9c3",
+  "audio/it-rom-san-nicola-in-carcere-en_s.m4a": "c656128894d21825fdedc508ba0a51b3ed998c23cc93f9232680a9470bfd714a",
+  "audio/it-rom-santa-maria-in-cosmedin-en_l.m4a": "b8b42dff293c602eb4ffb3876a21910c2b101ab1434f9cf6456e0b62d9836e9d",
+  "audio/it-rom-santa-maria-in-cosmedin-en_m.m4a": "63392e4e1708768c5504f46fd92ced65107d541be741b398dd14efe32943307f",
+  "audio/it-rom-santa-maria-in-cosmedin-en_s.m4a": "3aa4bf3667cae3ca62c1e3775568601d190df317ef61466e07ef1d6517deba32",
+  "audio/it-rom-temple-of-hercules-victor-en_l.m4a": "fd7a125a33f4f83d6f3ee2e72bd635d169b04f1ca6f9af7a6c7586c7ad3700d9",
+  "audio/it-rom-temple-of-hercules-victor-en_m.m4a": "be1043b05f8685af604d653002a339715186594207fbb395e0584e784f7ab080",
+  "audio/it-rom-temple-of-hercules-victor-en_s.m4a": "2e07f622d377686c10dc2ba9a330d7a767e0762cbb7b4f86d97f3b1ba799f3a4",
+  "audio/it-rom-temple-of-portunus-en_l.m4a": "f86f6f5c05ab2a79d5b02e819fe50239aa65b1a3b799d69fc946e485f5da54a9",
+  "audio/it-rom-temple-of-portunus-en_m.m4a": "13867b95a6cfa3213658bbbbd518b6a288bf40cd195dd9f20eafc3d829c065bb",
+  "audio/it-rom-temple-of-portunus-en_s.m4a": "eb4011b49f0d0fc78cb09365c7c01f7cece4e1b4172586bd3715d70043043224",
+  "audio/it-rom-theatre-of-marcellus-en_l.m4a": "f31561d42d5c38f3ea2bad3c78400b91c71f073f9e671680e4cfd67eeee5bda0",
+  "audio/it-rom-theatre-of-marcellus-en_m.m4a": "7740aaeb89b40994c4be404374a91843f9fe0ff1ca5297cd49de85d196c6b786",
+  "audio/it-rom-theatre-of-marcellus-en_s.m4a": "53a486b35310aff60c3200ed7106f94b8d857c9d64065e5c7221a57923a4aed4",
+  "audio/it-rom-tiber-island-en_l.m4a": "e6fa9541988b847483eebc3d59e5d3eb41adc963c5736a8025386a719e8552c8",
+  "audio/it-rom-tiber-island-en_m.m4a": "e6ce2ba97deefca869686bdd244f420bfaee29ef929564874e2c72e1cae7e409",
+  "audio/it-rom-tiber-island-en_s.m4a": "c9c8d31c0faa93fed95af82b808aed5b547879ac182c136e8d7127cb592c0e93",
+  "audio/it-rom-via-della-conciliazione-en_l.m4a": "e51a8356107fc5fcb44e07184f735e527985e70abb6cc2232e9c11bdd020b853",
+  "audio/it-rom-via-della-conciliazione-en_m.m4a": "682c490c576c2cf68d9e89acadffad87455c79fffc4e2d2d9114552026e6ca82",
+  "audio/it-rom-via-della-conciliazione-en_s.m4a": "73ba3bc39064610d4f6c174adcef7107b852fd8b1b50258fc730a4f705388ede",
+  "audio/it-rom-villa-farnesina-en_l.m4a": "085942943d9531388e3331ceaf0e1b9b3c24618b1343d9b95c11adec861807f0",
+  "audio/it-rom-villa-farnesina-en_m.m4a": "e569616e2f7920e2f014225754b50a657160669f33399e0304a867528b44586a",
+  "audio/it-rom-villa-farnesina-en_s.m4a": "b524911f91c4b60cd0dd5969487a4596dad0b8c9419acfb579fd98fb1181ec08",
+  "cues.json": "67f15ef94d1adb9eb86d75c000f1b4da226b5b00103555ce9355848f66eb2bd1",
+  "photos/it-rom-arch-of-constantine-now.jpg": "ba3ebde342e83dfe7b581bcb3621a3e4870b9c19a2b83c75e84c142999d732e1",
+  "photos/it-rom-bridge-vittorio-emanuele-ii-now.jpg": "16203e2656ac71a3928e71ff2894e66bf16fde29d8e66e1548d6f19ca6875d64",
+  "photos/it-rom-castel-sant-angelo-now.jpg": "d0baf8c046fe0e39f29152186b33747e4a6554a8e9441fa8f4f9f5499f5b639b",
+  "photos/it-rom-circus-maximus-now.jpg": "7175403dc8d3726d4e50fb120b546f32743d5a23f459bb17f429f7af338cd4ed",
+  "photos/it-rom-colosseum-now.jpg": "a0f8075e854bb4d2c2d934ced2a144b5cac696f81dcc8a74ffe846805f46047e",
+  "photos/it-rom-ospedale-di-santo-spirito-in-sassia-now.jpg": "e9a709ca04716e3e7a69c7a61fa973896630a36f1036e18cf50e826ff0eb8876",
+  "photos/it-rom-ospedale-di-santo-spirito-in-sassia-then.jpg": "381ed684c2fa333a9ce8c0c750badd4a69be894a6d0a6a9e064040c0891a79b7",
+  "photos/it-rom-palace-of-justice-now.jpg": "ad86ba7d38070b15996d2c3c72f0c577ad1afb1c1be40957bcefc9c86e13e763",
+  "photos/it-rom-palatine-hill-now.jpg": "ddf3f1ea3c3fb96443a91927f17b81784640d2f12ec2fc313fae836ae0716e2e",
+  "photos/it-rom-palazzo-salviati-now.jpg": "1e70439f493097ad4f82bc566381b02c5283e4c423e188caab0e230d659c957d",
+  "photos/it-rom-palazzo-salviati-then.jpg": "d509e2fb59f313b3b9bc52d832d53becc0477d8322b13d5d949318e85ffcfb82",
+  "photos/it-rom-pons-aemilius-now.jpg": "d4a46123de995b099d8d715fde9d1a30c9b99f1a62510a8d8881b8ad5d76e4a2",
+  "photos/it-rom-pons-aemilius-then.jpg": "733d990b33cf165b509ffd36b19547dea76e3ffaeeb59415bf3aece8e50df765",
+  "photos/it-rom-pons-cestius-now.jpg": "96fb4408dd917c0a176fc181c83b4986a0d38f677920f30f91e7c6bf03230a13",
+  "photos/it-rom-ponte-giuseppe-mazzini-now.jpg": "fccdf669fc767a8ddfa928e8957d81cead6cd53ae1acecb27f1c64675b779f45",
+  "photos/it-rom-ponte-sisto-now.jpg": "1c880fb4c13087274c3bec301329998de3417d8175ccb808f9254d37e17ef367",
+  "photos/it-rom-ponte-sisto-then.jpg": "7b34207b6698dc44c91326734dfce581a5756b0d1d86e9d443680470979c3a88",
+  "photos/it-rom-san-nicola-in-carcere-now.jpg": "0ae3fbf499053fae5f5f0865e9143eab62adf9de62d0650f039bffee8e1b3906",
+  "photos/it-rom-santa-maria-in-cosmedin-now.jpg": "6f5579e65ec45f8be961d0fb80015b01a39fb13df6a9a175f0d14a0199013229",
+  "photos/it-rom-temple-of-hercules-victor-now.jpg": "3f150e5b7dba7b2205dc4d7cdbad8728c6211e05d0eec24f3bd8879ebf19f8d0",
+  "photos/it-rom-temple-of-portunus-now.jpg": "4e767addf7e384b8ef7e135be1ff65bc4317f135419eb685221ec7cf20198238",
+  "photos/it-rom-theatre-of-marcellus-now.jpg": "b625b55bc2446887104521403f7c0d6fecd6df248f494682b04d2f88197a4328",
+  "photos/it-rom-tiber-island-now.jpg": "e0933973de4ef39f164c7b00dbd7123ec5bb261e852677dc0f602abf80013803",
+  "photos/it-rom-via-della-conciliazione-now.jpg": "ca06233855e14a2eedc3447fe586c4b1a49a2369683864b797b1607366bb38b7",
+  "photos/it-rom-villa-farnesina-now.jpg": "3076b9d162c94c923acc88ec260d6d106fb41d93c4d44f4abfc63763c6b8aa96",
+  "places.json": "4b811760b4587898d439902f3cacdc393f78429a15521af4c458736a9f682f8f",
+  "sources.json": "bdc1bb639918e787e27479e1f4d18c7f022eea8373b31e1c522fdc36f406b66e",
+  "stories.json": "55b068b2b8d5d800eb291cee7eab5a63091e0944ef84d56e8b88fd5198721936"
+ }
+}
