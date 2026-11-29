@@ -26,6 +26,19 @@
       "zipURL": "packs/barcelona-demo.zip",
       "baseURL": "packs/barcelona-demo/",
       "demoWalkURL": "packs/barcelona-demo.walk.gpx"
+    },
+    {
+      "demoRouteURL": "packs/madrid-demo.route.gpx",
+      "id": "madrid-demo",
+      "title": "Madrid: Gran V\u00eda to the Prado",
+      "version": 1,
+      "language": "en",
+      "areaSummary": "Gran V\u00eda to the Prado",
+      "downloadBytes": 47400933,
+      "streamBytes": 201959,
+      "zipURL": "packs/madrid-demo.zip",
+      "baseURL": "packs/madrid-demo/",
+      "demoWalkURL": "packs/madrid-demo.walk.gpx"
     }
   ]
 }

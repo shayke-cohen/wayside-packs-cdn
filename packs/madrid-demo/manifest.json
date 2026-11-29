@@ -1,0 +1,1367 @@
+{
+ "formatVersion": 1,
+ "id": "madrid-demo",
+ "title": "Madrid: Gran Vía to the Prado",
+ "version": 1,
+ "language": "en",
+ "area": {
+  "route": {
+   "_0": [
+    {
+     "lat": 40.423123,
+     "lon": -3.711092
+    },
+    {
+     "lat": 40.423113,
+     "lon": -3.711081
+    },
+    {
+     "lat": 40.423105,
+     "lon": -3.711071
+    },
+    {
+     "lat": 40.422697,
+     "lon": -3.710812
+    },
+    {
+     "lat": 40.422493,
+     "lon": -3.710667
+    },
+    {
+     "lat": 40.422497,
+     "lon": -3.710606
+    },
+    {
+     "lat": 40.422498,
+     "lon": -3.710554
+    },
+    {
+     "lat": 40.422491,
+     "lon": -3.710538
+    },
+    {
+     "lat": 40.422155,
+     "lon": -3.709523
+    },
+    {
+     "lat": 40.422137,
+     "lon": -3.709432
+    },
+    {
+     "lat": 40.422137,
+     "lon": -3.709362
+    },
+    {
+     "lat": 40.422189,
+     "lon": -3.709362
+    },
+    {
+     "lat": 40.422231,
+     "lon": -3.709361
+    },
+    {
+     "lat": 40.422284,
+     "lon": -3.709359
+    },
+    {
+     "lat": 40.422301,
+     "lon": -3.709353
+    },
+    {
+     "lat": 40.422359,
+     "lon": -3.709217
+    },
+    {
+     "lat": 40.42228,
+     "lon": -3.709091
+    },
+    {
+     "lat": 40.422252,
+     "lon": -3.709046
+    },
+    {
+     "lat": 40.422221,
+     "lon": -3.708997
+    },
+    {
+     "lat": 40.42172,
+     "lon": -3.70821
+    },
+    {
+     "lat": 40.421686,
+     "lon": -3.708154
+    },
+    {
+     "lat": 40.421648,
+     "lon": -3.708094
+    },
+    {
+     "lat": 40.421579,
+     "lon": -3.707986
+    },
+    {
+     "lat": 40.421547,
+     "lon": -3.707935
+    },
+    {
+     "lat": 40.421473,
+     "lon": -3.707822
+    },
+    {
+     "lat": 40.421393,
+     "lon": -3.707697
+    },
+    {
+     "lat": 40.421358,
+     "lon": -3.707644
+    },
+    {
+     "lat": 40.421321,
+     "lon": -3.707585
+    },
+    {
+     "lat": 40.421185,
+     "lon": -3.707369
+    },
+    {
+     "lat": 40.421064,
+     "lon": -3.707179
+    },
+    {
+     "lat": 40.421047,
+     "lon": -3.707151
+    },
+    {
+     "lat": 40.420994,
+     "lon": -3.707067
+    },
+    {
+     "lat": 40.420963,
+     "lon": -3.707019
+    },
+    {
+     "lat": 40.420886,
+     "lon": -3.706896
+    },
+    {
+     "lat": 40.420809,
+     "lon": -3.706776
+    },
+    {
+     "lat": 40.42058,
+     "lon": -3.706417
+    },
+    {
+     "lat": 40.420556,
+     "lon": -3.706379
+    },
+    {
+     "lat": 40.420517,
+     "lon": -3.706316
+    },
+    {
+     "lat": 40.42048,
+     "lon": -3.706259
+    },
+    {
+     "lat": 40.420415,
+     "lon": -3.706154
+    },
+    {
+     "lat": 40.420321,
+     "lon": -3.706101
+    },
+    {
+     "lat": 40.420282,
+     "lon": -3.706016
+    },
+    {
+     "lat": 40.420262,
+     "lon": -3.705956
+    },
+    {
+     "lat": 40.420249,
+     "lon": -3.705902
+    },
+    {
+     "lat": 40.420238,
+     "lon": -3.705832
+    },
+    {
+     "lat": 40.420233,
+     "lon": -3.705766
+    },
+    {
+     "lat": 40.420233,
+     "lon": -3.705687
+    },
+    {
+     "lat": 40.42024,
+     "lon": -3.705629
+    },
+    {
+     "lat": 40.420251,
+     "lon": -3.705536
+    },
+    {
+     "lat": 40.420282,
+     "lon": -3.705461
+    },
+    {
+     "lat": 40.420277,
+     "lon": -3.705382
+    },
+    {
+     "lat": 40.420263,
+     "lon": -3.705165
+    },
+    {
+     "lat": 40.420246,
+     "lon": -3.704923
+    },
+    {
+     "lat": 40.420239,
+     "lon": -3.704835
+    },
+    {
+     "lat": 40.420235,
+     "lon": -3.704762
+    },
+    {
+     "lat": 40.420231,
+     "lon": -3.704707
+    },
+    {
+     "lat": 40.420227,
+     "lon": -3.704646
+    },
+    {
+     "lat": 40.420186,
+     "lon": -3.704061
+    },
+    {
+     "lat": 40.420177,
+     "lon": -3.703932
+    },
+    {
+     "lat": 40.420167,
+     "lon": -3.703782
+    },
+    {
+     "lat": 40.420161,
+     "lon": -3.703697
+    },
+    {
+     "lat": 40.420155,
+     "lon": -3.703611
+    },
+    {
+     "lat": 40.420146,
+     "lon": -3.703485
+    },
+    {
+     "lat": 40.420133,
+     "lon": -3.703294
+    },
+    {
+     "lat": 40.420119,
+     "lon": -3.703097
+    },
+    {
+     "lat": 40.420114,
+     "lon": -3.703016
+    },
+    {
+     "lat": 40.420108,
+     "lon": -3.702931
+    },
+    {
+     "lat": 40.420099,
+     "lon": -3.702797
+    },
+    {
+     "lat": 40.420095,
+     "lon": -3.702739
+    },
+    {
+     "lat": 40.420091,
+     "lon": -3.70268
+    },
+    {
+     "lat": 40.42007,
+     "lon": -3.702363
+    },
+    {
+     "lat": 40.420061,
+     "lon": -3.702247
+    },
+    {
+     "lat": 40.420057,
+     "lon": -3.70219
+    },
+    {
+     "lat": 40.420053,
+     "lon": -3.702133
+    },
+    {
+     "lat": 40.420048,
+     "lon": -3.702054
+    },
+    {
+     "lat": 40.42002,
+     "lon": -3.701649
+    },
+    {
+     "lat": 40.420019,
+     "lon": -3.701633
+    },
+    {
+     "lat": 40.420014,
+     "lon": -3.701468
+    },
+    {
+     "lat": 40.420007,
+     "lon": -3.701267
+    },
+    {
+     "lat": 40.420007,
+     "lon": -3.701258
+    },
+    {
+     "lat": 40.420003,
+     "lon": -3.701169
+    },
+    {
+     "lat": 40.420001,
+     "lon": -3.70114
+    },
+    {
+     "lat": 40.419987,
+     "lon": -3.700959
+    },
+    {
+     "lat": 40.419965,
+     "lon": -3.700752
+    },
+    {
+     "lat": 40.419945,
+     "lon": -3.7006
+    },
+    {
+     "lat": 40.419936,
+     "lon": -3.700537
+    },
+    {
+     "lat": 40.419916,
+     "lon": -3.70041
+    },
+    {
+     "lat": 40.419887,
+     "lon": -3.700253
+    },
+    {
+     "lat": 40.41986,
+     "lon": -3.700118
+    },
+    {
+     "lat": 40.419828,
+     "lon": -3.699979
+    },
+    {
+     "lat": 40.419748,
+     "lon": -3.699676
+    },
+    {
+     "lat": 40.419707,
+     "lon": -3.699532
+    },
+    {
+     "lat": 40.419687,
+     "lon": -3.699464
+    },
+    {
+     "lat": 40.419667,
+     "lon": -3.699395
+    },
+    {
+     "lat": 40.419635,
+     "lon": -3.699282
+    },
+    {
+     "lat": 40.419422,
+     "lon": -3.69854
+    },
+    {
+     "lat": 40.419368,
+     "lon": -3.698352
+    },
+    {
+     "lat": 40.419318,
+     "lon": -3.698178
+    },
+    {
+     "lat": 40.419109,
+     "lon": -3.697447
+    },
+    {
+     "lat": 40.419006,
+     "lon": -3.697086
+    },
+    {
+     "lat": 40.418995,
+     "lon": -3.697048
+    },
+    {
+     "lat": 40.418988,
+     "lon": -3.697027
+    },
+    {
+     "lat": 40.418972,
+     "lon": -3.696962
+    },
+    {
+     "lat": 40.418938,
+     "lon": -3.696898
+    },
+    {
+     "lat": 40.418922,
+     "lon": -3.696869
+    },
+    {
+     "lat": 40.41881,
+     "lon": -3.696645
+    },
+    {
+     "lat": 40.41879,
+     "lon": -3.696606
+    },
+    {
+     "lat": 40.418767,
+     "lon": -3.69656
+    },
+    {
+     "lat": 40.418701,
+     "lon": -3.696448
+    },
+    {
+     "lat": 40.41875,
+     "lon": -3.696281
+    },
+    {
+     "lat": 40.418789,
+     "lon": -3.696107
+    },
+    {
+     "lat": 40.418846,
+     "lon": -3.695839
+    },
+    {
+     "lat": 40.418884,
+     "lon": -3.695642
+    },
+    {
+     "lat": 40.418892,
+     "lon": -3.695603
+    },
+    {
+     "lat": 40.418909,
+     "lon": -3.695517
+    },
+    {
+     "lat": 40.418932,
+     "lon": -3.695406
+    },
+    {
+     "lat": 40.418936,
+     "lon": -3.695387
+    },
+    {
+     "lat": 40.41895,
+     "lon": -3.69532
+    },
+    {
+     "lat": 40.419049,
+     "lon": -3.694785
+    },
+    {
+     "lat": 40.419111,
+     "lon": -3.694435
+    },
+    {
+     "lat": 40.419135,
+     "lon": -3.694305
+    },
+    {
+     "lat": 40.419154,
+     "lon": -3.694192
+    },
+    {
+     "lat": 40.419163,
+     "lon": -3.694106
+    },
+    {
+     "lat": 40.419163,
+     "lon": -3.6941
+    },
+    {
+     "lat": 40.419163,
+     "lon": -3.694074
+    },
+    {
+     "lat": 40.419164,
+     "lon": -3.693994
+    },
+    {
+     "lat": 40.419159,
+     "lon": -3.693934
+    },
+    {
+     "lat": 40.419157,
+     "lon": -3.693897
+    },
+    {
+     "lat": 40.419149,
+     "lon": -3.693841
+    },
+    {
+     "lat": 40.419144,
+     "lon": -3.693815
+    },
+    {
+     "lat": 40.419135,
+     "lon": -3.69376
+    },
+    {
+     "lat": 40.419122,
+     "lon": -3.693652
+    },
+    {
+     "lat": 40.419104,
+     "lon": -3.693439
+    },
+    {
+     "lat": 40.419095,
+     "lon": -3.693282
+    },
+    {
+     "lat": 40.419094,
+     "lon": -3.693151
+    },
+    {
+     "lat": 40.419101,
+     "lon": -3.693038
+    },
+    {
+     "lat": 40.419118,
+     "lon": -3.692951
+    },
+    {
+     "lat": 40.419166,
+     "lon": -3.692826
+    },
+    {
+     "lat": 40.419282,
+     "lon": -3.692593
+    },
+    {
+     "lat": 40.419384,
+     "lon": -3.692415
+    },
+    {
+     "lat": 40.419409,
+     "lon": -3.692316
+    },
+    {
+     "lat": 40.41946,
+     "lon": -3.692073
+    },
+    {
+     "lat": 40.419471,
+     "lon": -3.692009
+    },
+    {
+     "lat": 40.419681,
+     "lon": -3.690495
+    },
+    {
+     "lat": 40.419741,
+     "lon": -3.690085
+    },
+    {
+     "lat": 40.419811,
+     "lon": -3.689604
+    },
+    {
+     "lat": 40.419822,
+     "lon": -3.689537
+    },
+    {
+     "lat": 40.419826,
+     "lon": -3.689352
+    },
+    {
+     "lat": 40.419796,
+     "lon": -3.689156
+    },
+    {
+     "lat": 40.419729,
+     "lon": -3.689092
+    },
+    {
+     "lat": 40.419678,
+     "lon": -3.689018
+    },
+    {
+     "lat": 40.419644,
+     "lon": -3.688946
+    },
+    {
+     "lat": 40.419618,
+     "lon": -3.688858
+    },
+    {
+     "lat": 40.419497,
+     "lon": -3.688825
+    },
+    {
+     "lat": 40.419387,
+     "lon": -3.688829
+    },
+    {
+     "lat": 40.419349,
+     "lon": -3.68883
+    },
+    {
+     "lat": 40.418982,
+     "lon": -3.688857
+    },
+    {
+     "lat": 40.4188,
+     "lon": -3.688869
+    },
+    {
+     "lat": 40.418151,
+     "lon": -3.68893
+    },
+    {
+     "lat": 40.41804,
+     "lon": -3.688942
+    },
+    {
+     "lat": 40.418013,
+     "lon": -3.688945
+    },
+    {
+     "lat": 40.41736,
+     "lon": -3.688989
+    },
+    {
+     "lat": 40.416873,
+     "lon": -3.689033
+    },
+    {
+     "lat": 40.416867,
+     "lon": -3.689033
+    },
+    {
+     "lat": 40.416589,
+     "lon": -3.689051
+    },
+    {
+     "lat": 40.416634,
+     "lon": -3.689178
+    },
+    {
+     "lat": 40.416632,
+     "lon": -3.689225
+    },
+    {
+     "lat": 40.416551,
+     "lon": -3.690465
+    },
+    {
+     "lat": 40.416484,
+     "lon": -3.691508
+    },
+    {
+     "lat": 40.416454,
+     "lon": -3.691979
+    },
+    {
+     "lat": 40.416395,
+     "lon": -3.692083
+    },
+    {
+     "lat": 40.416387,
+     "lon": -3.692096
+    },
+    {
+     "lat": 40.416335,
+     "lon": -3.692177
+    },
+    {
+     "lat": 40.41621,
+     "lon": -3.692263
+    },
+    {
+     "lat": 40.416166,
+     "lon": -3.692288
+    },
+    {
+     "lat": 40.41611,
+     "lon": -3.692329
+    },
+    {
+     "lat": 40.41605,
+     "lon": -3.692388
+    },
+    {
+     "lat": 40.416001,
+     "lon": -3.692458
+    },
+    {
+     "lat": 40.415953,
+     "lon": -3.692547
+    },
+    {
+     "lat": 40.415917,
+     "lon": -3.692627
+    },
+    {
+     "lat": 40.415894,
+     "lon": -3.692717
+    },
+    {
+     "lat": 40.415878,
+     "lon": -3.692811
+    },
+    {
+     "lat": 40.415849,
+     "lon": -3.692978
+    },
+    {
+     "lat": 40.415804,
+     "lon": -3.693349
+    },
+    {
+     "lat": 40.415799,
+     "lon": -3.693393
+    },
+    {
+     "lat": 40.415718,
+     "lon": -3.693622
+    },
+    {
+     "lat": 40.415688,
+     "lon": -3.693729
+    },
+    {
+     "lat": 40.415632,
+     "lon": -3.693861
+    },
+    {
+     "lat": 40.415543,
+     "lon": -3.694059
+    },
+    {
+     "lat": 40.415503,
+     "lon": -3.69422
+    },
+    {
+     "lat": 40.415459,
+     "lon": -3.69429
+    },
+    {
+     "lat": 40.415424,
+     "lon": -3.694333
+    },
+    {
+     "lat": 40.415381,
+     "lon": -3.694389
+    },
+    {
+     "lat": 40.415331,
+     "lon": -3.694421
+    },
+    {
+     "lat": 40.415294,
+     "lon": -3.694444
+    },
+    {
+     "lat": 40.415244,
+     "lon": -3.694448
+    },
+    {
+     "lat": 40.415195,
+     "lon": -3.694437
+    },
+    {
+     "lat": 40.415148,
+     "lon": -3.694412
+    },
+    {
+     "lat": 40.414782,
+     "lon": -3.694305
+    },
+    {
+     "lat": 40.414649,
+     "lon": -3.694251
+    },
+    {
+     "lat": 40.41462,
+     "lon": -3.694239
+    },
+    {
+     "lat": 40.414457,
+     "lon": -3.694168
+    },
+    {
+     "lat": 40.413922,
+     "lon": -3.693933
+    },
+    {
+     "lat": 40.413649,
+     "lon": -3.693823
+    },
+    {
+     "lat": 40.413099,
+     "lon": -3.693602
+    },
+    {
+     "lat": 40.413057,
+     "lon": -3.693586
+    },
+    {
+     "lat": 40.412904,
+     "lon": -3.693531
+    },
+    {
+     "lat": 40.412806,
+     "lon": -3.693493
+    },
+    {
+     "lat": 40.412604,
+     "lon": -3.69342
+    },
+    {
+     "lat": 40.412458,
+     "lon": -3.69335
+    },
+    {
+     "lat": 40.412294,
+     "lon": -3.693301
+    },
+    {
+     "lat": 40.411492,
+     "lon": -3.693044
+    },
+    {
+     "lat": 40.411416,
+     "lon": -3.69302
+    },
+    {
+     "lat": 40.410882,
+     "lon": -3.692839
+    },
+    {
+     "lat": 40.410797,
+     "lon": -3.692809
+    },
+    {
+     "lat": 40.409855,
+     "lon": -3.692498
+    },
+    {
+     "lat": 40.40975,
+     "lon": -3.692459
+    },
+    {
+     "lat": 40.40967,
+     "lon": -3.692434
+    },
+    {
+     "lat": 40.40935,
+     "lon": -3.69234
+    },
+    {
+     "lat": 40.409289,
+     "lon": -3.692328
+    },
+    {
+     "lat": 40.409168,
+     "lon": -3.6923
+    },
+    {
+     "lat": 40.409065,
+     "lon": -3.692275
+    },
+    {
+     "lat": 40.409003,
+     "lon": -3.692293
+    },
+    {
+     "lat": 40.408927,
+     "lon": -3.692323
+    },
+    {
+     "lat": 40.408865,
+     "lon": -3.692379
+    },
+    {
+     "lat": 40.408802,
+     "lon": -3.692411
+    },
+    {
+     "lat": 40.408737,
+     "lon": -3.692427
+    },
+    {
+     "lat": 40.408637,
+     "lon": -3.692394
+    },
+    {
+     "lat": 40.408562,
+     "lon": -3.692366
+    },
+    {
+     "lat": 40.408505,
+     "lon": -3.692312
+    },
+    {
+     "lat": 40.40846,
+     "lon": -3.692246
+    },
+    {
+     "lat": 40.40843,
+     "lon": -3.692179
+    },
+    {
+     "lat": 40.408403,
+     "lon": -3.692107
+    },
+    {
+     "lat": 40.408392,
+     "lon": -3.692046
+    },
+    {
+     "lat": 40.408385,
+     "lon": -3.69196
+    },
+    {
+     "lat": 40.408352,
+     "lon": -3.691571
+    },
+    {
+     "lat": 40.408343,
+     "lon": -3.691512
+    },
+    {
+     "lat": 40.408302,
+     "lon": -3.691399
+    }
+   ]
+  }
+ },
+ "walkRoute": {
+  "route": {
+   "_0": [
+    {
+     "lat": 40.42418,
+     "lon": -3.713
+    },
+    {
+     "lat": 40.42405,
+     "lon": -3.7121
+    },
+    {
+     "lat": 40.42392,
+     "lon": -3.7116
+    },
+    {
+     "lat": 40.4238,
+     "lon": -3.71118
+    },
+    {
+     "lat": 40.4235,
+     "lon": -3.71085
+    },
+    {
+     "lat": 40.42346,
+     "lon": -3.710548
+    },
+    {
+     "lat": 40.423144,
+     "lon": -3.71005
+    },
+    {
+     "lat": 40.422828,
+     "lon": -3.709551
+    },
+    {
+     "lat": 40.422512,
+     "lon": -3.709052
+    },
+    {
+     "lat": 40.422404,
+     "lon": -3.708881
+    },
+    {
+     "lat": 40.421872,
+     "lon": -3.708044
+    },
+    {
+     "lat": 40.421731,
+     "lon": -3.70782
+    },
+    {
+     "lat": 40.421624,
+     "lon": -3.707654
+    },
+    {
+     "lat": 40.421509,
+     "lon": -3.707477
+    },
+    {
+     "lat": 40.421337,
+     "lon": -3.707203
+    },
+    {
+     "lat": 40.421216,
+     "lon": -3.707013
+    },
+    {
+     "lat": 40.421115,
+     "lon": -3.706853
+    },
+    {
+     "lat": 40.42096,
+     "lon": -3.706609
+    },
+    {
+     "lat": 40.420732,
+     "lon": -3.70625
+    },
+    {
+     "lat": 40.420632,
+     "lon": -3.706094
+    },
+    {
+     "lat": 40.420534,
+     "lon": -3.705947
+    },
+    {
+     "lat": 40.420433,
+     "lon": -3.705792
+    },
+    {
+     "lat": 40.420475,
+     "lon": -3.705517
+    },
+    {
+     "lat": 40.42046,
+     "lon": -3.705142
+    },
+    {
+     "lat": 40.420443,
+     "lon": -3.704898
+    },
+    {
+     "lat": 40.420428,
+     "lon": -3.704684
+    },
+    {
+     "lat": 40.420383,
+     "lon": -3.704037
+    },
+    {
+     "lat": 40.420364,
+     "lon": -3.703759
+    },
+    {
+     "lat": 40.420343,
+     "lon": -3.703461
+    },
+    {
+     "lat": 40.42033,
+     "lon": -3.70327
+    },
+    {
+     "lat": 40.420316,
+     "lon": -3.703074
+    },
+    {
+     "lat": 40.420296,
+     "lon": -3.702774
+    },
+    {
+     "lat": 40.420267,
+     "lon": -3.702339
+    },
+    {
+     "lat": 40.42025,
+     "lon": -3.702111
+    },
+    {
+     "lat": 40.420217,
+     "lon": -3.701626
+    },
+    {
+     "lat": 40.420204,
+     "lon": -3.701256
+    },
+    {
+     "lat": 40.420183,
+     "lon": -3.700928
+    },
+    {
+     "lat": 40.42016,
+     "lon": -3.700713
+    },
+    {
+     "lat": 40.42013,
+     "lon": -3.700486
+    },
+    {
+     "lat": 40.420079,
+     "lon": -3.70019
+    },
+    {
+     "lat": 40.420016,
+     "lon": -3.699897
+    },
+    {
+     "lat": 40.419934,
+     "lon": -3.699589
+    },
+    {
+     "lat": 40.419872,
+     "lon": -3.699371
+    },
+    {
+     "lat": 40.41982,
+     "lon": -3.699191
+    },
+    {
+     "lat": 40.419607,
+     "lon": -3.698448
+    },
+    {
+     "lat": 40.419553,
+     "lon": -3.69826
+    },
+    {
+     "lat": 40.419503,
+     "lon": -3.698087
+    },
+    {
+     "lat": 40.419294,
+     "lon": -3.697356
+    },
+    {
+     "lat": 40.419191,
+     "lon": -3.696995
+    },
+    {
+     "lat": 40.419099,
+     "lon": -3.696748
+    },
+    {
+     "lat": 40.418975,
+     "lon": -3.696502
+    },
+    {
+     "lat": 40.418979,
+     "lon": -3.696178
+    },
+    {
+     "lat": 40.419037,
+     "lon": -3.695906
+    },
+    {
+     "lat": 40.419075,
+     "lon": -3.695706
+    },
+    {
+     "lat": 40.419123,
+     "lon": -3.695474
+    },
+    {
+     "lat": 40.419241,
+     "lon": -3.694845
+    },
+    {
+     "lat": 40.419303,
+     "lon": -3.694494
+    },
+    {
+     "lat": 40.419327,
+     "lon": -3.694366
+    },
+    {
+     "lat": 40.41975,
+     "lon": -3.69395
+    },
+    {
+     "lat": 40.41985,
+     "lon": -3.6932
+    },
+    {
+     "lat": 40.41985,
+     "lon": -3.69262
+    },
+    {
+     "lat": 40.4196,
+     "lon": -3.69245
+    },
+    {
+     "lat": 40.41905,
+     "lon": -3.69232
+    },
+    {
+     "lat": 40.41835,
+     "lon": -3.69226
+    }
+   ]
+  }
+ },
+ "topics": [
+  "history",
+  "architecture",
+  "art"
+ ],
+ "modeTags": [
+  "personal",
+  "family"
+ ],
+ "placeCount": 25,
+ "totalAudioDuration": 4364.7,
+ "created": "2026-11-28T22:07:11Z",
+ "files": {
+  "ambient.json": "94e9c9b70af2d384ed9dc9722cdd9173e24406c5dfa42d532b5c7008f1e1996d",
+  "audio/cues/ahead.m4a": "75941715b3187628ad38e11cccde02235f88de369daf0cc3324ec561b515e128",
+  "audio/cues/behind.m4a": "6aa7fc322f7cd38c1e123b0ff4beec5fe7bda52dc82fbeca8e5ca21bc2d03913",
+  "audio/cues/left.m4a": "6d894c1b1ebfc8c9a0d41d40de4fea5d2bc6d4e29bf44a32dc0b6a8428839804",
+  "audio/cues/right.m4a": "915e63bb9ebbd3e6c1a0d3c09b8494af9d09e77cd099360f4075793f2ac163c3",
+  "audio/es-mad-ambient-ten-minutes-en_l.m4a": "e973a36985dac20511048ef277f6b31e2bc20a1815796fce38e5ce7386f2f5c5",
+  "audio/es-mad-ambient-three-painters-en_l.m4a": "318aab50b55b7ee19327281d85863c2caf94e717789d75bc55e4ab1c3ea6d123",
+  "audio/es-mad-atocha-station-en_l.m4a": "489c59dba1ee1d3eb9c565e94e79255bdeffd91d42591b7fd041e04345dc822d",
+  "audio/es-mad-atocha-station-en_m.m4a": "e47f84d18dca70abc7f53a3df9fd82d1b45176e5f09f679c6144f772433d5f15",
+  "audio/es-mad-atocha-station-en_s.m4a": "bb22eac378b3cfdd6e87468e4a0eb8d9e8828f93a435ce3fc396d44390863e62",
+  "audio/es-mad-bank-of-spain-en_l.m4a": "b20e6e1612be9abe1b9458f30fcd713dfceec87ffc399c9b2d179c265a11d98c",
+  "audio/es-mad-bank-of-spain-en_m.m4a": "e7eb5be461c037ea030e3b84b8c4a0149a13c3ee87255546d7bd7459ca2e3c64",
+  "audio/es-mad-bank-of-spain-en_s.m4a": "1654813a911ccd4b4cbb5c581888e714d87e9d9ee8812486dc7cb875607a7bda",
+  "audio/es-mad-caixaforum-en_l.m4a": "317a7c79dc69d6303d85cfeb5d7b907a22c60f1ec24939a74bf279547b13eeff",
+  "audio/es-mad-caixaforum-en_m.m4a": "6ef9f75b08d5de0d70d5e06bf5bdc21f7a51e89252d114155ae97c1389118426",
+  "audio/es-mad-caixaforum-en_s.m4a": "6ab2a352ce65df4fc972f2efdd8f1c4520b1e171e9057c63fcc3914707cea816",
+  "audio/es-mad-cibeles-fountain-en_l.m4a": "977d15b5becc0bda0ebf49e33bdabdd24a49e3dc05727332123d8f29a0f19520",
+  "audio/es-mad-cibeles-fountain-en_m.m4a": "d07ba1ca7c168679c61fe14a84336dbf1685ea0cd2e03c36bb85aeb1d027c6b2",
+  "audio/es-mad-cibeles-fountain-en_s.m4a": "4a469809ffaf6749c071a75349f84bdf55a605260dfbb03527e736112d8f1956",
+  "audio/es-mad-cibeles-palace-en_l.m4a": "c1595dad79e00636b59eaa003e5ce5ef460ce6ac0755bb3c09750f8ed1261b97",
+  "audio/es-mad-cibeles-palace-en_m.m4a": "c15bc87d3682189656c667035370a4c4d8e6f8729672b83740a3dae66a5658fc",
+  "audio/es-mad-cibeles-palace-en_s.m4a": "b362c94ce571aa49ec7b1dd6c22c81e2875775b1134d781adc9bc7fb6891b2a7",
+  "audio/es-mad-circulo-de-bellas-artes-en_l.m4a": "061364c00d6267224840a8075f2929e1e3f7d2e96372165d1143463931bba63b",
+  "audio/es-mad-circulo-de-bellas-artes-en_m.m4a": "6a3f595f43c0bf97d29b46df8fc6e000e4abc34ee73fa011601a3fec2669ae99",
+  "audio/es-mad-circulo-de-bellas-artes-en_s.m4a": "f647b5d79573378061c0f17fd4c8f1108204515a67faacb9867fa5e26cd25f6d",
+  "audio/es-mad-edificio-carrion-en_l.m4a": "b7de2be1cc77e9d9bb32c5102764aed24e07b5ce4da35e1fc973ad58d09ec4c0",
+  "audio/es-mad-edificio-carrion-en_m.m4a": "138373fc178a1dbced1172200cfd5a27b6dd98ab6ff62cd15c3750c903584449",
+  "audio/es-mad-edificio-carrion-en_s.m4a": "6aa568195ab5af307289d1265cdeb57af845e6cab4d3f8734084241d7671e70c",
+  "audio/es-mad-edificio-espana-en_l.m4a": "111fb7b4dd384e51b5a6f8333a5804f828dcdcd0f44bafb0937be87b1b3566a2",
+  "audio/es-mad-edificio-espana-en_m.m4a": "e94aff8223b0d7872c54ebabde8286d948eeb44d53689a7ab74e7c4f1ed89f60",
+  "audio/es-mad-edificio-espana-en_s.m4a": "991f15c9c3afb189e3b10fc03d692b2f78e1275a4f2fd11358e8c37276cf071b",
+  "audio/es-mad-fountain-of-neptune-en_l.m4a": "3091b280f562af26edf9f1d86cf55c20398c8128a69e1b5bbf1f3d67ba14f1d1",
+  "audio/es-mad-fountain-of-neptune-en_m.m4a": "f3c927d9f45bf1fe7e86f9426aa6b6371fa9f80ea29e295e0f4b1b58b22a51dc",
+  "audio/es-mad-fountain-of-neptune-en_s.m4a": "cf790803ac771f59c53aabf0a6d5f9e8523650bfc1425b5dcdca68a3bd66b3d5",
+  "audio/es-mad-gran-via-en_l.m4a": "e6ef390703ff87b7a13c72098f2d7b3ef9876fec5962a7e4543b7ea78a0aa2b1",
+  "audio/es-mad-gran-via-en_m.m4a": "2ba73e4d73af700c3d9a36f8a67bb8f0df76c1d54eb4e5e1d1a8adf21ca014bb",
+  "audio/es-mad-gran-via-en_s.m4a": "1d822d104125abf2e65974fc905fe256b8b55f348649a4c81b812e2fe3f3b2bd",
+  "audio/es-mad-metropolis-building-en_l.m4a": "31bc48800b17b196f5e179465850303ad3307449cdbe27e883241cedb80ce726",
+  "audio/es-mad-metropolis-building-en_m.m4a": "b97bc93fd26b369564615c706279628168b5b4884f6cce78fe4c5f88d0bf4778",
+  "audio/es-mad-metropolis-building-en_s.m4a": "8be22768a9243a9d101c39daa39d2e60cdef6d8d96294d72a36f00c45df2e2c9",
+  "audio/es-mad-monument-to-the-fallen-en_l.m4a": "344406d4b658c6ab70f7a62cd5e8f81dbcf41ceefefc4337581ecd03bcee8c69",
+  "audio/es-mad-monument-to-the-fallen-en_m.m4a": "73c651d37c88d1209031694aac25238063472489f864c4c3384fbf69f3fa1524",
+  "audio/es-mad-monument-to-the-fallen-en_s.m4a": "1da153aef549c01f677669668bfb96caaf5775871b7488c15370f4d716c2ea02",
+  "audio/es-mad-palacio-de-linares-en_l.m4a": "8a8f0c66fda7a5e101f6693c14b655fb033c15980a9edd0d028bc7a8864a98d9",
+  "audio/es-mad-palacio-de-linares-en_m.m4a": "eea87adc4fc36ab9d20ed431e2c038611fe588687e9967c2d1b2f4cf5e5c6d39",
+  "audio/es-mad-palacio-de-linares-en_s.m4a": "1f4a4f5305721d0d41c1cd3955b15720d8b5e2bb029ca14f4f24fcf1454b4120",
+  "audio/es-mad-paseo-del-prado-en_l.m4a": "b1e1f83138caa344f14aea43e4573ce1baafad9ce2a1f6ff63ba84f1ce703629",
+  "audio/es-mad-paseo-del-prado-en_m.m4a": "d54e21e6328e155ec8faef67f3a07db26a15f712fbfb66c56698990b2e674dba",
+  "audio/es-mad-paseo-del-prado-en_s.m4a": "d07af2772ffb2b19b3a8324198a8e40b56b8e829364c834b294f5f633af71168",
+  "audio/es-mad-plaza-de-espana-en_l.m4a": "612d4d85143a468e073935d053fd51b6f75a0db098a7742bb1752116307c92b4",
+  "audio/es-mad-plaza-de-espana-en_m.m4a": "176a0bd4577ea2855ce9a2738d571b4908349664f314f6b5c958a08765204660",
+  "audio/es-mad-plaza-de-espana-en_s.m4a": "7d16a67480a4ef0df5e47f9705dafd4bc9849f66e7c469deb36161ff48965bcc",
+  "audio/es-mad-plaza-del-callao-en_l.m4a": "56398d0bdd629a2b8d6c22c2ac6e30ce3134cc93ef1c387a2ff81854fa5f6fa9",
+  "audio/es-mad-plaza-del-callao-en_m.m4a": "8fec19fa1c0a8ed59aaffda9e8bad0eeb6df75234e744bb029d343c379092053",
+  "audio/es-mad-plaza-del-callao-en_s.m4a": "5ad230be67ed72c016b12c54d081f572728b3502f2844361eb286fe4b8be3078",
+  "audio/es-mad-prado-museum-en_l.m4a": "6d3dae8d240f488cbd110d816c9168745bdaaef0f847c9756805f3934cc2364a",
+  "audio/es-mad-prado-museum-en_m.m4a": "c08491245a3857a306971615f4c7eaa216a1d43738f725e887da3aba4653c42b",
+  "audio/es-mad-prado-museum-en_s.m4a": "7901e81787f48772b7c4b1b85efcacec23c0841eda2046b4560bfb4dffe0b9bf",
+  "audio/es-mad-puerta-de-alcala-en_l.m4a": "8a52a5082a2cb15132811817fa542f28420c0553272aef0b525e1ea53589ed40",
+  "audio/es-mad-puerta-de-alcala-en_m.m4a": "5895503ac6329c86e8e9a9f886d26dd379f855e28c5877531a6b3c24e425bd94",
+  "audio/es-mad-puerta-de-alcala-en_s.m4a": "37421eb12f1ef48336bd95ca6ec6190c80ce1b4727fc2d815db3b8250a91af19",
+  "audio/es-mad-reina-sofia-en_l.m4a": "bffe49c21419aef61eb2594e9aaf6a4537f46edf0d1605f8a518b47e724cfec5",
+  "audio/es-mad-reina-sofia-en_m.m4a": "03ef0f49d48a297e3e1603ba95116204b2590c9a9c6f8ef2569e520da716c905",
+  "audio/es-mad-reina-sofia-en_s.m4a": "73823f0ecaec1d3c0769ee680926f5b39c407ab62795b16e9463bae0c7c68442",
+  "audio/es-mad-retiro-park-en_l.m4a": "afc24eb410aad681b833bbad81ec2db074039f4f5f892a09bbe57750fc658728",
+  "audio/es-mad-retiro-park-en_m.m4a": "09ff4d3c1305041f6fe515a4c7d201125b144ee76d9dc0cd761344059e349055",
+  "audio/es-mad-retiro-park-en_s.m4a": "756448fb66a026f0414753af03b2782ef3fce17667010ff455b3d595e5e2d446",
+  "audio/es-mad-ritz-hotel-en_l.m4a": "888654b8815901c68ee795591bfbde84da9331f5fe2c54cd00626a112f842a07",
+  "audio/es-mad-ritz-hotel-en_m.m4a": "2eeab1925029057fa598b4703793cb6418f0551cd11318381a73ebc74b04d0d5",
+  "audio/es-mad-ritz-hotel-en_s.m4a": "58a51177d0aca4c63ebcdf4e9e01a400cd6d55336663bf6e8a67e868a82bad2c",
+  "audio/es-mad-royal-botanic-garden-en_l.m4a": "34eedf0497c9415e863707b35283fc442ad6a07ceb3bdafbd6ac8933e8437e50",
+  "audio/es-mad-royal-botanic-garden-en_m.m4a": "7918189d05159c011073883fb2a64e259bc386679e3c38fdf34906e4afbea8d7",
+  "audio/es-mad-royal-botanic-garden-en_s.m4a": "8a64df4b208d1c31ed74129632904581b9b7938d70325c36f5b950e10d6ae17d",
+  "audio/es-mad-telefonica-building-en_l.m4a": "9e9111fa1801ad53a0dec29dec18a9012f64bed86eb10e4a9f4a7cfd928dd23b",
+  "audio/es-mad-telefonica-building-en_m.m4a": "f9660ae95555e010cbc53754771d5f6d5c1815454bfce5643e3fddbe58ce4e6e",
+  "audio/es-mad-telefonica-building-en_s.m4a": "df2e1f935ef5012d9575f93f4fe9e13182ce58f8b3fef5b8c10333ccf6ead8ed",
+  "audio/es-mad-thyssen-museum-en_l.m4a": "1261cb3dcc56c5590d2931218916014fe5f94cdfd77b13b25e4f8b5789c68fcd",
+  "audio/es-mad-thyssen-museum-en_m.m4a": "44e45c34bfe681ecb0c04a0b56bbd4871f44af8996f78196120888d39bf099e7",
+  "audio/es-mad-thyssen-museum-en_s.m4a": "9ad67d11f82421c4f7f53d4042e8fd32bd818c1f299d79f8c15bcc983bd593b0",
+  "audio/es-mad-torre-de-madrid-en_l.m4a": "9663dd34228380c61ccbf5b5f797c49baead4ad88bd142f98c58f5c86157418f",
+  "audio/es-mad-torre-de-madrid-en_m.m4a": "0e2f3dfbe76925dcb5e1fd9fabe423453d950bd16816fa5e6e3119cc8d7d1343",
+  "audio/es-mad-torre-de-madrid-en_s.m4a": "bc606fd88e03cd149724288d52b094797ee90ddc01210b4785518e3b9adc17f7",
+  "cues.json": "57a576af2915902c129f70e7c69c3027588c50e42af5d3547379f0842a25c75b",
+  "photos/es-mad-atocha-station-now.jpg": "880ae5ab30f611734793e5f1bb02efa59c7de39c68361aea9d8b5c43326d3969",
+  "photos/es-mad-atocha-station-then.jpg": "1e177a0005cf480dccc8663adc4b3db06a1db53254b89241895db9ddc20bde2a",
+  "photos/es-mad-bank-of-spain-now.jpg": "75f06016791ad6ce7455ba4770a2292efe242767cbfff5e54482285e3b91bc4c",
+  "photos/es-mad-bank-of-spain-then.jpg": "7392c7c9ad6c5f1b3a5bbacd214c5aae490d8d830907d6c321c6392b25a190dd",
+  "photos/es-mad-caixaforum-now.jpg": "ab2c13bdfb7f84a5d2cceaa6309487aadaf1d87505e06c67def735a3da1c0fe5",
+  "photos/es-mad-cibeles-fountain-now.jpg": "baf56ee72927a3a6ffe9fc642ecab3b356df4a9d6c4dae055f976a63c8e526fc",
+  "photos/es-mad-cibeles-fountain-then.jpg": "07926d635a08c5e2695aaefbd0171e6ed2af01152a518f8306ad95b762a6af22",
+  "photos/es-mad-cibeles-palace-now.jpg": "54f03b1ae25903aba58e0d951047cecdf4d45bfbbbea49b5e58d937132bd7a7c",
+  "photos/es-mad-cibeles-palace-then.jpg": "e8ae7cac76316c9dff145d2b91b17d5b77cbf73ce8271a7ee21ae7e34d8b6667",
+  "photos/es-mad-circulo-de-bellas-artes-now.jpg": "851d8fd978acaa49b251268a2264156a5ecc35c3ec86b118f4c11cf610037fda",
+  "photos/es-mad-circulo-de-bellas-artes-then.jpg": "ce8467938414cc379d169a372bafcda2e858674bfbe5ef059f1b69fde30308fb",
+  "photos/es-mad-edificio-carrion-now.jpg": "79f4ea02d51dd008cfbdeb211432355ed4ef73839737aa152dcbc65395fb39d6",
+  "photos/es-mad-edificio-espana-now.jpg": "9a889bdf1a650262311913dcfbdec292accd6c7cff1dd8defbcda3ad76a38013",
+  "photos/es-mad-fountain-of-neptune-now.jpg": "c773160aea43ac5e29ea953d4ec09e6cce18047eb308b3149720f162155a11a5",
+  "photos/es-mad-fountain-of-neptune-then.jpg": "e6eb79c05699397a3e57978aa4fe80f00e39d093c38d74e2ba65be203f8532a6",
+  "photos/es-mad-gran-via-now.jpg": "9ec2d9a515b820e3dd658f7b6bd4aedecf0ec6f436b35ff064951332d456d272",
+  "photos/es-mad-gran-via-then.jpg": "49ec987b27d4481326d6504b312bba29a38866002465e6f9d011235b8fe91ec4",
+  "photos/es-mad-metropolis-building-now.jpg": "c86c7238f8cfb7c658695dc2b7fbaf864f3f8dae84ddc950081db9f9b13da17f",
+  "photos/es-mad-metropolis-building-then.jpg": "6e576e6a0a9d56be9bbba2e51e2493988359e0317ff500060b8dfc5520aec8a7",
+  "photos/es-mad-monument-to-the-fallen-now.jpg": "9a93b5912849db99c88c1040c2a852e5781660c0f5516ff09067536c0b957205",
+  "photos/es-mad-palacio-de-linares-now.jpg": "358f5d50dc57fa994aadca9d83a0346983b0743a1bfed50285d1cb2357d0619b",
+  "photos/es-mad-palacio-de-linares-then.jpg": "508f6b0b54aa964956e6f55a9d904ab0bc532a3b79ea08104a58c8dc6a51c548",
+  "photos/es-mad-paseo-del-prado-now.jpg": "4f8c5dda3bf4ce36252489e26c3d493c9051cce81b72d026d201b689e8020364",
+  "photos/es-mad-paseo-del-prado-then.jpg": "cd0bdcc7e7e2b2097e2b0f74b4eec63a08d90376a651d74ba7406252bcbda257",
+  "photos/es-mad-plaza-de-espana-now.jpg": "8902dcba0d606f022899311402d79044393327785443c89ff767a23742117150",
+  "photos/es-mad-plaza-del-callao-now.jpg": "1e29c6bd38f2012162dc4b60892b935c0c5eb963f07ed17925309d5d04397fd1",
+  "photos/es-mad-plaza-del-callao-then.jpg": "73e07b887cc4ef1a64991002fc389a6f2fe0f80f3277522f8612b06334be2291",
+  "photos/es-mad-prado-museum-now.jpg": "ef7718d1afd063f661bb0faff29d5a6adc2ae0b315c5147ab93366546f0b3380",
+  "photos/es-mad-prado-museum-then.jpg": "b67dcd3fe2e51147409ca890eae641cf7f3617773d8ad67125ebb96a49860807",
+  "photos/es-mad-puerta-de-alcala-now.jpg": "50c704609d753120c8e8dc55fd044e030ecdc6f1ef5f8c8bf1d80b2f79ab8a93",
+  "photos/es-mad-reina-sofia-now.jpg": "83e8d71c3d7eea44d3b924e6c055f72c9a8fe9b5ca62725b2d3c943fad52f71d",
+  "photos/es-mad-retiro-park-now.jpg": "df73228c1fbe951ff3a9c801733c64b83c195d05202177d0689b4f0466f7387e",
+  "photos/es-mad-retiro-park-then.jpg": "b65416a1a1805800db8d6d8e0bed8a48cc006793fcd773e6bed2b7fda021ec69",
+  "photos/es-mad-ritz-hotel-now.jpg": "44e4fddce41af917f53d46d1c01180e25bd94f69c97f66c0754e581393095adf",
+  "photos/es-mad-ritz-hotel-then.jpg": "c8b8f2e08318eaca66ac1e56ccae9ea608892952523746df841e467b7239a8ba",
+  "photos/es-mad-royal-botanic-garden-now.jpg": "d631a4e294b5eb74c58dcb8412fb87b6815d8357ed0313069a9fb207ca8ebf93",
+  "photos/es-mad-telefonica-building-now.jpg": "3e91ef2f23d3631f66e1840d2c826ad8136b92bd642657209485825e6baf5963",
+  "photos/es-mad-telefonica-building-then.jpg": "cab69a20ac915b16f8f9db2ddd1e7afd421764114746e3fa5dd8386d536b487e",
+  "photos/es-mad-thyssen-museum-now.jpg": "2757616f619bd5617a5d69c5340a311d159c8d3115913eafd612203468113b88",
+  "photos/es-mad-torre-de-madrid-now.jpg": "92f37cd7e5b2c5054f61318c8124e540cd76c9925d055d23f0c71b7c7cf903d4",
+  "places.json": "573fd28af9d2b92218a37dcbc47a3142e77a5d24b7396f83ba7531cd4153e7cf",
+  "sources.json": "c2ae00559e735f43fa7d1cf709078bf28372b7695f976d0a032be2e64fdceca9",
+  "stories.json": "944a567bd09388537e1817c08980e90e68165e04d39cb10488d3e0dd7844d74e"
+ }
+}

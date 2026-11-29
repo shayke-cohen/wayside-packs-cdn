@@ -1,0 +1,1628 @@
+[
+ {
+  "id": "es-mad-plaza-de-espana-en",
+  "placeId": "es-mad-plaza-de-espana",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Plaza de España is the big square at the western end of the Gran Vía. A seated Cervantes sits above statues of Don Quixote and Sancho Panza.",
+    "audioPath": "audio/es-mad-plaza-de-espana-en_s.m4a",
+    "duration": 9.9,
+    "breakPoints": [
+     0.0,
+     4.645
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Plaza de España was called Plaza de San Marcial until the San Gil barracks came down between 1908 and 1909. The barracks had begun as a convent, but the monks never lived in it. At the centre stands a monument to Cervantes, with Don Quixote and Sancho Panza beneath his feet. The statue was unveiled in 1929, after a design competition in 1915. Olive trees fill the gardens, a nod to the La Mancha fields of Don Quixote's wanderings.",
+    "audioPath": "audio/es-mad-plaza-de-espana-en_m.m4a",
+    "duration": 31.3,
+    "breakPoints": [
+     0.0,
+     8.376,
+     12.375,
+     18.93,
+     25.292
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Plaza de España sits at the western end of the Gran Vía, and by some accounts it is among the largest squares in the country. In 1561, when Philip the Second moved the court here from Toledo, this ground was mostly vegetable gardens watered by the Leganitos stream. In 1808 this was part of the Príncipe Pío hill, where, by some accounts, French firing squads shot prisoners from the May uprising. The convent built here was never lived in by its monks. Joseph Bonaparte turned it into barracks instead. The barracks came down between 1908 and 1909. At the centre is the monument to Cervantes, designed by Rafael Martínez Zapatero with sculptures by Lorenzo Coullaut Valera. Beneath the seated writer are Don Quixote and Sancho Panza, and the sculpture is red stone from Sepúlveda with some bronze. Olive trees dominate the gardens, in homage to the La Mancha fields of Don Quixote's wanderings. It is said that these gardens once held cannons the Republican government bought from the Soviet Union, guns already used in the First World War. A redesign chosen by a public vote reopened the square to people on foot on 22 November 2021. During the works, the remains of two underground floors from a demolished wing of the Marqués de Grimaldi's palace were found, and reportedly kept in the design.",
+    "audioPath": "audio/es-mad-plaza-de-espana-en_l.m4a",
+    "duration": 87.9,
+    "breakPoints": [
+     0.0,
+     8.087,
+     17.948,
+     27.056,
+     30.507,
+     33.42,
+     37.229,
+     46.107,
+     54.292,
+     60.903,
+     69.837,
+     77.608
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Plaza de España, Madrid – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Plaza_de_España,_Madrid"
+   },
+   {
+    "title": "Plaza de España (Madrid) – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Plaza_de_España_(Madrid)"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-edificio-espana-en",
+  "placeId": "es-mad-edificio-espana",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Edificio España is the long stepped tower block that opened in 1953 with a hotel, offices, apartments and shops, all under one roof.",
+    "audioPath": "audio/es-mad-edificio-espana-en_s.m4a",
+    "duration": 9.9,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Edificio España was the work of Julián and José María Otamendi, and building began in 1948 with about five hundred workers a day. Its stepped silhouette rises in four main levels, in a style described as Neo-Herrerian, with Art Deco inside. Its Hotel Plaza opened in 1953 as a luxury showcase for foreign visitors. After years of changing owners and a public campaign to save it, the building reopened in 2019 as a hotel with 585 rooms.",
+    "audioPath": "audio/es-mad-edificio-espana-en_m.m4a",
+    "duration": 33.8,
+    "breakPoints": [
+     0.0,
+     10.099,
+     17.658,
+     23.723
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Edificio España, at the western end of the Gran Vía, opened in 1953 with a hotel, offices, apartments and shops. It is commonly listed at 117 metres and twenty-six floors, and it was reportedly the tallest building in Spain until the Torre de Madrid rose nearby. The brothers José María and Julián Otamendi designed it, one calculating the concrete frame, the other drawing the plans and the Baroque-inspired main door. The façade alone is about 150 metres wide, and thirty-two lifts serve its floors. By some accounts, more than four thousand five hundred people were inside on an ordinary day in 1955. Its Hotel Plaza was built as a luxury showcase for foreign visitors, its Art Deco interiors modelled on early skyscrapers in the United States. In 2014 Santander announced its sale to Wang Jianlin, head of the Chinese group Dalian Wanda. Wanda wanted to take it apart and rebuild it while keeping its façades, and the city resisted. A Madrid resident started a petition to save it, and more than seventy-two thousand people reportedly signed. In 2017 the building passed through the Baraka Group to Riu Hotels, reportedly on a single day. It reopened in 2019 as a hotel with 585 rooms. Before that, in 2018, a giant advert said to be the largest of its kind in the world covered 470 of its windows.",
+    "audioPath": "audio/es-mad-edificio-espana-en_l.m4a",
+    "duration": 94.8,
+    "breakPoints": [
+     0.0,
+     8.858,
+     20.027,
+     30.435,
+     36.144,
+     43.452,
+     53.844,
+     61.003,
+     66.751,
+     73.775,
+     80.871,
+     86.031
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Edificio España – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Edificio_España"
+   },
+   {
+    "title": "Edificio España – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Edificio_España"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-torre-de-madrid-en",
+  "placeId": "es-mad-torre-de-madrid",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Torre de Madrid is the skyscraper on this square, and for some years it was reportedly the tallest concrete building in the world.",
+    "audioPath": "audio/es-mad-torre-de-madrid-en_s.m4a",
+    "duration": 8.0,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Torre de Madrid was designed by the brothers Julián and José María Otamendi, who had already built Edificio España for the same company. Its first phase was finished in October 1957. It was reportedly the tallest building in Spain until 1982, when the Torrespaña telecommunications tower overtook it. Its twelve lifts were said to be the fastest model of their day, at 3.5 metres a second. Today the lower floors hold a hotel, with private homes above.",
+    "audioPath": "audio/es-mad-torre-de-madrid-en_m.m4a",
+    "duration": 32.0,
+    "breakPoints": [
+     0.0,
+     9.717,
+     13.627,
+     22.047,
+     28.19
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Torre de Madrid is the mixed-use skyscraper that the Otamendi brothers designed for the company they had built Edificio España for. Its first phase was finished on 15 October 1957. For some years, by some accounts, it was the tallest concrete building in the world. It was also said to be the tallest office building in Western Europe until 1967, when a 150-metre tower in Brussels overtook it. In Spain, it reportedly held the height record until the Torrespaña tower in 1982. The architects dreamed of five hundred shops, wide galleries, a hotel and even a cinema inside. Twelve lifts, said to be the fastest model of their time, carried people at 3.5 metres a second. With its antenna it reaches 162 metres. The tower turned up in many Spanish films of the 1960s. Part of the 1984 film The Hit was shot in an apartment on one of its top floors and on its balcony. A Spanish techno-pop duo, Azul y Negro, even recorded a song named after it. In 2005 its owner put it up for sale together with Edificio España. After a long refurbishment between 2010 and 2016, the upper floors became private homes, and a five-star hotel took the lowest nine.",
+    "audioPath": "audio/es-mad-torre-de-madrid-en_l.m4a",
+    "duration": 82.9,
+    "breakPoints": [
+     0.0,
+     8.638,
+     13.168,
+     18.073,
+     27.865,
+     34.339,
+     40.986,
+     47.521,
+     51.153,
+     54.967,
+     62.001,
+     67.639,
+     73.145
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Torre de Madrid – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Torre_de_Madrid"
+   },
+   {
+    "title": "Torre de Madrid – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Torre_de_Madrid"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-edificio-carrion-en",
+  "placeId": "es-mad-edificio-carrion",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Edificio Carrión is the corner building with the Schweppes neon sign on its upper floors, a symbol of the Gran Vía since 1972.",
+    "audioPath": "audio/es-mad-edificio-carrion-en_s.m4a",
+    "duration": 9.3,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Edificio Carrión went up between 1931 and 1933, designed by the young architects Luis Martínez-Feduchi and Vicente Eced. They won a competition against other experienced architects. It held apartments, a hotel, offices and a cinema for almost two thousand people. In the Civil War, its roof served as a forward observation post. The Schweppes sign has glowed on its upper floors since 1972, and was spared when a city advertising rule was applied in 2010.",
+    "audioPath": "audio/es-mad-edificio-carrion-en_m.m4a",
+    "duration": 33.3,
+    "breakPoints": [
+     0.0,
+     10.445,
+     14.375,
+     19.705,
+     24.116
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Edificio Carrión, also called the Capitol, has become an icon of the Gran Vía and of the city. It stands fifty-four metres tall on the corner of Calle de Jacometrezo. The developer, Enrique Carrión y Vecín, held a closed competition, and of six entries the winner came from a pair of young architects. Luis Martínez-Feduchi and Vicente Eced beat experienced rivals such as Pedro Muguruza and Luis Gutiérrez Soto. They drew on the November Group and above all on Erich Mendelsohn. Building took thirty months, and the economy was so weak that, by some accounts, it was the only building going up in the capital. It was also said to have the first central cooling system in Madrid, which filled an entire floor. It opened on 15 October 1933, with the Capitol cinema seating almost two thousand on its lower floor. Above were sixty-four apartments, a hotel, a café, a bar and even a factory making soda water. During the Civil War its roof served as a forward observation post. The Schweppes neon sign arrived in 1972 and has appeared in many Spanish films, among them Álex de la Iglesia's El día de la Bestia. When a 2007 restoration cleared the façade of advertising, the Schweppes sign was kept. In 2018 the building was declared a protected monument, a Bien de Interés Cultural.",
+    "audioPath": "audio/es-mad-edificio-carrion-en_l.m4a",
+    "duration": 88.3,
+    "breakPoints": [
+     0.0,
+     6.53,
+     11.01,
+     20.102,
+     28.826,
+     33.024,
+     40.993,
+     46.948,
+     54.711,
+     61.578,
+     66.139,
+     76.292,
+     82.32
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Edificio Capitol – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Edificio_Capitol"
+   },
+   {
+    "title": "Edificio Capitol – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Edificio_Capitol"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-plaza-del-callao-en",
+  "placeId": "es-mad-plaza-del-callao",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Plaza del Callao recalls the battle of Callao in May 1866, when Spanish naval forces under Casto Méndez Núñez fought the Peruvian army.",
+    "audioPath": "audio/es-mad-plaza-del-callao-en_s.m4a",
+    "duration": 11.0,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Plaza del Callao was once a small square where Calle Preciados met Calle de Jacometrezo. It began to widen to about today's size when work on the Gran Vía started in 1917. In 1939 Antonio Rodilla opened a small pastry shop on the square. In 1952 the Galerías Preciados department store rose here, on the site of the demolished Hotel Florida. The square went fully pedestrian in 2009 and 2010, and big screens went up on the buildings around it.",
+    "audioPath": "audio/es-mad-plaza-del-callao-en_m.m4a",
+    "duration": 32.8,
+    "breakPoints": [
+     0.0,
+     6.143,
+     12.289,
+     17.757,
+     25.648
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Plaza del Callao is named after the battle of Callao in May 1866, fought between Spanish naval forces under Casto Méndez Núñez and the Peruvian army. A small square already stood here, where Calle Preciados met Calle de Jacometrezo, on ground that had been the San Martín suburb. When work on the Gran Vía began on 4 February 1917, it began to widen to almost its present size. In 1939, just after the Civil War, Antonio Rodilla started his pastry business in a small shop on the square. In 1952 the Galerías Preciados store opened here on the site of the Hotel Florida, a building by Antonio Palacios that had just been pulled down. That post-war building, by Luis Gutiérrez Soto, is now occupied by Fnac. The Palacio de la Prensa by Pedro Muguruza is said to have been the tallest building in Madrid until the Telefónica building took the title. In 2009 and 2010 the whole square became pedestrian, and bus traffic moved to Calle de Jacometrezo. The makeover cleared almost everything except the metro entrance and one big tree. Big screens went up on the buildings around it, and companies often rent the space for advertising events. According to one count, 113 million people pass through it each year. Calle Preciados, which meets it, has been called the most expensive shopping street in Spain.",
+    "audioPath": "audio/es-mad-plaza-del-callao-en_l.m4a",
+    "duration": 91.5,
+    "breakPoints": [
+     0.0,
+     11.882,
+     20.442,
+     28.115,
+     36.251,
+     47.075,
+     52.401,
+     61.244,
+     69.32,
+     74.575,
+     80.996,
+     85.978
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Callao Square – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Callao_Square"
+   },
+   {
+    "title": "Plaza del Callao – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Plaza_del_Callao"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-gran-via-en",
+  "placeId": "es-mad-gran-via",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Gran Vía is the avenue that runs from Calle de Alcalá to Plaza de España, and it is sometimes called the Spanish Broadway.",
+    "audioPath": "audio/es-mad-gran-via-en_s.m4a",
+    "duration": 8.2,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Gran Vía took decades to begin, and so many buildings had to go that the project was called an axe blow on the map. Work finally began on 4 April 1910, with the king, Alfonso the Thirteenth, looking on. Its buildings went up over almost half a century. So its buildings shift from historicist styles near Alcalá to functionalism near Plaza de España. In 1981 it was officially named Gran Vía for the first time.",
+    "audioPath": "audio/es-mad-gran-via-en_m.m4a",
+    "duration": 28.0,
+    "breakPoints": [
+     0.0,
+     7.351,
+     13.949,
+     16.879,
+     23.459
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Gran Vía needed so many buildings in the city centre torn down that the project was called an axe blow on the map. An early plan of 1886 inspired a hit zarzuela, La Gran Vía, by Federico Chueca. In it, the streets of Madrid come to life and complain about being destroyed. A man named Velasco is even said to have proposed paving the roadway with wood. Approved in 1904, the works reportedly found no bidder at three auctions, until the French banker Martín Albert Silver took them on in 1909. When work began on 4 April 1910, the king, Alfonso the Thirteenth, reportedly started knocking down a priest's house with a silver pickaxe. Widening the last stretch reportedly meant demolishing the Jesuits' Casa Profesa, which they refused. The dispute is said to have ended when a crowd set the house on fire on 1 May 1931. For a time it was called Avenida de José Antonio, after the Falange's founder. In 1981 it officially became simply Gran Vía for the first time. The stretch from Callao to Plaza de España is known as Madrid's Broadway, for its cinemas and musical theatres. The opening of Alejandro Amenábar's 1997 film Open Your Eyes is said to show this street empty. It was filmed early on an August weekend in 1996, reportedly with traffic stopped on and off for six hours.",
+    "audioPath": "audio/es-mad-gran-via-en_l.m4a",
+    "duration": 89.8,
+    "breakPoints": [
+     0.0,
+     7.25,
+     13.884,
+     18.8,
+     23.804,
+     34.039,
+     44.015,
+     50.435,
+     56.711,
+     61.923,
+     67.067,
+     74.29,
+     82.136
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Gran Vía, Madrid – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Gran_Vía,_Madrid"
+   },
+   {
+    "title": "Gran Vía – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Gran_Vía"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-telefonica-building-en",
+  "placeId": "es-mad-telefonica-building",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Telefónica Building was built between 1926 and 1929 as the national telephone company's headquarters, rising about eighty-nine metres above the Gran Vía.",
+    "audioPath": "audio/es-mad-telefonica-building-en_s.m4a",
+    "duration": 12.0,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Telefónica Building was designed by Ignacio de Cárdenas on an American model, yet its ornament nods to Madrid Baroque. Reportedly, its switching equipment needed eighty metres on an avenue capped at thirty-five, yet the company won a permit. In the Civil War, Republicans used it to watch Franco's troops, which made it a target for bombing. Hemingway and Dos Passos are said to have filed their reports from inside.",
+    "audioPath": "audio/es-mad-telefonica-building-en_m.m4a",
+    "duration": 26.8,
+    "breakPoints": [
+     0.0,
+     8.738,
+     16.254,
+     22.342
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Telefónica Building was built as the headquarters of the national telephone company, at number twenty-eight on the Gran Vía. Its architect, Ignacio de Cárdenas, had finished his studies in Madrid in 1924 and was hired straight away. One corporate vice-president reportedly wanted a building that would flatter the prospective share buyer. Its height was set by the switching equipment, which reportedly needed eighty metres on an avenue limited to thirty-five. Work began in 1926 and was complete by March 1929, reportedly with more than a thousand workers. At about eighty-nine metres it was said to be the tallest skyscraper in Europe until 1940. It reportedly held Madrid's height record until 1953, when Edificio España overtook it. In 1928 the king, Alfonso the Thirteenth, opened telephone service to North America from here, reportedly speaking with President Calvin Coolidge. In the Civil War, Republicans used it to watch Franco's troops, and it became a target for bombing. In October 1936 alone it was reportedly hit by more than a hundred and twenty shells, without casualties. Its vital equipment sat on the lower floors, below the height of the buildings around it, so it kept working. Hemingway, Dos Passos and Saint-Exupéry are said to have filed their reports from inside, past the censors of Arturo Barea's office. Its clock glowed red from 1967 and has shone blue since 2013.",
+    "audioPath": "audio/es-mad-telefonica-building-en_l.m4a",
+    "duration": 96.7,
+    "breakPoints": [
+     0.0,
+     8.0,
+     16.083,
+     22.354,
+     29.725,
+     37.754,
+     44.026,
+     50.708,
+     61.6,
+     67.741,
+     75.817,
+     82.189,
+     91.412
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Edificio Telefónica – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Edificio_Telefónica"
+   },
+   {
+    "title": "Telefónica Building – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Telefónica_Building"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-metropolis-building-en",
+  "placeId": "es-mad-metropolis-building",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Metrópolis Building is the domed corner building with a winged Victory on top, its cupola reportedly covered in thirty thousand leaves of gold.",
+    "audioPath": "audio/es-mad-metropolis-building-en_s.m4a",
+    "duration": 9.7,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Metrópolis Building was designed by the French architects Jules and Raymond Février for the insurer La Unión y el Fénix. It was inaugurated in January 1911. Reinforced concrete freed the inside of columns, and its fire resistance reportedly appealed to a company that sold fire insurance. Its slate dome, said to resemble a firefighter's helmet, gleams with gold leaf. The winged Victory on top replaced the company's original bronze phoenix.",
+    "audioPath": "audio/es-mad-metropolis-building-en_m.m4a",
+    "duration": 30.8,
+    "breakPoints": [
+     0.0,
+     8.616,
+     11.785,
+     20.984,
+     26.27
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Metrópolis Building stands where Calle de Alcalá meets the Gran Vía, built for the insurance company La Unión y el Fénix. The company bought the site in 1905 and held an international competition, won by the French architects Jules and Raymond Février. A lawsuit by residents of the buildings to be pulled down held up the work until June 1907. It reportedly replaced the Casa del Ataúd, a house nicknamed the coffin because its plot was so narrow. The Spaniard Luis Esteve Fernández-Caballero finished it in 1910, and it opened on 21 January 1911. Reinforced concrete kept the inside free of columns, and its resistance to fire is said to have pleased an owner that sold fire insurance. Four statues on the columns stand for Commerce, Agriculture, Industry and Mining. The slate dome is called Pompier style, because it resembles a firefighter's helmet. By some accounts it is covered with thirty thousand leaves of twenty-four carat gold. On top once stood the company's symbol, a bronze phoenix with a human figure, by René de Saint-Marceaux. When Metrópolis Seguros bought the building, the old owner reportedly took the statue with it. That phoenix is said to stand now in the gardens of the Mutua Madrileña building on the Paseo de la Castellana. Federico Coullaut-Valera's winged Victory took its place. The building was restored in 1996 and again in 2016.",
+    "audioPath": "audio/es-mad-metropolis-building-en_l.m4a",
+    "duration": 93.2,
+    "breakPoints": [
+     0.0,
+     8.452,
+     17.636,
+     24.449,
+     31.374,
+     40.116,
+     49.605,
+     54.853,
+     60.011,
+     65.324,
+     71.971,
+     77.612,
+     84.987,
+     88.673
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Metropolis Building, Madrid – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Metropolis_Building,_Madrid"
+   },
+   {
+    "title": "Edificio Metrópolis – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Edificio_Metrópolis"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-circulo-de-bellas-artes-en",
+  "placeId": "es-mad-circulo-de-bellas-artes",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Círculo de Bellas Artes is a private cultural organisation founded by artists in 1880, which settled in 1926 in a building by Antonio Palacios.",
+    "audioPath": "audio/es-mad-circulo-de-bellas-artes-en_s.m4a",
+    "duration": 12.1,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Círculo de Bellas Artes was founded in 1880 by a small group of artists. Its fortune in the early decades reportedly came from gambling. Its home on Calle de Alcalá was designed by Antonio Palacios and built in 1926. The young Picasso is said to have taken painting classes here. Today it holds exhibition halls, a theatre, a cinema, and a big café nicknamed La Pecera, the goldfish bowl.",
+    "audioPath": "audio/es-mad-circulo-de-bellas-artes-en_m.m4a",
+    "duration": 28.0,
+    "breakPoints": [
+     0.0,
+     5.895,
+     10.043,
+     16.852,
+     20.573
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Círculo de Bellas Artes is a private, non-profit cultural organisation, founded in April 1880 by a small group of artists. Its first president was the painter Juan José Martínez de Espinosa. In its early decades it reportedly made its fortune from gambling. Its home on Calle de Alcalá, by the architect Antonio Palacios, was built in 1926, according to one account on the site of a marquis's palace. The building stands out from its neighbours for its monumental bulk and its lavishly decorated façades. In the early twentieth century, by some accounts, the Nobel winner Jacinto Benavente sat on its board, and the young Picasso attended its painting classes. Valle-Inclán is said to have frequented its salons. During the Civil War its activities stopped, and it reportedly became a detention centre. It was refounded in 1983, with the sculptor Martín Chirino as president. Its fifteen thousand square metres hold four exhibition halls, a theatre, a cinema, a radio station and a ballroom. Its big café-restaurant is popularly known as La Pecera, the goldfish bowl. Its annual masked ball made the Círculo its official home in 1927, and has been held again since 1984. Speakers here have included Günter Grass, Seamus Heaney, Umberto Eco and Edward Said.",
+    "audioPath": "audio/es-mad-circulo-de-bellas-artes-en_l.m4a",
+    "duration": 87.8,
+    "breakPoints": [
+     0.0,
+     9.712,
+     14.504,
+     18.668,
+     29.26,
+     35.675,
+     46.287,
+     49.496,
+     55.053,
+     60.708,
+     68.654,
+     73.546,
+     81.986
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Círculo de Bellas Artes – Wikipedia (en)",
+    "url": "https://en.wikipedia.org/wiki/Círculo_de_Bellas_Artes"
+   },
+   {
+    "title": "Círculo de Bellas Artes – Wikipedia (es)",
+    "url": "https://es.wikipedia.org/wiki/Círculo_de_Bellas_Artes"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-bank-of-spain-en",
+  "placeId": "es-mad-bank-of-spain",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Bank of Spain building, inaugurated in 1891, is the bank's headquarters, and by some accounts its gold lies thirty-seven metres underground.",
+    "audioPath": "audio/es-mad-bank-of-spain-en_s.m4a",
+    "duration": 10.4,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Bank of Spain bought an old palace on this site, the Palacio de Alcañices, to build a new seat. Eduardo Adaro and Severiano Sainz de la Lastra designed the new building. Its first stone was laid in 1884 before King Alfonso the Twelfth, and it opened in 1891. By some accounts, its vault can be flooded with water from rivers that run under the Cibeles fountain.",
+    "audioPath": "audio/es-mad-bank-of-spain-en_m.m4a",
+    "duration": 25.1,
+    "breakPoints": [
+     0.0,
+     6.326,
+     11.166,
+     18.718
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Bank of Spain has its headquarters here, at the crossing of Calle de Alcalá and the Paseo del Prado. The bank was founded in 1782 by Charles the Third and took the name Banco de España in 1856. As its work grew, the bank bought the Palacio de Alcañices from the Duke of Sesto for about three million pesetas. It was designed by Eduardo Adaro and Severiano Sainz de la Lastra. On 4 July 1884 the first stone was laid with King Alfonso the Twelfth present. The building opened on 3 March 1891, inaugurated by King Alfonso the Thirteenth and his mother, the regent María Cristina. In 1936, by some accounts, five hundred and ten tonnes of its gold were shipped to the Soviet Union, an episode known as the Moscow gold. Today the building is said to hold two hundred and eighty tonnes of the Spanish gold reserve, thirty-seven metres underground. Its defences reportedly include three armoured doors and a trench crossed by a bridge one person wide. There is even said to be a system to flood the vault with water from rivers running under the Cibeles fountain. That security is said to be why the series Money Heist filmed its bank scenes elsewhere. In January 2021 the snowstorm Filomena reportedly froze its clock for the first time in a hundred and thirty years.",
+    "audioPath": "audio/es-mad-bank-of-spain-en_l.m4a",
+    "duration": 87.0,
+    "breakPoints": [
+     0.0,
+     6.584,
+     14.765,
+     22.155,
+     26.601,
+     32.759,
+     41.91,
+     51.812,
+     59.17,
+     66.074,
+     72.932,
+     78.466
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Bank of Spain Building – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bank_of_Spain_Building"
+   },
+   {
+    "title": "Banco de España (Madrid) – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Banco_de_España_(Madrid)"
+   },
+   {
+    "title": "Bank of Spain – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bank_of_Spain"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-cibeles-fountain-en",
+  "placeId": "es-mad-cibeles-fountain",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Cibeles Fountain shows the goddess Cybele riding a chariot pulled by two lions, and it is where Real Madrid fans celebrate their trophies.",
+    "audioPath": "audio/es-mad-cibeles-fountain-en_s.m4a",
+    "duration": 9.1,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Cibeles Fountain shows Cybele, a Phrygian goddess of the earth and fertility, in a chariot drawn by two lions. The lions are said to be Atalanta and Hippomenes, lovers turned into lions by Zeus and condemned to pull her chariot for ever. Ventura Rodríguez designed the fountain, and it was installed in 1782. A frog and a snake are carved on it too, and they usually go unnoticed.",
+    "audioPath": "audio/es-mad-cibeles-fountain-en_m.m4a",
+    "duration": 25.6,
+    "breakPoints": [
+     0.0,
+     7.55,
+     15.757,
+     21.288
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Cibeles Fountain, known to locals simply as La Cibeles, has become one of the icons of the city. It was part of a plan by Charles the Third to beautify the capital in the neoclassical taste, along with the fountains of Neptune and Apollo. Ventura Rodríguez designed it, Francisco Gutiérrez carved the goddess, and Roberto Michel carved the lions. Her lions are Atalanta and Hippomenes, lovers who by legend defiled a temple of Cybele, so Zeus turned them into lions to pull her chariot for ever. A frog and a snake are hidden in the carving too, and they usually go unnoticed. Installed in 1782, the fountain did not work until 1792. In 1895 it was moved to the middle of the square, a move that, by some accounts, caused a heated row in the press. In the Civil War, Republicans buried it under sandbags and a brick pyramid to shield it from bombs. The goddess has lost a hand twice, by some accounts, once in 1994 after a football celebration and again in 2002. Today Real Madrid's players and supporters gather here to celebrate the team's trophies. In 2007 their captain, Raúl, reached the statue from a crane and put a team scarf on it. A replica stands in Mexico City, given by Spanish residents and inaugurated in 1980.",
+    "audioPath": "audio/es-mad-cibeles-fountain-en_l.m4a",
+    "duration": 85.8,
+    "breakPoints": [
+     0.0,
+     6.744,
+     15.838,
+     23.205,
+     33.168,
+     37.994,
+     43.547,
+     51.392,
+     57.854,
+     67.414,
+     72.985,
+     79.38
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Fountain of Cybele – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fountain_of_Cybele"
+   },
+   {
+    "title": "Fuente de Cibeles – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Fuente_de_Cibeles"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-cibeles-palace-en",
+  "placeId": "es-mad-cibeles-palace",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Cibeles Palace was designed as headquarters for Spain's post and telegraph society, and today the white palace serves as the city hall.",
+    "audioPath": "audio/es-mad-cibeles-palace-en_s.m4a",
+    "duration": 8.9,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Cibeles Palace was designed by the young architects Antonio Palacios and Joaquín Otamendi, who won a competition in 1904. It took twelve years to build, through delays and disputes, and opened in 1919. While it rose, it was called Our Lady of Communications in jest, because of its size. Bullet holes from the last days of the Civil War can still be seen on its white façade. The city council moved in from 2007.",
+    "audioPath": "audio/es-mad-cibeles-palace-en_m.m4a",
+    "duration": 28.3,
+    "breakPoints": [
+     0.0,
+     9.073,
+     14.634,
+     19.9,
+     25.225
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Cibeles Palace was built on about thirty thousand square metres of the old Buen Retiro gardens, and taking that land was controversial. The competition asked for one building to handle post, telegraph and telephone. Only three designs were entered, and the Royal Academy of Fine Arts chose the one by the young Antonio Palacios and Joaquín Otamendi. Palacios had finished his degree only four years earlier. Its style has been described as early Modernismo, with a Neoplateresque façade and echoes of Salamanca Baroque. Work began in 1907 and dragged on for twelve years, halted for two of them while the Liberal Party governed. Meanwhile it was called Our Lady of Communications in jest, for its sheer size. According to one account, the iron, stone and bricks it needed brought the Paseo del Prado to a standstill. It reportedly cost twelve million pesetas, almost three times the initial budget. It opened at midday on 14 March 1919 as the Cathedral of Communications, attended by Alfonso the Thirteenth and his wife, Victoria Eugenie. Palacios, a Galician, reportedly had the arms of Galicia carved into the centre of the Spanish coat of arms over the main arch. Bullet holes from fighting in March 1939, near the end of the Civil War, can still be seen on the façade. Since 2007 it has housed the mayor's office, and today it is Madrid's city hall.",
+    "audioPath": "audio/es-mad-cibeles-palace-en_l.m4a",
+    "duration": 91.8,
+    "breakPoints": [
+     0.0,
+     8.861,
+     13.881,
+     23.417,
+     27.171,
+     34.957,
+     42.438,
+     47.327,
+     53.957,
+     59.255,
+     70.005,
+     78.494,
+     85.997
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Palacio de Cibeles – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palacio_de_Cibeles"
+   },
+   {
+    "title": "Palacio de Cibeles – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Palacio_de_Cibeles"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-palacio-de-linares-en",
+  "placeId": "es-mad-palacio-de-linares",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Palacio de Linares is the palace on the Plaza de Cibeles that houses the Casa de América, and Madrid rumour says it is haunted.",
+    "audioPath": "audio/es-mad-palacio-de-linares-en_s.m4a",
+    "duration": 8.6,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Palacio de Linares became the home of the marquises of Linares, who moved in in 1884, though work went on until 1900. The works largely followed designs by the Flemish architect Adolf Ombrecht. Its rooms are hung with Gobelins tapestries under gilded ceilings painted with myths. Madrid rumour says the couple's ghosts haunt it, along with a girl said to be their daughter. It reopened in 1992 as the Casa de América.",
+    "audioPath": "audio/es-mad-palacio-de-linares-en_m.m4a",
+    "duration": 28.7,
+    "breakPoints": [
+     0.0,
+     9.07,
+     14.023,
+     19.648,
+     24.943
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Palacio de Linares was known in its first years as the Palacio de Murga, and its main façade opens onto the Plaza de Cibeles. The city architect Carlos Colubí took on the works in 1877, largely following designs by the Flemish architect Adolf Ombrecht. The marquises moved in in 1884, though work was not fully finished until 1900. Its grand staircase is made of Carrara marble, and the galleries above are painted with Pompeian motifs. After damage in the Civil War it nearly came down, until it was declared a historic monument in 1976. For almost a century, it is said, it stood unused and locked with a hundred keys, so its decoration survived largely unchanged. In 1981 its dusty rooms became a film set for Luis García Berlanga's Patrimonio nacional. It reportedly appeared on the ten thousand peseta note issued in 1992. That year, after restoration, it reopened as the Casa de América, a centre linking Spain and the Americas. Madrid rumour holds that the first marquises haunt it, along with a girl said to be their daughter. The legend says the couple were half-siblings who had a daughter and killed her to avoid a scandal. A writer refuted much of this in 1990, though a historian's book in 2009 seemed to show the opposite.",
+    "audioPath": "audio/es-mad-palacio-de-linares-en_l.m4a",
+    "duration": 88.3,
+    "breakPoints": [
+     0.0,
+     8.957,
+     18.795,
+     25.113,
+     31.557,
+     39.383,
+     48.339,
+     55.991,
+     61.466,
+     69.246,
+     75.202,
+     80.847
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Palace of Linares – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palace_of_Linares"
+   },
+   {
+    "title": "Palacio de Linares – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Palacio_de_Linares"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-puerta-de-alcala-en",
+  "placeId": "es-mad-puerta-de-alcala",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Puerta de Alcalá is a neoclassical gate named after the old road to Alcalá de Henares. Charles the Third chose its design, and it was inaugurated in 1778.",
+    "audioPath": "audio/es-mad-puerta-de-alcala-en_s.m4a",
+    "duration": 11.8,
+    "breakPoints": [
+     0.0,
+     6.273
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Puerta de Alcalá was one of the five old royal gates into Madrid. Charles the Third is said to have disliked the old gate when he first entered the city in 1759, so he decided to pull it down and build a new one. The king chose a design by Sabatini, and the gate was inaugurated in 1778. It is said that his plan offered two finishes, pilasters or columns, and that merging them is why the two façades differ.",
+    "audioPath": "audio/es-mad-puerta-de-alcala-en_m.m4a",
+    "duration": 28.0,
+    "breakPoints": [
+     0.0,
+     4.436,
+     14.12,
+     20.429
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Puerta de Alcalá stands in the Plaza de la Independencia, where it was once a gate in the walls of Philip the Fourth. Its name comes from the old road to the town of Alcalá de Henares. An earlier gate was reportedly built for the entry of Margaret of Austria, wife of Philip the Third, in 1599. Charles the Third is said to have entered Madrid through it in 1759, disliked it, and decided to build a new one. Ventura Rodríguez and José de Hermosilla competed for the job, but in 1769 the king chose Sabatini's design. Work began in 1770, and seven years later Sabatini was complaining about the slow pace. It was inaugurated in 1778, and its granite comes from Segovia. The ornaments were carved by Francisco Gutiérrez and Roberto Michel, the same two sculptors who worked on the Cibeles Fountain. On the inner face, four children stand for the cardinal virtues, and Sabatini was original in showing them as children rather than women. Flocks of migrating sheep passed through it, because Calle de Alcalá was a royal drovers' road. In 1921 the prime minister Eduardo Dato was shot in his car as he drove through the square. The stone still bears shrapnel marks, though scholars debate their origin. In 2001, according to one account, the gate was covered with forty-five thousand books for a donation project.",
+    "audioPath": "audio/es-mad-puerta-de-alcala-en_l.m4a",
+    "duration": 89.8,
+    "breakPoints": [
+     0.0,
+     7.464,
+     11.701,
+     19.58,
+     27.255,
+     36.431,
+     43.036,
+     48.13,
+     56.397,
+     65.076,
+     70.986,
+     77.839,
+     82.173
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Puerta de Alcalá – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Puerta_de_Alcalá"
+   },
+   {
+    "title": "Puerta de Alcalá – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Puerta_de_Alcalá"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-retiro-park-en",
+  "placeId": "es-mad-retiro-park",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Retiro Park began as the gardens of a royal palace built for Philip the Fourth. Since 1868 it has been a public park.",
+    "audioPath": "audio/es-mad-retiro-park-en_s.m4a",
+    "duration": 8.4,
+    "breakPoints": [
+     0.0,
+     5.385
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Retiro Park takes its name from royal quarters beside a monastery, where kings withdrew to pray and rest. In 1629 the Count-Duke of Olivares urged Philip the Fourth to build a palace around them. People are said to have mocked the new residence as the henhouse, so the king decreed the name Buen Retiro. Napoleon's troops later wrecked most of the palace, and in 1868 the grounds became a public park.",
+    "audioPath": "audio/es-mad-retiro-park-en_m.m4a",
+    "duration": 26.5,
+    "breakPoints": [
+     0.0,
+     7.04,
+     13.324,
+     19.71
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Retiro Park grew from the royal quarters beside a monastery, where kings withdrew to pray and rest. In 1629 the Count-Duke of Olivares encouraged Philip the Fourth to build a palace there, and it was finished in 1640. It had a theatre that staged plays by Calderón de la Barca and Lope de Vega, a lion house and a bullring. The Great Pond, designed in 1634, is said to have hosted boating, fishing and even mock sea battles. In 1767, it is said, Charles the Third let the public in, provided they followed rules on dress. Most of the palace and gardens were destroyed in the Peninsular War, when Napoleonic troops made it their headquarters. Only two buildings survive, the Casón del Buen Retiro, once a ballroom, and the Hall of Realms. After the revolution of 1868 the park passed to the city and was opened as a public park. The Crystal Palace, a glass pavilion said to be inspired by the one in London, was built in 1887 for plants from the Philippines. The 1887 Philippines Exposition held here is said to have included a human zoo. Today the Crystal Palace and the Velázquez Palace show exhibitions for the Reina Sofía Museum. Ricardo Bellver's statue of Lucifer falling from Heaven is claimed to be the only known public monument to Satan.",
+    "audioPath": "audio/es-mad-retiro-park-en_l.m4a",
+    "duration": 85.0,
+    "breakPoints": [
+     0.0,
+     6.438,
+     15.221,
+     22.052,
+     29.354,
+     36.725,
+     43.648,
+     49.931,
+     56.522,
+     65.921,
+     71.804,
+     77.8
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Parque del Retiro de Madrid – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Parque_del_Retiro_de_Madrid"
+   },
+   {
+    "title": "Parque del Buen Retiro – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parque_del_Buen_Retiro"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-monument-to-the-fallen-en",
+  "placeId": "es-mad-monument-to-the-fallen",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Monument to the Fallen for Spain stands where General Murat ordered numerous Spaniards shot after the uprising of 1808. A gas flame now burns on it.",
+    "audioPath": "audio/es-mad-monument-to-the-fallen-en_s.m4a",
+    "duration": 10.5,
+    "breakPoints": [
+     0.0,
+     8.789
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Monument to the Fallen for Spain, known as the Obelisk, stands almost thirty metres high. It marks the place where General Murat ordered numerous Spaniards shot after the Dos de Mayo Uprising of 1808. It was inaugurated on the anniversary, 2 May 1840, and the remains of the officers Daoíz and Velarde were buried here in 1842. In 1985 King Juan Carlos the First rededicated it to all who gave their lives for Spain.",
+    "audioPath": "audio/es-mad-monument-to-the-fallen-en_m.m4a",
+    "duration": 30.5,
+    "breakPoints": [
+     0.0,
+     5.84,
+     14.083,
+     23.91
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Monument to the Fallen for Spain stands in the centre of the Plaza de la Lealtad, between the Stock Exchange and the Ritz Hotel. On 2 May 1808 the people of Madrid, mostly civilians, rose against the French troops in the city. General Murat declared that all those arrested with arms in hand would be shot. This monument stands on the very spot where he ordered numerous Spaniards to be shot. Craftsmen caught with scissors, kitchen knives or sewing needles were summarily shot. Two officers, Luis Daoíz and Pedro Velarde, died in the French assault on their barracks and are still remembered as heroes. A competition for a memorial to the anonymous fighters was called in 1820, and the architect Isidro González Velázquez won it. The first stone was laid in 1821, but work stopped when absolutism returned. It resumed in 1836, and the monument was inaugurated on 2 May 1840, the anniversary of the rising. The remains of Daoíz and Velarde were buried in it in 1842. Four statues on its sides stand for Constancy, Valour, Virtue and Patriotism, and a stone obelisk crowns the whole. In 1985 King Juan Carlos the First rededicated it to all who gave their lives for Spain. A gas flame has burned on it since, though it reportedly went out once in the early 1990s, when the gas bill went unpaid.",
+    "audioPath": "audio/es-mad-monument-to-the-fallen-en_l.m4a",
+    "duration": 90.0,
+    "breakPoints": [
+     0.0,
+     8.574,
+     15.883,
+     20.994,
+     26.087,
+     31.179,
+     39.006,
+     48.21,
+     54.069,
+     62.461,
+     67.105,
+     75.218,
+     81.949
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Monumento a los Caídos por España (Madrid) – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Monumento_a_los_Caídos_por_España_(Madrid)"
+   },
+   {
+    "title": "Monumento a los Caídos por España – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Monumento_a_los_Caídos_por_España"
+   },
+   {
+    "title": "Dos de Mayo Uprising – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dos_de_Mayo_Uprising"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-ritz-hotel-en",
+  "placeId": "es-mad-ritz-hotel",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Ritz Hotel was built because King Alfonso the Thirteenth felt Madrid lacked a hotel grand enough for European royalty. It opened in 1910.",
+    "audioPath": "audio/es-mad-ritz-hotel-en_s.m4a",
+    "duration": 9.8,
+    "breakPoints": [
+     0.0,
+     8.199
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Ritz Hotel was King Alfonso the Thirteenth's idea, a Madrid answer to the Ritz hotels of London and Paris. Designed by the French architect Charles Mewès, it is said to have been one of the first buildings in Madrid built with reinforced concrete. The dancer and spy Mata Hari reportedly checked in under the name Countess Masslov. An unwritten rule reportedly kept out men without ties and women in trousers.",
+    "audioPath": "audio/es-mad-ritz-hotel-en_m.m4a",
+    "duration": 27.2,
+    "breakPoints": [
+     0.0,
+     7.685,
+     16.523,
+     22.002
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Ritz Hotel was built at the wish of King Alfonso the Thirteenth, who returned from a tour of Europe feeling that his court lacked a hotel grand enough for royalty. He wanted Madrid to have its own match for the Ritz hotels of London and Paris. His own wedding to Victoria Eugenie of Battenberg is said to have been another reason. César Ritz was meant to oversee the work, but depression kept him away. Some politicians fought the plan, among them the councillor Francisco Largo Caballero, who reportedly claimed it was too tall for the zoning rules. The French architect Charles Mewès designed it, and it is said to have been one of the first buildings in Madrid to use reinforced concrete. The carpets came from the Royal Tapestry Factory, the china from Limoges. The king opened it on 2 October 1910, and rooms then cost twenty pesetas a day. It reportedly introduced afternoon tea, and new dances such as the foxtrot caught on at its Tuesday evening balls. The dancer and spy Mata Hari reportedly stayed here under the name Countess Masslov until January 1917. In the Civil War it became a military hospital, and the anarchist Buenaventura Durruti is said to have died here in room twenty-seven. An unwritten rule reportedly kept out film stars, bullfighters, men without ties and women in trousers.",
+    "audioPath": "audio/es-mad-ritz-hotel-en_l.m4a",
+    "duration": 85.4,
+    "breakPoints": [
+     0.0,
+     10.265,
+     15.166,
+     20.613,
+     25.111,
+     34.363,
+     43.181,
+     47.695,
+     53.645,
+     61.392,
+     69.525,
+     78.39
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Mandarin Oriental Ritz, Madrid – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mandarin_Oriental_Ritz,_Madrid"
+   },
+   {
+    "title": "Hotel Ritz (Madrid) – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Hotel_Ritz_(Madrid)"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-fountain-of-neptune-en",
+  "placeId": "es-mad-fountain-of-neptune",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Fountain of Neptune shows the crowned sea god on a shell chariot drawn by two sea horses. It was finished in 1786.",
+    "audioPath": "audio/es-mad-fountain-of-neptune-en_s.m4a",
+    "duration": 8.4,
+    "breakPoints": [
+     0.0,
+     6.125
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Fountain of Neptune was designed by Ventura Rodríguez, and its white marble sculpture was commissioned from Juan Pascual de Mena. Mena died in 1784 with only the god himself finished, and his pupils completed it in 1786. During the famine of the Civil War, someone is said to have hung a sign on Neptune that read, feed me or take away my fork. Since 1991 Atlético de Madrid fans have come here to celebrate their titles.",
+    "audioPath": "audio/es-mad-fountain-of-neptune-en_m.m4a",
+    "duration": 30.7,
+    "breakPoints": [
+     0.0,
+     8.832,
+     16.813,
+     24.566
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Fountain of Neptune stands at the centre of the Plaza de Cánovas del Castillo, a roundabout on the Paseo del Prado. Ventura Rodríguez designed it, and the statue, in white marble from Montesclaros, was entrusted to Juan Pascual de Mena. Mena died in 1784 with only the figure of Neptune finished. That figure is closer to the Farnese Hercules than to Ventura Rodríguez's idea. His pupil José Arias and others finished the fountain in October 1786. The crowned god grips a trident in one hand and a sea snake in the other. He stands on a shell-shaped chariot drawn by two sea horses with fish tails, while seals and dolphins spout jets of water around him. The sea god may have stood for the navy, which Charles the Third reformed to strengthen ties with the colonies. It first stood at the foot of the Carrera de San Jerónimo, facing the Cibeles fountain, and moved to the middle of the square in 1898. During the famine of the Civil War, a sign was reportedly hung from its neck that read, feed me or take away my fork. Since 1991 Atlético de Madrid fans have celebrated their titles here. When the club won the league in 2014, its captain Gabi is said to have climbed the statue and draped a flag over the trident.",
+    "audioPath": "audio/es-mad-fountain-of-neptune-en_l.m4a",
+    "duration": 81.9,
+    "breakPoints": [
+     0.0,
+     7.98,
+     16.467,
+     21.317,
+     26.715,
+     32.39,
+     36.762,
+     45.309,
+     51.789,
+     60.714,
+     68.371,
+     74.33
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Fountain of Neptune (Madrid) – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fountain_of_Neptune_(Madrid)"
+   },
+   {
+    "title": "Fuente de Neptuno (Madrid) – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Fuente_de_Neptuno_(Madrid)"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-thyssen-museum-en",
+  "placeId": "es-mad-thyssen-museum",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Thyssen-Bornemisza Museum opened in 1992 to show a baron's private collection. It fills gaps in the collections of its neighbours, the Prado and the Reina Sofía.",
+    "audioPath": "audio/es-mad-thyssen-museum-en_s.m4a",
+    "duration": 11.3,
+    "breakPoints": [
+     0.0,
+     6.376
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Thyssen-Bornemisza Museum began as the private collection of Baron Heinrich Thyssen-Bornemisza, started in The Hague around 1928. His son, Baron Hans Heinrich, kept buying, from Gothic art to Lucian Freud. His wife, Carmen Cervera, a former Miss Spain, helped persuade him to bring it to Spain. Margaret Thatcher reportedly called its loss her greatest cultural failure. The museum opened in 1992 in the Palacio de Villahermosa, remodelled by Rafael Moneo.",
+    "audioPath": "audio/es-mad-thyssen-museum-en_m.m4a",
+    "duration": 32.5,
+    "breakPoints": [
+     0.0,
+     9.779,
+     14.927,
+     20.781,
+     25.593
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Thyssen-Bornemisza Museum is named after its founder, Baron Heinrich Thyssen-Bornemisza. He began collecting in The Hague around 1928, often buying anonymously through intermediaries. In a reversal of the usual flow, he is said to have bought old masters from American millionaires hit by the Great Depression. When more than four hundred of his works were shown, critics were astonished that one man owned so many. His son, Baron Hans Heinrich, gathered the family's pictures and bought widely, from Gothic art to Lucian Freud. The collection was housed at the family estate in Lugano, but in 1988 the baron asked to extend it, and the city council there turned it down. In 1985 the baron had married Carmen Cervera, a former Miss Spain, and her influence was decisive in bringing the pictures to Spain. Other suitors reportedly included the Getty and even Disney World in Orlando. Margaret Thatcher is said to have called the loss her greatest cultural failure. The Palacio de Villahermosa, a historic building beside the Prado, was offered as its home. In 1844 Franz Liszt is said to have given two piano recitals there. Rafael Moneo remodelled it as a gallery, with rooms set round an atrium and skylights controlled by sensors. The museum opened on 8 October 1992, in the presence of the King and Queen. In 1993 most of the collection became state property.",
+    "audioPath": "audio/es-mad-thyssen-museum-en_l.m4a",
+    "duration": 92.6,
+    "breakPoints": [
+     0.0,
+     6.306,
+     13.201,
+     20.95,
+     26.991,
+     34.476,
+     44.122,
+     53.962,
+     59.292,
+     63.82,
+     69.819,
+     75.295,
+     82.883,
+     88.571
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Museo Thyssen-Bornemisza – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Museo_Thyssen-Bornemisza"
+   },
+   {
+    "title": "Thyssen-Bornemisza Museum – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thyssen-Bornemisza_Museum"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-prado-museum-en",
+  "placeId": "es-mad-prado-museum",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Prado Museum was designed as a natural history cabinet for Charles the Third. It opened as a royal museum of paintings in 1819.",
+    "audioPath": "audio/es-mad-prado-museum-en_s.m4a",
+    "duration": 9.6,
+    "breakPoints": [
+     0.0,
+     5.654
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Prado Museum building was designed by Juan de Villanueva as a natural history cabinet, part of a group of Enlightenment science institutions. Napoleon's troops used it as a cavalry barracks, and its roof lead is said to have been melted down for bullets. It opened quietly in 1819 as the Royal Museum of Paintings, with three hundred and eleven Spanish pictures in three rooms. At first, it is said, it closed whenever it rained.",
+    "audioPath": "audio/es-mad-prado-museum-en_m.m4a",
+    "duration": 28.4,
+    "breakPoints": [
+     0.0,
+     9.621,
+     16.422,
+     25.361
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Prado Museum building was first planned by the Count of Floridablanca as a royal natural history cabinet. Charles the Third gave the job to Juan de Villanueva, who also designed the nearby botanical garden and observatory, together known as the Hill of Sciences. During the war, Napoleonic troops made it a cavalry barracks, and its roof lead is said to have been melted down for bullets. From 1818 Ferdinand the Seventh and his wife Isabel de Braganza had it restored as an art museum, paid for from the king's own purse. It opened quietly on 19 November 1819, with three hundred and eleven Spanish paintings in three rooms. In its early days it reportedly opened only two or three days a week, and closed whenever it rained. In 1891 a newspaper is said to have printed a front-page story of the Prado burning down, revealing only at the end that it was invented. Many alarmed Madrileños reportedly rushed to the site. During the Civil War many of its paintings were sent to Geneva, where a 1939 exhibition reportedly drew four hundred thousand visits. Statues of Velázquez, Goya and Murillo stand outside its doors. A large extension, built from 2001 to 2007, added half as much space again. The sixteenth-century Jerónimos cloister has reportedly been taken apart stone by stone, to be rebuilt within it.",
+    "audioPath": "audio/es-mad-prado-museum-en_l.m4a",
+    "duration": 91.2,
+    "breakPoints": [
+     0.0,
+     7.255,
+     17.702,
+     25.275,
+     35.4,
+     43.185,
+     49.624,
+     59.177,
+     62.97,
+     72.812,
+     76.968,
+     83.629
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Museo del Prado – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Museo_del_Prado"
+   },
+   {
+    "title": "Museo del Prado – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Museo_del_Prado"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-paseo-del-prado-en",
+  "placeId": "es-mad-paseo-del-prado",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Paseo del Prado is the tree-lined boulevard of the Golden Triangle of Art, home to the Prado, the Thyssen-Bornemisza and the Reina Sofía museums.",
+    "audioPath": "audio/es-mad-paseo-del-prado-en_s.m4a",
+    "duration": 9.9,
+    "breakPoints": [
+     0.0
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Paseo del Prado takes its name from the Prado de los Jerónimos, the meadows around a monastery on which it was built. In 1763 work began to turn it into the Salón del Prado, a promenade with gardens and fountains. Ventura Rodríguez designed its great fountains, Cibeles, Neptune and Apollo. In 2021 UNESCO made it part of the Landscape of Light, which is considered a key urban space of the Enlightenment in Europe.",
+    "audioPath": "audio/es-mad-paseo-del-prado-en_m.m4a",
+    "duration": 29.6,
+    "breakPoints": [
+     0.0,
+     7.682,
+     15.625,
+     20.926
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Paseo del Prado runs from the Plaza de Cibeles to the Plaza de Atocha. Its name comes from the Prado de los Jerónimos, the meadows around the monastery of San Jerónimo el Real. The Prado Museum in turn takes its name from the boulevard. It is said that the first reform came in 1570, under Philip the Second, who had moved his court to Madrid nine years before. Trees were planted in rows, three deep on the Jerónimos meadow, as a map of 1656 shows. Later, the Count of Aranda promoted the Salón del Prado, turning the wooded meadow into a promenade with gardens and fountains. Work began in 1763. José de Hermosilla laid it out as one long space, with great fountains at intervals. Ventura Rodríguez designed those fountains, Cibeles, Neptune and Apollo, and several sculptors of the day carved them. Later came buildings such as the Bank of Spain in 1891, the Stock Exchange in 1893 and the Palace of Communications in 1919. Today the boulevard holds the Golden Triangle of Art, the Prado, the Thyssen-Bornemisza and the Reina Sofía museums. It is a protected monument, and part of a UNESCO World Heritage Site together with the Retiro Park. A redesign by Álvaro Siza met strong opposition over plans to fell trees, and it remains unfinished.",
+    "audioPath": "audio/es-mad-paseo-del-prado-en_l.m4a",
+    "duration": 87.6,
+    "breakPoints": [
+     0.0,
+     5.169,
+     12.453,
+     16.195,
+     24.641,
+     31.357,
+     39.481,
+     41.894,
+     47.671,
+     55.656,
+     66.306,
+     74.181,
+     80.474
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Paseo del Prado – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Paseo_del_Prado"
+   },
+   {
+    "title": "Paseo del Prado – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Paseo_del_Prado"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-royal-botanic-garden-en",
+  "placeId": "es-mad-royal-botanic-garden",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Royal Botanical Garden was founded in 1755 and moved to the Paseo del Prado by order of Charles the Third. The new garden opened in 1781.",
+    "audioPath": "audio/es-mad-royal-botanic-garden-en_s.m4a",
+    "duration": 11.5,
+    "breakPoints": [
+     0.0,
+     8.585
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Royal Botanical Garden was founded by Ferdinand the Sixth in 1755, beside the Manzanares river. In 1774 Charles the Third ordered it moved to the Paseo del Prado, where it opened in 1781. Sabatini and Villanueva laid it out on three terraces, with plants arranged by the method of Linnaeus. In 1794 Malaspina brought it a collection of ten thousand plants. It also handed out medicinal plants to the public for free.",
+    "audioPath": "audio/es-mad-royal-botanic-garden-en_m.m4a",
+    "duration": 31.6,
+    "breakPoints": [
+     0.0,
+     7.85,
+     16.133,
+     22.859,
+     28.011
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Royal Botanical Garden was founded by Ferdinand the Sixth on 17 October 1755, in an orchard by the Manzanares river. Its first plants, more than two thousand, were gathered by the botanist and surgeon José Quer. In 1774 Charles the Third ordered it moved here, and the new site opened in 1781. It was meant to beautify the Salón del Prado and, above all, to stand for the Crown's patronage of the sciences and the arts. Francesco Sabatini and Juan de Villanueva laid it out on three terraces inside wrought-iron railings, with plants ordered by the method of Linnaeus. The railings were made in Tolosa and set on granite. The garden took part in at least five scientific expeditions, among them José Celestino Mutis's to New Granada and Ruiz and Pavón's to Peru. In 1794 Alessandro Malaspina brought it ten thousand plants. By the early nineteenth century it was said to be one of the most important botanical gardens in Europe. High society strolled here in spring and summer, and medicinal plants were given to the public free of charge. The garden was abandoned in the war of 1808. In 1886 a cyclone reportedly brought down five hundred and sixty-four valuable trees. Closed in 1974 after decades of neglect, it was restored to its original plan and reopened in 1981.",
+    "audioPath": "audio/es-mad-royal-botanic-garden-en_l.m4a",
+    "duration": 91.1,
+    "breakPoints": [
+     0.0,
+     10.352,
+     16.165,
+     23.614,
+     31.585,
+     41.571,
+     44.825,
+     54.752,
+     59.775,
+     65.894,
+     72.47,
+     75.746,
+     82.573
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Real Jardín Botánico de Madrid – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Real_Jardín_Botánico_de_Madrid"
+   },
+   {
+    "title": "Real Jardín Botánico de Madrid – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Real_Jardín_Botánico_de_Madrid"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-caixaforum-en",
+  "placeId": "es-mad-caixaforum",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "CaixaForum Madrid is an arts centre in an old brick power station that seems to float above the ground. Next to it grows a well-known vertical garden.",
+    "audioPath": "audio/es-mad-caixaforum-en_s.m4a",
+    "duration": 9.5,
+    "breakPoints": [
+     0.0,
+     6.797
+    ]
+   },
+   {
+    "length": "m",
+    "text": "CaixaForum Madrid fills an old power station from the early twentieth century, one of the few industrial buildings in the historic centre. Herzog and de Meuron kept only its brick walls and dug away the ground beneath, so the building seems to float. On top they set two storeys of Corten steel. Patrick Blanc's vertical garden covers the blind wall exposed when a petrol station was demolished. It opened in 2008.",
+    "audioPath": "audio/es-mad-caixaforum-en_m.m4a",
+    "duration": 27.9,
+    "breakPoints": [
+     0.0,
+     9.492,
+     16.581,
+     19.279,
+     26.148
+    ]
+   },
+   {
+    "length": "l",
+    "text": "CaixaForum Madrid is a cultural centre run by the la Caixa foundation, in a former power station on the Paseo del Prado. The power station was built around 1900 for the businessman José Batlle. It was meant to burn coal and supply electricity to the whole south of old Madrid. It is one of the few examples of industrial architecture in the city's historic centre. The Swiss architects Herzog and de Meuron, known for Tate Modern, turned it into an arts centre, and Ferrovial built it between 2001 and 2007. Nothing of the old factory survives except its brick facades. The architects dug out the ground beneath them, so the building seems to float, and then set two storeys of Corten steel on top. Because the old station was small, the building also grew downwards, with an auditorium two levels under the plaza. The upper floors rest on three concrete cores, like the three legs of a box. Inside, the main staircase winds round a funnel-shaped void that recalls the Guggenheim in New York. To make room for the plaza, a petrol station was demolished. That exposed a blind wall, and the artist Patrick Blanc covered it with a great vertical garden that draws the eye of passers-by. King Juan Carlos and Queen Sofía opened the building in February 2008.",
+    "audioPath": "audio/es-mad-caixaforum-en_l.m4a",
+    "duration": 83.5,
+    "breakPoints": [
+     0.0,
+     8.857,
+     14.061,
+     19.193,
+     24.51,
+     35.508,
+     39.522,
+     47.156,
+     54.299,
+     59.221,
+     66.088,
+     69.952,
+     78.288
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "CaixaForum Madrid – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/CaixaForum_Madrid"
+   },
+   {
+    "title": "CaixaForum Madrid – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/CaixaForum_Madrid"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-reina-sofia-en",
+  "placeId": "es-mad-reina-sofia",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "The Reina Sofía Museum is Spain's national museum of twentieth-century art. It fills the old General Hospital of Madrid, a severe eighteenth-century building.",
+    "audioPath": "audio/es-mad-reina-sofia-en_s.m4a",
+    "duration": 10.7,
+    "breakPoints": [
+     0.0,
+     5.228
+    ]
+   },
+   {
+    "length": "m",
+    "text": "The Reina Sofía Museum occupies the old General Hospital of Madrid, ordered by Ferdinand the Sixth and known today as the Sabatini building. Only one-third of Sabatini's plan was built, so its facade has almost no ornament. The hospital closed in 1969, opened as an art centre in 1986, and became a state museum in 1988. Three glass towers were added in 1989, radically changing its look. Jean Nouvel's red-roofed extension followed in 2005.",
+    "audioPath": "audio/es-mad-reina-sofia-en_m.m4a",
+    "duration": 34.1,
+    "breakPoints": [
+     0.0,
+     10.429,
+     15.964,
+     25.003,
+     29.923
+    ]
+   },
+   {
+    "length": "l",
+    "text": "The Reina Sofía Museum stands on the site of the first General Hospital of Madrid, where Philip the Second gathered the court's scattered hospitals. In the eighteenth century Ferdinand the Sixth ordered a new hospital, because the old one was too small for the city. José de Hermosilla designed it, and Francesco Sabatini did most of the work, and it is named the Sabatini building in his honour. After many stoppages it began work as a hospital in 1805, with only one-third of the project built. The facade seen today was meant to face an inner courtyard, and because the building was never finished it has almost no ornament. That is the reason for its severe, bare look. The hospital closed in 1969, and a protected listing saved the building from demolition. Renovation began in 1980, and in 1986 it opened as an art centre for temporary exhibitions, named for Queen Sofía. In 1989 Ian Ritchie added three glass towers, radically changing its look. It opened as the national museum on 10 September 1992. A royal decree of 1995 made Picasso's birth year, 1881, the dividing line between the Prado's collection and its own. In 2005 an extension by Jean Nouvel opened, built round a courtyard under a red roof. It enlarged the museum by more than sixty per cent.",
+    "audioPath": "audio/es-mad-reina-sofia-en_l.m4a",
+    "duration": 89.1,
+    "breakPoints": [
+     0.0,
+     9.474,
+     16.901,
+     25.718,
+     33.068,
+     41.098,
+     43.731,
+     50.188,
+     59.792,
+     65.357,
+     70.089,
+     79.254,
+     85.966
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Museo Nacional Centro de Arte Reina Sofía – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Museo_Nacional_Centro_de_Arte_Reina_Sofía"
+   },
+   {
+    "title": "Museo Nacional Centro de Arte Reina Sofía – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Museo_Nacional_Centro_de_Arte_Reina_Sofía"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ },
+ {
+  "id": "es-mad-atocha-station-en",
+  "placeId": "es-mad-atocha-station",
+  "language": "en",
+  "variants": [
+   {
+    "length": "s",
+    "text": "Atocha Station has an iron train shed from 1892, by Alberto de Palacio. Since 1992 the old hall has sheltered a covered tropical garden.",
+    "audioPath": "audio/es-mad-atocha-station-en_s.m4a",
+    "duration": 10.5,
+    "breakPoints": [
+     0.0,
+     5.843
+    ]
+   },
+   {
+    "length": "m",
+    "text": "Atocha Station takes its name from the nearby basilica of Our Lady of Atocha. The station reopened in 1892 under a great iron roof designed by Alberto de Palacio, who worked with Gustave Eiffel. In 1992 the old shed became a concourse with a tropical garden of some seven thousand two hundred plants. On 11 March 2004 bombs on packed commuter trains killed one hundred and ninety-three people. A memorial to the victims stands near the station.",
+    "audioPath": "audio/es-mad-atocha-station-en_m.m4a",
+    "duration": 31.6,
+    "breakPoints": [
+     0.0,
+     5.442,
+     14.041,
+     21.484,
+     28.507
+    ]
+   },
+   {
+    "length": "l",
+    "text": "Atocha Station is said to be the busiest passenger station in the country, and one of the main ones in Europe. Madrid's first railway station reportedly opened here in 1851, serving a line to Aranjuez that was seen as a plaything of the royal household. A fire in February 1864 destroyed much of the station, above all its wooden platform roof. It was rebuilt and reopened in 1892, designed by Alberto de Palacio, who worked with Gustave Eiffel. Its great shed rises twenty-seven metres and spans forty-eight, under an iron roof built in Belgium. The iron end wall is crowned by a clock and two griffins facing each other. From 1968 a flyover more than a kilometre long hid the station, until work to remove it began in 1985. Rafael Moneo then led a remodelling for the arrival of high-speed trains, adding two new stations. In 1992 the old shed became a concourse with a tropical garden of some seven thousand two hundred plants, where the tracks once ran. On 11 March 2004, bombs on packed commuter trains killed one hundred and ninety-three people and wounded one thousand eight hundred. Three of the bombs went off on a train entering the station. In the days that followed, people lit many red candles in the concourse. A memorial to the victims was dedicated at the station on 10 June 2004.",
+    "audioPath": "audio/es-mad-atocha-station-en_l.m4a",
+    "duration": 90.7,
+    "breakPoints": [
+     0.0,
+     6.825,
+     17.455,
+     24.697,
+     32.348,
+     38.665,
+     43.447,
+     52.372,
+     59.045,
+     68.042,
+     77.333,
+     80.768,
+     85.151
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "title": "Madrid Atocha railway station – Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Madrid_Atocha_railway_station"
+   },
+   {
+    "title": "Estación de Atocha – Wikipedia",
+    "url": "https://es.wikipedia.org/wiki/Estación_de_Atocha"
+   }
+  ],
+  "modeTags": [
+   "personal",
+   "family"
+  ],
+  "version": 1
+ }
+]
