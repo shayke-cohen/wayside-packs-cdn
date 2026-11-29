@@ -1,0 +1,523 @@
+[
+ {
+  "id": "il-jlm-ratisbonne-monastery",
+  "name": "Ratisbonne Monastery",
+  "localizedNames": {
+   "he": "מנזר רטיסבון",
+   "ar": "دير راتسبون"
+  },
+  "coordinate": {
+   "lat": 31.778064,
+   "lon": 35.214485
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-ratisbonne-monastery-now.jpg",
+    "kind": "now",
+    "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:RatisbonneMonastery_01.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-national-institutions-house",
+  "name": "National Institutions House",
+  "localizedNames": {
+   "he": "בית המוסדות הלאומיים",
+   "ar": "بيت المؤسسات الوطنية"
+  },
+  "coordinate": {
+   "lat": 31.776747,
+   "lon": 35.216085
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.5,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-national-institutions-house-now.jpg",
+    "kind": "now",
+    "credit": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:TheJewishNationalInstitutionsHouseJerusalemMay062023_02.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-the-jerusalem-great-synagogue",
+  "name": "Jerusalem Great Synagogue",
+  "localizedNames": {
+   "he": "בית הכנסת הגדול",
+   "ar": "الكنيس الكبير في القدس"
+  },
+  "coordinate": {
+   "lat": 31.775798,
+   "lon": 35.216616
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.6,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-the-jerusalem-great-synagogue-now.jpg",
+    "kind": "now",
+    "credit": "Suicasmo",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Great_Synagogue_%28Jerusalem%29_20180704-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-terra-sancta-college",
+  "name": "Terra Sancta College",
+  "localizedNames": {
+   "he": "קולג' טרה סנטה",
+   "ar": "مدرسة تراسنطا"
+  },
+  "coordinate": {
+   "lat": 31.77473611,
+   "lon": 35.21785556
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.5,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-terra-sancta-college-now.jpg",
+    "kind": "now",
+    "credit": "Nettadi",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Terra_Sancta_College%2C_Jerusalem.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-montefiore-windmill",
+  "name": "Montefiore Windmill",
+  "localizedNames": {
+   "he": "טחנת הרוח במשכנות שאננים",
+   "ar": "طاحونة باب الخليل"
+  },
+  "coordinate": {
+   "lat": 31.771532,
+   "lon": 35.22421
+  },
+  "visibility": {
+   "radiusMeters": 140.0
+  },
+  "notability": 0.6,
+  "tags": []
+ },
+ {
+  "id": "il-jlm-liberty-bell-park",
+  "name": "Liberty Bell Park",
+  "localizedNames": {
+   "he": "גן פעמון הדרור",
+   "ar": "حديقة جرس الحرية"
+  },
+  "coordinate": {
+   "lat": 31.77027778,
+   "lon": 35.22283056
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-liberty-bell-park-now.jpg",
+    "kind": "now",
+    "credit": "deror_avi",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:P8170093.JPG"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-st-andrew-s-church-jerusalem",
+  "name": "Saint Andrew's Church",
+  "localizedNames": {
+   "he": "כנסיית אנדרו הקדוש",
+   "ar": "كنيسة القديس أندرو"
+  },
+  "coordinate": {
+   "lat": 31.76892,
+   "lon": 35.225258
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.55,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-st-andrew-s-church-jerusalem-now.jpg",
+    "kind": "now",
+    "credit": "Deror avi",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_Scotish_Church.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-jerusalem-khan-theatre",
+  "name": "Khan Theatre",
+  "localizedNames": {
+   "he": "תיאטרון החאן",
+   "ar": "مسرح الخان في القدس"
+  },
+  "coordinate": {
+   "lat": 31.768421,
+   "lon": 35.224823
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-jerusalem-khan-theatre-now.jpg",
+    "kind": "now",
+    "credit": "Utilisateur:Djampa - User:Djampa",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Jerusalem_Khan_Theatre.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-jerusalem-khan-railway-station",
+  "name": "First Station",
+  "localizedNames": {
+   "he": "התחנה הראשונה",
+   "ar": "محطة قطار القدس العثمانية"
+  },
+  "coordinate": {
+   "lat": 31.767204,
+   "lon": 35.224556
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.7,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-jerusalem-khan-railway-station-now.jpg",
+    "kind": "now",
+    "credit": "Bettsy1970",
+    "license": "CC BY 2.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Jerusalemstation1978.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-gehenna",
+  "name": "Valley of Hinnom",
+  "localizedNames": {
+   "he": "גיא בן הינום",
+   "ar": "وادي هنوم"
+  },
+  "coordinate": {
+   "lat": 31.769377,
+   "lon": 35.226523
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.6,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-gehenna-now.jpg",
+    "kind": "now",
+    "credit": "Michal Levinsky",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:11-3000-115_%D7%92%D7%99%D7%90_%D7%91%D7%9F_%D7%94%D7%99%D7%A0%D7%95%D7%9D_5.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-israeli-film-archive-jerusalem-cinematheque",
+  "name": "Jerusalem Cinematheque",
+  "localizedNames": {
+   "he": "סינמטק ירושלים",
+   "ar": "سينماتيك القدس"
+  },
+  "coordinate": {
+   "lat": 31.769879,
+   "lon": 35.225977
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.45,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-israeli-film-archive-jerusalem-cinematheque-now.jpg",
+    "kind": "now",
+    "credit": "Gilabrand",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Filmfestival2009.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-mishkenot-sha-ananim",
+  "name": "Mishkenot Sha'ananim",
+  "localizedNames": {
+   "he": "משכנות שאננים",
+   "ar": "مشكنوت شعاننيم"
+  },
+  "coordinate": {
+   "lat": 31.770863,
+   "lon": 35.224919
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.65,
+  "tags": []
+ },
+ {
+  "id": "il-jlm-sultan-s-pool",
+  "name": "Sultan's Pool",
+  "localizedNames": {
+   "he": "בריכת הסולטן",
+   "ar": "بركة السلطان"
+  },
+  "coordinate": {
+   "lat": 31.77214,
+   "lon": 35.22626
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.55,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-sultan-s-pool-then.jpg",
+    "kind": "then",
+    "year": 1920,
+    "credit": "Unknown author",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Yemin_Moshe_in_snow.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-mount-zion",
+  "name": "Mount Zion",
+  "localizedNames": {
+   "he": "הר ציון",
+   "ar": "جبل صهيون"
+  },
+  "coordinate": {
+   "lat": 31.7718,
+   "lon": 35.228
+  },
+  "visibility": {
+   "radiusMeters": 150.0
+  },
+  "notability": 0.7,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-mount-zion-now.jpg",
+    "kind": "now",
+    "credit": "Eman",
+    "license": "CC0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:MtZion_from_Abu_Tor.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-walls-of-jerusalem",
+  "name": "Walls of Jerusalem",
+  "localizedNames": {
+   "he": "חומות ירושלים",
+   "ar": "أسوار القدس"
+  },
+  "coordinate": {
+   "lat": 31.7747,
+   "lon": 35.2278
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.8,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-walls-of-jerusalem-now.jpg",
+    "kind": "now",
+    "credit": "איתן פרמן 13:56, 4 December 2006 (UTC)",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Jerusalem%2C_city_wall.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-hutzot-hayotzer",
+  "name": "Hutzot HaYotzer",
+  "localizedNames": {
+   "he": "חוצות היוצר",
+   "ar": "حوتسوت هيوتسير"
+  },
+  "coordinate": {
+   "lat": 31.775225,
+   "lon": 35.22618056
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.4,
+  "tags": []
+ },
+ {
+  "id": "il-jlm-tower-of-david",
+  "name": "Tower of David",
+  "localizedNames": {
+   "he": "מגדל דוד",
+   "ar": "برج القلعة"
+  },
+  "coordinate": {
+   "lat": 31.77607,
+   "lon": 35.228081
+  },
+  "visibility": {
+   "radiusMeters": 110.0
+  },
+  "notability": 0.8,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-tower-of-david-now.jpg",
+    "kind": "now",
+    "credit": "אורי אלוני",
+    "license": "CC BY-SA 4.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:%D7%9E%D7%92%D7%93%D7%9C_-%D7%93%D7%95%D7%93.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-jaffa-gate",
+  "name": "Jaffa Gate",
+  "localizedNames": {
+   "he": "שער יפו",
+   "ar": "باب الخليل"
+  },
+  "coordinate": {
+   "lat": 31.776594,
+   "lon": 35.227263
+  },
+  "visibility": {
+   "radiusMeters": 100.0
+  },
+  "notability": 0.85,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-jaffa-gate-now.jpg",
+    "kind": "now",
+    "credit": "Herwig Reidlinger",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Jaffa_Gate_Jerusalem.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-mamilla-mall",
+  "name": "Mamilla Avenue",
+  "localizedNames": {
+   "he": "שדרת אלרוב ממילא",
+   "ar": "مول مأمن الله"
+  },
+  "coordinate": {
+   "lat": 31.777504,
+   "lon": 35.224409
+  },
+  "visibility": {
+   "radiusMeters": 80.0
+  },
+  "notability": 0.55,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-mamilla-mall-now.jpg",
+    "kind": "now",
+    "credit": "Navot Miller",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:Old_city_walls_and_mamilla_ave._at_night_-_as_seen_from_%22Rooftop%22_restauran_-_Jerusalem%2C_Israel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-jerusalem-international-ymca",
+  "name": "Jerusalem International YMCA",
+  "localizedNames": {
+   "he": "ימק\"א ירושלים",
+   "ar": "جمعية الشبان المسيحيين"
+  },
+  "coordinate": {
+   "lat": 31.77431,
+   "lon": 35.221558
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.65,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-jerusalem-international-ymca-then.jpg",
+    "kind": "then",
+    "year": 1933,
+    "credit": "GPO photographer",
+    "license": "Public domain",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:The_first_soccer_match_on_the_Y.M.C.A._athletic_field_in_Jerusalem._1_April_1933._D637-002.jpg"
+   }
+  ]
+ },
+ {
+  "id": "il-jlm-king-david-hotel",
+  "name": "King David Hotel",
+  "localizedNames": {
+   "he": "מלון המלך דוד",
+   "ar": "فندق الملك داوود"
+  },
+  "coordinate": {
+   "lat": 31.774358,
+   "lon": 35.222516
+  },
+  "visibility": {
+   "radiusMeters": 90.0
+  },
+  "notability": 0.8,
+  "tags": [],
+  "photos": [
+   {
+    "file": "photos/il-jlm-king-david-hotel-now.jpg",
+    "kind": "now",
+    "credit": "Michael Plutchok",
+    "license": "CC BY-SA 3.0",
+    "sourceURL": "https://commons.wikimedia.org/wiki/File:King_David_Hotel_Pool.jpg"
+   }
+  ]
+ }
+]

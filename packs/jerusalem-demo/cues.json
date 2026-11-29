@@ -1,0 +1,22 @@
+{
+ "left": {
+  "audioPath": "audio/cues/left.m4a",
+  "duration": 0.906,
+  "text": "On your left."
+ },
+ "right": {
+  "audioPath": "audio/cues/right.m4a",
+  "duration": 0.875,
+  "text": "On your right."
+ },
+ "ahead": {
+  "audioPath": "audio/cues/ahead.m4a",
+  "duration": 0.875,
+  "text": "Just ahead."
+ },
+ "behind": {
+  "audioPath": "audio/cues/behind.m4a",
+  "duration": 0.784,
+  "text": "Behind you."
+ }
+}

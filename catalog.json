@@ -65,6 +65,19 @@
       "zipURL": "packs/haifa-demo.zip",
       "baseURL": "packs/haifa-demo/",
       "demoWalkURL": "packs/haifa-demo.walk.gpx"
+    },
+    {
+      "demoRouteURL": "packs/jerusalem-demo.route.gpx",
+      "id": "jerusalem-demo",
+      "title": "Jerusalem: King George Street to Jaffa Gate",
+      "version": 1,
+      "language": "en",
+      "areaSummary": "King George Street to Jaffa Gate",
+      "downloadBytes": 39262396,
+      "streamBytes": 191181,
+      "zipURL": "packs/jerusalem-demo.zip",
+      "baseURL": "packs/jerusalem-demo/",
+      "demoWalkURL": "packs/jerusalem-demo.walk.gpx"
     }
   ]
 }
