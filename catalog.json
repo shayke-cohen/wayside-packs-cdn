@@ -12,7 +12,34 @@
       "streamBytes": 248850,
       "zipURL": "packs/telaviv-demo.zip",
       "baseURL": "packs/telaviv-demo/",
-      "demoWalkURL": "packs/telaviv-demo.walk.gpx"
+      "demoWalkURL": "packs/telaviv-demo.walk.gpx",
+      "type": "route",
+      "area": {
+        "city": "Tel Aviv"
+      },
+      "preview": {
+        "samplePlaces": [
+          "Independence Hall",
+          "Jaffa Clock Tower",
+          "Habima Theatre",
+          "Dizengoff Square",
+          "Carmel Market"
+        ],
+        "cover": "photos/il-tlv-independence-hall-now.jpg",
+        "sampleAudio": "audio/il-tlv-independence-hall-en_s.m4a"
+      },
+      "location": {
+        "center": {
+          "lat": 32.066057,
+          "lon": 34.765141
+        },
+        "box": {
+          "south": 32.047684,
+          "west": 34.74497,
+          "north": 32.084429,
+          "east": 34.785313
+        }
+      }
     },
     {
       "demoRouteURL": "packs/barcelona-demo.route.gpx",
@@ -25,7 +52,34 @@
       "streamBytes": 197106,
       "zipURL": "packs/barcelona-demo.zip",
       "baseURL": "packs/barcelona-demo/",
-      "demoWalkURL": "packs/barcelona-demo.walk.gpx"
+      "demoWalkURL": "packs/barcelona-demo.walk.gpx",
+      "type": "route",
+      "area": {
+        "city": "Barcelona"
+      },
+      "preview": {
+        "samplePlaces": [
+          "Casa Mil\u00e0",
+          "Casa Batll\u00f3",
+          "Columbus Monument",
+          "Arc de Triomf",
+          "Pla\u00e7a de Catalunya"
+        ],
+        "cover": "photos/es-bcn-casa-mila-now.jpg",
+        "sampleAudio": "audio/es-bcn-casa-mila-en_s.m4a"
+      },
+      "location": {
+        "center": {
+          "lat": 41.386096,
+          "lon": 2.171995
+        },
+        "box": {
+          "south": 41.370338,
+          "west": 2.152002,
+          "north": 41.401854,
+          "east": 2.191988
+        }
+      }
     },
     {
       "demoRouteURL": "packs/madrid-demo.route.gpx",
@@ -38,7 +92,34 @@
       "streamBytes": 201959,
       "zipURL": "packs/madrid-demo.zip",
       "baseURL": "packs/madrid-demo/",
-      "demoWalkURL": "packs/madrid-demo.walk.gpx"
+      "demoWalkURL": "packs/madrid-demo.walk.gpx",
+      "type": "route",
+      "area": {
+        "city": "Madrid"
+      },
+      "preview": {
+        "samplePlaces": [
+          "Prado Museum",
+          "Puerta de Alcal\u00e1",
+          "Gran V\u00eda",
+          "Cibeles Fountain",
+          "Retiro Park"
+        ],
+        "cover": "photos/es-mad-prado-museum-now.jpg",
+        "sampleAudio": "audio/es-mad-prado-museum-en_s.m4a"
+      },
+      "location": {
+        "center": {
+          "lat": 40.415972,
+          "lon": -3.7007
+        },
+        "box": {
+          "south": 40.403008,
+          "west": -3.7189,
+          "north": 40.428936,
+          "east": -3.6825
+        }
+      }
     },
     {
       "demoRouteURL": "packs/rome-demo.route.gpx",
@@ -51,7 +132,34 @@
       "streamBytes": 187309,
       "zipURL": "packs/rome-demo.zip",
       "baseURL": "packs/rome-demo/",
-      "demoWalkURL": "packs/rome-demo.walk.gpx"
+      "demoWalkURL": "packs/rome-demo.walk.gpx",
+      "type": "route",
+      "area": {
+        "city": "Rome"
+      },
+      "preview": {
+        "samplePlaces": [
+          "Colosseum",
+          "Castel Sant'Angelo",
+          "Palatine Hill",
+          "Circus Maximus",
+          "Arch of Constantine"
+        ],
+        "cover": "photos/it-rom-colosseum-now.jpg",
+        "sampleAudio": "audio/it-rom-colosseum-en_s.m4a"
+      },
+      "location": {
+        "center": {
+          "lat": 41.894501,
+          "lon": 12.477752
+        },
+        "box": {
+          "south": 41.879043,
+          "west": 12.455965,
+          "north": 41.909959,
+          "east": 12.499538
+        }
+      }
     },
     {
       "demoRouteURL": "packs/haifa-demo.route.gpx",
@@ -64,7 +172,34 @@
       "streamBytes": 183541,
       "zipURL": "packs/haifa-demo.zip",
       "baseURL": "packs/haifa-demo/",
-      "demoWalkURL": "packs/haifa-demo.walk.gpx"
+      "demoWalkURL": "packs/haifa-demo.walk.gpx",
+      "type": "route",
+      "area": {
+        "city": "Haifa"
+      },
+      "preview": {
+        "samplePlaces": [
+          "Shrine of the B\u00e1b",
+          "Bah\u00e1'\u00ed Terraces",
+          "German Colony",
+          "Port of Haifa",
+          "Haifa East Railway Station"
+        ],
+        "cover": "photos/il-hfa-baha-i-terraces-now.jpg",
+        "sampleAudio": "audio/il-hfa-shrine-of-the-bab-en_s.m4a"
+      },
+      "location": {
+        "center": {
+          "lat": 32.815983,
+          "lon": 34.993323
+        },
+        "box": {
+          "south": 32.803717,
+          "west": 34.973325,
+          "north": 32.828248,
+          "east": 35.01332
+        }
+      }
     },
     {
       "demoRouteURL": "packs/jerusalem-demo.route.gpx",
@@ -77,7 +212,34 @@
       "streamBytes": 191181,
       "zipURL": "packs/jerusalem-demo.zip",
       "baseURL": "packs/jerusalem-demo/",
-      "demoWalkURL": "packs/jerusalem-demo.walk.gpx"
+      "demoWalkURL": "packs/jerusalem-demo.walk.gpx",
+      "type": "route",
+      "area": {
+        "city": "Jerusalem"
+      },
+      "preview": {
+        "samplePlaces": [
+          "Jaffa Gate",
+          "Walls of Jerusalem",
+          "Tower of David",
+          "King David Hotel",
+          "First Station"
+        ],
+        "cover": "photos/il-jlm-jaffa-gate-now.jpg",
+        "sampleAudio": "audio/il-jlm-jaffa-gate-en_s.m4a"
+      },
+      "location": {
+        "center": {
+          "lat": 31.773199,
+          "lon": 35.221283
+        },
+        "box": {
+          "south": 31.762659,
+          "west": 35.209201,
+          "north": 31.783739,
+          "east": 35.233365
+        }
+      }
     }
   ]
 }
