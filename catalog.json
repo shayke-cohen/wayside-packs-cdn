@@ -5,14 +5,26 @@
       "demoRouteURL": "packs/telaviv-demo.route.gpx",
       "id": "telaviv-demo",
       "title": "Tel Aviv: Rothschild to Jaffa",
-      "version": 5,
+      "version": 6,
       "language": "en",
       "areaSummary": "Rothschild Blvd to Jaffa Port",
-      "downloadBytes": 53623339,
-      "streamBytes": 248850,
+      "downloadBytes": 53630402,
+      "streamBytes": 321194,
       "zipURL": "packs/telaviv-demo.zip",
       "baseURL": "packs/telaviv-demo/",
       "demoWalkURL": "packs/telaviv-demo.walk.gpx",
+      "location": {
+        "center": {
+          "lat": 32.066057,
+          "lon": 34.765141
+        },
+        "box": {
+          "south": 32.047684,
+          "west": 34.74497,
+          "north": 32.084429,
+          "east": 34.785313
+        }
+      },
       "type": "route",
       "area": {
         "city": "Tel Aviv"
@@ -27,32 +39,32 @@
         ],
         "cover": "photos/il-tlv-independence-hall-now.jpg",
         "sampleAudio": "audio/il-tlv-independence-hall-en_s.m4a"
-      },
-      "location": {
-        "center": {
-          "lat": 32.066057,
-          "lon": 34.765141
-        },
-        "box": {
-          "south": 32.047684,
-          "west": 34.74497,
-          "north": 32.084429,
-          "east": 34.785313
-        }
       }
     },
     {
       "demoRouteURL": "packs/barcelona-demo.route.gpx",
       "id": "barcelona-demo",
       "title": "Barcelona: Passeig de Gr\u00e0cia to the sea",
-      "version": 4,
+      "version": 5,
       "language": "en",
       "areaSummary": "Passeig de Gr\u00e0cia to the Columbus Monument",
-      "downloadBytes": 43184115,
-      "streamBytes": 197106,
+      "downloadBytes": 43190937,
+      "streamBytes": 266310,
       "zipURL": "packs/barcelona-demo.zip",
       "baseURL": "packs/barcelona-demo/",
       "demoWalkURL": "packs/barcelona-demo.walk.gpx",
+      "location": {
+        "center": {
+          "lat": 41.386096,
+          "lon": 2.171995
+        },
+        "box": {
+          "south": 41.370338,
+          "west": 2.152002,
+          "north": 41.401854,
+          "east": 2.191988
+        }
+      },
       "type": "route",
       "area": {
         "city": "Barcelona"
@@ -67,18 +79,6 @@
         ],
         "cover": "photos/es-bcn-casa-mila-now.jpg",
         "sampleAudio": "audio/es-bcn-casa-mila-en_s.m4a"
-      },
-      "location": {
-        "center": {
-          "lat": 41.386096,
-          "lon": 2.171995
-        },
-        "box": {
-          "south": 41.370338,
-          "west": 2.152002,
-          "north": 41.401854,
-          "east": 2.191988
-        }
       }
     },
     {

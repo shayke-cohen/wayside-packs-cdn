@@ -2,7 +2,7 @@
  "formatVersion": 1,
  "id": "barcelona-demo",
  "title": "Barcelona: Passeig de Gràcia to the sea",
- "version": 4,
+ "version": 5,
  "language": "en",
  "area": {
   "route": {
@@ -1175,7 +1175,7 @@
  ],
  "placeCount": 22,
  "totalAudioDuration": 3905.1,
- "created": "2026-11-29T10:17:44Z",
+ "created": "2026-12-12T02:22:26Z",
  "files": {
   "ambient.json": "e5ef8ade340a9cf23c58795dfcd83fad715b59355381139410fc304f664ef4da",
   "audio/cues/ahead.m4a": "f03c93b4bb470bbca9fe2257902676baaae882a80f8192165144148371e1f3ba",
@@ -1293,7 +1293,9 @@
   "photos/es-bcn-porxos-den-xifre-now.jpg": "ce46b03ced0452d2f115ac4764411e1910c0258a9a5462e3747cd14938be228c",
   "photos/es-bcn-porxos-den-xifre-then.jpg": "b74cf6744c133152341737e6269c713f8401ece750afa7c7209c4ba3ec425eda",
   "places.json": "732fb5b0b71e05315d3f3ff090b2793462bec645943237c1b528788427d54436",
+  "routes.json": "e2b79807801f4e89140448c66299260d59ea5899138a035661109a3b52326e3c",
   "sources.json": "c1a9fb85484cf449ce6b9074486a987dba1a072e792993cfe9eddb9dbb11a256",
   "stories.json": "6f6667ba37e69ad75ac0a4132e97f31c8c0c2fac8bcc130841c816277a2aaef8"
- }
+ },
+ "keyId": "9f2c7712b1aaa1ea"
 }
